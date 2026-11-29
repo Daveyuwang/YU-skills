@@ -22,7 +22,11 @@ language and context of the task.
   history of the project. Match claims and comparisons to the evidence; if
   the original framing exceeds what the results support, narrow or reconsider
   it and make substantive changes visible to the author. Avoid unnecessary
-  self-undermining language.
+  self-undermining language. Delete a sentence that exists only to pre-empt
+  criticism and does not advance the argument, while keeping the core claims.
+  Keep the conditions a reader needs to interpret a result, and move a
+  disclosure the paper still owes (a preset outcome, a robustness check) to
+  the appendix when it does not carry the main line.
 - **Write for the reader.** Provide the background and definitions the
   intended audience needs, and make the relationship between the section's
   purpose, its paragraphs, and their supporting explanations visible.

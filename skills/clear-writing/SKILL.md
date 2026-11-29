@@ -43,6 +43,10 @@ Adapt the tone and format to the task and audience.
 - Use complete, natural sentences. Avoid stacked dramatic fragments, questions
   answered immediately for effect, repeated punchy endings, and three-item
   lists built merely for rhythm. Keep every item that the content requires.
+- Delete a sentence whose only job is to head off a possible objection
+  (只是为了防止被质疑) and that does not advance the argument. Keep the
+  text's core points. Keep a condition, scope, or qualification that changes
+  how a reader should read a claim or a number: that sentence carries content.
 
 ## Preserve meaning
 
