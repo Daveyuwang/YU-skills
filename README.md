@@ -1,34 +1,50 @@
-# YU Skills
+<h1>
+  <a name="yu-skills"></a>
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/readme-cover-compact.webp">
+    <img src="./assets/readme-cover.webp" width="1024" alt="YU Skills · Agent workflows. A pixel-art myna on a mint background.">
+  </picture>
+</h1>
 
-Skills for Codex and Claude Code covering YU's writing, coding, research,
-open-source project workflows, and design interviews.
+YU’s workflows for writing, research, and software development. Use them with
+your agent to turn design references into a working interface, plan an
+experiment, or check whether a paper’s evidence supports its claims.
 
-## Setup for coding agents
+[Browse the skills](#skills) · [Installation](#installation) · [Agent setup](#setup-for-coding-agents)
 
-If the user shares this repository link on its own or asks to use YU Skills,
-run the setup for the current agent and user profile.
+## Skills
 
-1. Check for the `yu-workflows` marketplace and the
-   `yu-skills@yu-workflows` plugin with the agent's `plugin marketplace list`
-   and `plugin list` commands. Reuse a working registration and run the missing
-   [install commands](#install-in-codex-and-claude-code). To enable a disabled
-   plugin, rerun
-   `codex plugin add yu-skills@yu-workflows` or run
-   `claude plugin enable yu-skills@yu-workflows --scope user`.
-2. Merge the [workflow defaults](docs/personal-defaults.md) into the user's
-   instructions. Use `AGENTS.md` under `CODEX_HOME` (default `~/.codex`), or
-   `AGENTS.override.md` if active. For Claude Code, use `CLAUDE.md` under
-   `CLAUDE_CONFIG_DIR` (default `~/.claude`). Replace an existing YU section
-   in place.
-3. Verify that the plugin is enabled and the defaults are saved. Report which
-   profile is ready and tell the user to start a new session. Report any step
-   that needs the user's help.
+### Design and development
 
-If `codex` is missing from PATH on Windows, locate the running desktop app's
-bundled CLI with
-`Get-Process -Name codex | Where-Object Path | Select-Object -First 1 -ExpandProperty Path`.
+- [Grill me](skills/grill-me/SKILL.md) works through a design with you, asks about the decisions that matter, and records them when requested.
+- [Reference-driven UI](skills/reference-driven-ui/SKILL.md) finds visual references, interaction patterns, and assets, then uses them to build and test an interface.
+- [Pragmatic coding](skills/pragmatic-coding/SKILL.md) keeps code changes focused and checks the behavior people rely on.
+- [OSS ideas](skills/oss-ideas/SKILL.md) helps you choose and validate an open-source project, then plan a technical report or paper from the result.
 
-## Install in Codex and Claude Code
+### Writing and research
+
+- [Clear writing](skills/clear-writing/SKILL.md) revises English or Chinese prose for clarity and concision.
+- [Research ideas](skills/research-ideas/SKILL.md) turns a research question into a novelty assessment and an experiment plan.
+- [Research writing](skills/research-writing/SKILL.md) shapes manuscript sections, tables, and claims around the evidence.
+- [Research figures](skills/research-figures/SKILL.md) develops scientific plots and method diagrams.
+- [Research integrity](skills/research-integrity/SKILL.md) checks a manuscript for inconsistent claims and gaps in its experimental evidence.
+
+### Planning and review
+
+- [Adaptive reflection](skills/adaptive-reflection/SKILL.md) revisits a research or engineering plan when new evidence changes the next step.
+- [Cross-check](skills/cross-check/SKILL.md) asks the other coding agent for an adversarial review, including ARIS reviews. It requires Python 3 and both the `codex` and `claude` CLIs signed in under the same profile.
+- [Handoff](skills/handoff/SKILL.md) writes a Markdown brief that another session, agent, or teammate can pick up.
+
+## Installation
+
+Install the collection as a plugin in Codex or Claude Code, or
+[install individual skills](#install-individual-skills) in Antigravity and
+other agents that support `SKILL.md` folders.
+
+### Install in Codex and Claude Code
+
+Run the commands for your agent in each profile you use, including separate
+Windows and WSL profiles.
 
 **Codex**
 
@@ -44,48 +60,87 @@ claude plugin marketplace add Daveyuwang/YU-skills
 claude plugin install yu-skills@yu-workflows --scope user
 ```
 
-For automatic skill selection, add the [workflow defaults](docs/personal-defaults.md)
-to your user instructions as described above. Start a new session. In Codex
-desktop, restart the app if the plugin list needs to refresh. Install separately
-for each profile you use, including Windows and WSL.
+Start a new session. To try a skill, ask it to tighten a paragraph. Use
+`$yu-skills:clear-writing` in Codex or `/yu-skills:clear-writing` in Claude
+Code, followed by the paragraph. For automatic skill selection, apply the
+[workflow defaults](docs/personal-defaults.md) as described below.
 
-To invoke a skill directly, use `$yu-skills:clear-writing` in Codex or
-`/yu-skills:clear-writing` in Claude Code.
+### Install individual skills
 
-## Skills
+Copy a folder from [`skills/`](skills/), including its references and
+scripts, into your agent’s skills directory. For example, in Antigravity the
+entry point for Reference-driven UI is
+`~/.gemini/config/skills/reference-driven-ui/SKILL.md`.
 
-- [Clear writing](skills/clear-writing/SKILL.md) for concise prose.
-- [Research writing](skills/research-writing/SKILL.md) for manuscripts, tables, and evidence-backed claims.
-- [Research figures](skills/research-figures/SKILL.md) for scientific plots and method diagrams.
-- [Pragmatic coding](skills/pragmatic-coding/SKILL.md) for focused code changes and checks.
-- [Reference-driven UI](skills/reference-driven-ui/SKILL.md) for finding and applying visual references, UX patterns, components, and assets in web UI work.
-- [Adaptive reflection](skills/adaptive-reflection/SKILL.md) for complex research and engineering plans.
-- [Research ideas](skills/research-ideas/SKILL.md) for research questions, novelty, and experiment planning.
-- [Research integrity](skills/research-integrity/SKILL.md) for auditing claims and evidence.
-- [OSS ideas](skills/oss-ideas/SKILL.md) for choosing, validating, and committing to open-source projects, and turning them into research.
-- [Cross-check](skills/cross-check/SKILL.md) for adversarial checks by the other agent (Claude Code to Codex and back), including ARIS reviews. It needs both `codex` and `claude` CLIs signed in on the same profile, and Python 3.
-- [Grill me](skills/grill-me/SKILL.md) for a design interview in chat or with project documentation.
-- [Handoff](skills/handoff/SKILL.md) for a portable Markdown brief that another session or teammate can pick up.
+| Agent | User skills directory |
+| --- | --- |
+| [Antigravity](https://antigravity.google/docs/skills) | `~/.gemini/config/skills/` |
+| Codex | `~/.agents/skills/` |
+| Claude Code | `~/.claude/skills/` |
+
+For another compatible agent, use its documented skills directory. Choose one
+installation method per skill to avoid duplicates.
+
+## Setup for coding agents
+
+If the user shares this repository link on its own or asks to use YU Skills,
+set up the current agent in the current user profile. For standalone installs,
+use the [individual skill instructions](#install-individual-skills). For the
+Codex or Claude Code plugin, follow these steps.
+
+1. Check for the `yu-workflows` marketplace and the `yu-skills@yu-workflows`
+   plugin with the agent’s `plugin marketplace list` and `plugin list`
+   commands. Reuse a working registration and run any missing
+   [install commands](#install-in-codex-and-claude-code). To enable a disabled
+   plugin, rerun `codex plugin add yu-skills@yu-workflows` or run
+   `claude plugin enable yu-skills@yu-workflows --scope user`.
+2. Merge the [workflow defaults](docs/personal-defaults.md) into the user’s
+   instructions, replacing any existing YU section in place. For Codex, use
+   `AGENTS.md` under `CODEX_HOME` (default `~/.codex`), or
+   `AGENTS.override.md` if active. For Claude Code, use `CLAUDE.md` under
+   `CLAUDE_CONFIG_DIR` (default `~/.claude`).
+3. Verify that the plugin is enabled and the defaults are saved. Report which
+   profile is ready and any step that needs the user’s help. Ask the user to
+   start a new session. If the Codex desktop plugin list needs to refresh,
+   restart the app.
+
+<details>
+<summary>Find the Codex CLI on Windows</summary>
+
+If `codex` is missing from `PATH`, run this in PowerShell while Codex desktop
+is open to locate its bundled CLI.
+
+```powershell
+Get-Process -Name codex | Where-Object Path | Select-Object -First 1 -ExpandProperty Path
+```
+
+</details>
 
 ## Development and updates
 
-Both plugins use `skills/`. For local development, run the install commands
-from the checkout and use `"$PWD"` as the marketplace source. Bump the version
-in both plugin manifests when releasing skill changes.
+To refresh a GitHub installation, run both commands for your agent. If the
+marketplace points to a local checkout, run only the second command. Start a
+new session after updating.
 
-| Agent | Refresh a GitHub marketplace | Update the plugin |
-| --- | --- | --- |
-| Codex | `codex plugin marketplace upgrade yu-workflows` | `codex plugin add yu-skills@yu-workflows` |
-| Claude Code | `claude plugin marketplace update yu-workflows` | `claude plugin update yu-skills@yu-workflows --scope user` |
+**Codex**
 
-For a local checkout, run just the plugin update command. Start a new session
-after updating.
+```sh
+codex plugin marketplace upgrade yu-workflows
+codex plugin add yu-skills@yu-workflows
+```
 
-For a standalone install, copy the whole skill folder to `~/.agents/skills/`
-for Codex or `~/.claude/skills/` for Claude Code. Use one installation method
-per skill to avoid duplicates.
+**Claude Code**
 
-[Source notes](docs/) record YU's original guidance and references. Copy the
-[research workspace template](templates/research-workspace/README.md) to
-`.research/` in a research project.
+```sh
+claude plugin marketplace update yu-workflows
+claude plugin update yu-skills@yu-workflows --scope user
+```
 
+Both plugins load skills from [`skills/`](skills/). For local development,
+run the [install commands](#install-in-codex-and-claude-code) from the
+checkout with `"$PWD"` as the marketplace source. Bump the version in both
+plugin manifests when releasing skill changes.
+
+The [source notes](docs/) record YU’s original guidance and references. To
+start a research project, copy the [research workspace template](templates/research-workspace/README.md)
+to `.research/` in the project.
