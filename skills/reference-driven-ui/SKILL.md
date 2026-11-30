@@ -14,27 +14,29 @@ description: >-
 1. **Read the brief and the existing UI.** Identify the chosen style, primary
    user task, target devices, stack, and existing components. Use the user's
    references as the starting point. Research the design decisions still open.
-2. **Find and inspect examples.** Search by page type plus the style, task, or
-   interaction you need. View screenshots for layout and live demos or
-   recordings for behavior. Note one concrete decision each example informs.
-   Prefer shipped flows for UX. Try another source if you cannot inspect an
-   example, and label any findings based only on text descriptions.
+2. **Find and inspect examples.** Search by page type and style for layout,
+   and by the interaction's name for behavior. Inspect screenshots and try a
+   working demo of the main interaction when available. Note one decision
+   each example informs. Prefer shipped flows, switch sources when blocked,
+   and label findings based only on text descriptions.
 3. **Set the direction.** Pick an anchor reference and specify the layout,
    hierarchy, type, color, spacing, and interaction behavior that matter to the
-   brief. Adapt the principles into an original design. If the user wants to
-   choose, show distinct directions with references and tradeoffs, then use
-   their selection.
-4. **Build in the project's stack.** Reuse local components and assets first.
-   Before adopting external code or media, check the exact source, stack fit,
-   dependencies, license, and attribution terms. Adapt them to the project's
-   tokens. Keep existing defaults and flows unless the brief changes them.
-5. **Verify the result.** For implementation, render the UI at relevant wide
-   and narrow widths and compare it with the chosen direction. Exercise the
-   primary flow and its key states with the relevant inputs, including keyboard
-   and touch. If the design uses motion, check reduced-motion behavior and
-   mobile scrolling. Fix issues and recheck. Report the chosen direction, link
-   to the references and external resources used, and summarize browser checks.
-   For design-only work, deliver the direction and references.
+   brief. For media-led designs, look to original publishers and check the
+   actual files at their intended crops and sizes before locking the layout.
+   Adapt the principles into an original design. If the user wants to choose,
+   show distinct directions with references and tradeoffs, then use their choice.
+4. **Build in the project's stack.** Prefer existing components, native
+   controls, and local assets where they fit. Check the source, stack fit,
+   dependencies, license, and attribution terms before adopting external code
+   or media. Apply the project's tokens and preserve defaults and flows unless
+   the brief changes them.
+5. **Verify the result.** Render at representative sizes and the narrowest
+   supported width. Compare with the chosen direction and check that controls
+   fit their containers. Exercise the main flow and key states with relevant
+   inputs, including keyboard and touch. For drag or swipe controls, test page
+   scrolling with a touch gesture starting on the control. Check reduced motion
+   where relevant. Fix issues and recheck. Share the direction and direct source
+   links, plus a runnable preview and browser checks for implementation work.
 
 ## Where to look
 
@@ -46,10 +48,9 @@ description: >-
 | Motion and microinteractions | [Aceternity UI](https://ui.aceternity.com/), [Magic UI](https://magicui.design/), [React Bits](https://reactbits.dev/) |
 | Icons, photography, illustrations, and animation assets | [Lucide](https://lucide.dev/), [Unsplash](https://unsplash.com/), [Storyset](https://storyset.com/), [LottieFiles](https://lottiefiles.com/) |
 
-For an **interactive editorial site**, find a live showcase via Awwwards'
-Interaction Design or Scrolling tags, or search Recent by site type. Inspect how
-the site reveals content and prototype the chosen behavior with the project's
-motion tools or a compatible component.
+For an **interactive editorial site**, use Awwwards or Recent for layout. Find
+a working example of the specific behavior, such as [JuxtaposeJS](https://juxtapose.knightlab.com/)
+for image comparison, and try it before prototyping.
 For a **minimal dashboard**, start with comparable filters, tables, and empty
 states in SaaSFrame or Mobbin and build on the project's UI primitives.
 
