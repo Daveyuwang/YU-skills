@@ -58,6 +58,7 @@ To invoke a skill directly, use `$yu-skills:clear-writing` in Codex or
 - [Research writing](skills/research-writing/SKILL.md) for manuscripts, tables, and evidence-backed claims.
 - [Research figures](skills/research-figures/SKILL.md) for scientific plots and method diagrams.
 - [Pragmatic coding](skills/pragmatic-coding/SKILL.md) for focused code changes and checks.
+- [Reference-driven UI](skills/reference-driven-ui/SKILL.md) for finding and applying visual references, UX patterns, components, and assets in web UI work.
 - [Adaptive reflection](skills/adaptive-reflection/SKILL.md) for complex research and engineering plans.
 - [Research ideas](skills/research-ideas/SKILL.md) for research questions, novelty, and experiment planning.
 - [Research integrity](skills/research-integrity/SKILL.md) for auditing claims and evidence.
