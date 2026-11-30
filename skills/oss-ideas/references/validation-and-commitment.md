@@ -43,8 +43,8 @@ technical work:
   or start more slowly than the tool it serves;
 - documentation a newcomer can follow, and daily use by YU.
 
-Prefer fewer features that work end to end. Keep code minimal and remove
-superseded code, following [pragmatic coding](../../pragmatic-coding/SKILL.md).
+Keep the implementation small. Verify the main workflow end to end before
+removing superseded code. Use `pragmatic-coding` when installed.
 
 ## Commit with a version 1 bar
 

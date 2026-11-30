@@ -32,13 +32,11 @@ support or refute.
 
 ## Check novelty, then adapt
 
-Run research-ideas' [prior-work assessment](../../research-ideas/references/prior-work-assessment.md)
-on the candidate research claims, not on the product's feature list. Search
-papers as well as tools. If a claim overlaps substantially with prior work,
-adapt before writing: sharpen the question, change the setting or the
-evaluation, or add the mechanism or analysis that makes the contribution
-distinct. This can mean new experiments or a new component in the project.
-Stop only on a substantive collision as research-ideas defines it.
+For each research claim, find the closest papers and tools. Compare the
+problem setting, mechanism, and evidence. State the difference and how an
+experiment could demonstrate it. If prior work already supports the same
+claim, revise the question or evaluation. Drop the claim if no meaningful
+difference survives. Use `research-ideas` for a deeper review when installed.
 
 ## Choose the deliverable
 
@@ -49,9 +47,10 @@ Stop only on a substantive collision as research-ideas defines it.
   ablations, and held-out evaluation. Choose the venue by the type of
   contribution, such as systems, security, or machine learning.
 
-Then use [research-writing](../../research-writing/SKILL.md) for the text,
-[research-figures](../../research-figures/SKILL.md) for figures, and
-[research-integrity](../../research-integrity/SKILL.md) before submission.
+Build the text and figures around the supported claims. Before submission,
+trace the claims, numbers, and captions to the experiment outputs. If
+installed, `research-writing`, `research-figures`, and `research-integrity`
+can guide these steps.
 
 ## Keep the two deliverables consistent
 

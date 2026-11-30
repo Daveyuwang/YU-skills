@@ -37,7 +37,8 @@ when you run in Codex. Defaults are the strongest models YU uses:
   or Codex ran at a different effort: tell YU before using the reply. Both
   records come from the CLI, so they show the model it ran with, not a
   backend attestation. Claude Code does not report its effort, so the Claude
-  direction confirms the model only.
+  direction confirms the model only. If several models appear in Claude's
+  aggregate usage, the script saves the reply with unknown authorship (exit 2).
 - When YU changes the default ("use X from now on"), run
   `python <this skill>/scripts/cross_check.py defaults --to <peer> --model <id> --effort <level>`
   and show the output. It validates the choice and writes
@@ -88,12 +89,13 @@ review, audit, or argue against the work.
    `python <this skill>/scripts/cross_check.py send --to codex --run-dir <dir> --cwd <project>`
    From Codex, use `--to claude` and run it outside the Codex sandbox, since
    it needs network access and the peer's home directory. The script adds the
-   reviewer rules, keeps the peer read-only, and records the served model.
+   reviewer rules and records the model evidence returned by the CLI.
    The Codex peer runs commands in a read-only sandbox, keeps the MCP tools its
-   configuration enables, and is told not to write. The Claude peer can
-   only read files, so save diffs and test or script output it needs into the
-   run directory, which it can always read, and pass `--add-dir` for other
-   directories outside `--cwd`.
+   configuration enables, and is told not to write. Claude receives only
+   Read, Grep, and Glob, with MCP servers and configurable hooks disabled
+   for this run. Organization-managed hooks can still run. Save diffs and
+   test output in the run directory and pass `--add-dir` for other directories
+   Claude needs to read outside `--cwd`.
 5. **Verify the reply.** Check every finding against the primary material.
    Sort findings into confirmed, rejected (with your evidence), and needs YU.
    The peer can be wrong with confidence, and agreement is not proof.

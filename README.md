@@ -32,7 +32,7 @@ experiment, or check whether a paper’s evidence supports its claims.
 ### Planning and review
 
 - [Adaptive reflection](skills/adaptive-reflection/SKILL.md) revisits a research or engineering plan when new evidence changes the next step.
-- [Cross-check](skills/cross-check/SKILL.md) asks the other coding agent for an adversarial review, including ARIS reviews. It requires Python 3 and both the `codex` and `claude` CLIs signed in under the same profile.
+- [Cross-check](skills/cross-check/SKILL.md) asks the other coding agent for an adversarial review, including ARIS reviews. It requires Python 3.10+ and both the `codex` and `claude` CLIs signed in under the same profile.
 - [Handoff](skills/handoff/SKILL.md) writes a Markdown brief that another session, agent, or teammate can pick up.
 
 ## Installation
@@ -144,3 +144,8 @@ plugin manifests when releasing skill changes.
 The [source notes](docs/) record YU’s original guidance and references. To
 start a research project, copy the [research workspace template](templates/research-workspace/README.md)
 to `.research/` in the project.
+
+## License
+
+YU’s original code and skill documentation use the [MIT License](LICENSE).
+Third-party materials retain their respective licenses and copyright notices.

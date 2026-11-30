@@ -6,8 +6,8 @@
   python cross_check.py defaults [--to codex|claude] [--model M] [--effort E]
 
 Round 1 sends DIR/brief.md under the reviewer rules. Later rounds continue the
-same peer session and need --prompt-file. Each round writes round-NN.prompt.md,
-round-NN.reply.md, round-NN.meta.json, and round-NN.log into DIR.
+same peer session and need --prompt-file. Each attempted call records its prompt,
+log, and metadata in DIR. A successful call also saves round-NN.reply.md.
 
 One send at a time per run directory. Exit codes: 0 reply saved and the
 served model matches; 2 reply saved but the served model is unknown or differs,
@@ -110,8 +110,13 @@ def find_codex():
 
 def call(cmd, prompt, cwd, log_path):
     env = dict(os.environ, **{PEER_ENV: "1"})
-    p = subprocess.run(cmd, input=prompt, capture_output=True, text=True, encoding="utf-8",
-                       errors="replace", cwd=cwd, env=env)
+    try:
+        p = subprocess.run(cmd, input=prompt, capture_output=True, text=True, encoding="utf-8",
+                           errors="replace", cwd=cwd, env=env)
+    except OSError as exc:
+        message = f"Could not start {cmd[0]} in {cwd}: {exc}"
+        log_path.write_text(message + "\n", encoding="utf-8")
+        return 1, "", message
     log_path.write_text(p.stdout + "\n--- stderr ---\n" + p.stderr, encoding="utf-8", newline="\n")
     return p.returncode, p.stdout, p.stderr
 
@@ -131,13 +136,13 @@ def codex_turn_contexts(thread_id):
     return out
 
 
-def run_codex(prompt, session, model, effort, cwd, reply_path, log_path):
+def run_codex(exe, prompt, session, model, effort, cwd, reply_path, log_path):
     common = ["--json", "-m", model, "-c", f'model_reasoning_effort="{effort}"',
               "--skip-git-repo-check", "-o", str(reply_path)]
     if session:
-        cmd = [find_codex(), "exec", "resume", *common, "-c", 'sandbox_mode="read-only"', session, "-"]
+        cmd = [exe, "exec", "resume", *common, "-c", 'sandbox_mode="read-only"', session, "-"]
     else:
-        cmd = [find_codex(), "exec", *common, "-s", "read-only", "-C", cwd, "-"]
+        cmd = [exe, "exec", *common, "-s", "read-only", "-C", cwd, "-"]
     turns_before = len(codex_turn_contexts(session)) if session else 0
     rc, stdout, stderr = call(cmd, prompt, cwd, log_path)
 
@@ -179,11 +184,11 @@ def is_dated(served, model):
     return re.fullmatch(re.escape(model) + r"-\d{8}", served) is not None
 
 
-def run_claude(prompt, session, model, effort, cwd, add_dirs, reply_path, log_path):
-    exe = shutil.which("claude") or fail("claude CLI not found on PATH")
-    # File reading only: no shell (git status and git diff can write) and no MCP servers.
+def run_claude(exe, prompt, session, model, effort, cwd, add_dirs, reply_path, log_path):
+    settings = Path(__file__).resolve().with_name("claude-review-settings.json")
     cmd = [exe, "-p", "--output-format", "json", "--model", model, "--effort", effort,
-           "--tools", "Read,Grep,Glob", "--strict-mcp-config", "--permission-mode", "dontAsk"]
+           "--tools", "Read,Grep,Glob", "--strict-mcp-config", "--permission-mode", "dontAsk",
+           "--settings", str(settings)]
     for d in add_dirs:
         cmd += ["--add-dir", d]
     if session:
@@ -207,10 +212,11 @@ def run_claude(prompt, session, model, effort, cwd, add_dirs, reply_path, log_pa
     if not errors:
         reply_path.write_text(out["result"], encoding="utf-8", newline="\n")
 
-    # modelUsage is aggregate: it shows the requested model took part, not which model wrote the reply.
+    # Aggregate usage cannot identify the author when several models participated.
     used = out.get("modelUsage") or {}
-    dated = [m for m in used if is_dated(m, model)]
-    served = model if model in used else dated[0] if dated else next(iter(used)) if len(used) == 1 else None
+    served = next(iter(used)) if len(used) == 1 else None
+    if served and used[served].get("outputTokens") == 0:
+        served = None
     return {"ok": not errors, "session_id": out.get("session_id"), "served_model": served,
             "served_effort": None, "served_source": "modelUsage (aggregate); Claude Code does not report effort",
             "usage": {"by_model": used, "cost_usd": out.get("total_cost_usd")},
@@ -276,8 +282,13 @@ def send(a, run_dir):
         add_dirs = [str(Path(d).resolve()) for d in a.add_dir]
         prompt_path = Path(a.prompt_file) if a.prompt_file else run_dir / "brief.md"
     validate(a.to, model, effort)
-    if not prompt_path.exists():
+    if not Path(cwd).is_dir():
+        fail(f"peer working directory not found: {cwd}")
+    if not prompt_path.is_file():
         fail(f"prompt file not found: {prompt_path}")
+    exe = find_codex() if a.to == "codex" else shutil.which("claude")
+    if not exe:
+        fail("claude CLI not found on PATH")
     prompt = prompt_path.read_text(encoding="utf-8")
     if not session:
         prompt = PEER_HEADER + prompt
@@ -289,11 +300,11 @@ def send(a, run_dir):
     started = time.time()
     log_path = Path(f"{stem}.log")
     if a.to == "codex":
-        res = run_codex(prompt, sid, model, effort, cwd, reply_path, log_path)
+        res = run_codex(exe, prompt, sid, model, effort, cwd, reply_path, log_path)
     else:
         # The Claude peer reads only under its cwd and --add-dir, so the run dir is always added.
         readable = list(dict.fromkeys(add_dirs + [str(run_dir)]))
-        res = run_claude(prompt, sid, model, effort, cwd, readable, reply_path, log_path)
+        res = run_claude(exe, prompt, sid, model, effort, cwd, readable, reply_path, log_path)
     if sid and res["session_id"] != sid:
         # Claude Code may give a resumed conversation a new id; the history carries over.
         res["resumed_from"] = sid

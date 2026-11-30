@@ -82,9 +82,10 @@ A small similar repository is context, not a verdict. Develop the fullest
 version of the idea and state the meaningful difference: more complete,
 higher quality, measured, a new setting or audience, or better integrated.
 Call a collision only when a dominant project already covers the core
-problem, approach, and main value and no meaningful difference remains. For
-deep comparisons, follow the method in research-ideas'
-[prior-work assessment](../research-ideas/references/prior-work-assessment.md).
+problem, approach, and main value and no meaningful difference remains.
+Compare the closest projects' implementations, target users, and measured
+outcomes. For a research claim, inspect the closest papers' methods and
+results. Use `research-ideas` for a deeper novelty review when installed.
 
 ## Answer why the project needs to exist
 
@@ -110,5 +111,6 @@ with options such as widening, repositioning, continuing, or stopping.
 - For turning a working project into a technical report or conference paper,
   read [project to research](references/project-to-research.md).
 
-At decision points (choosing among ideas, committing, each milestone), also
-apply the [adaptive-reflection](../adaptive-reflection/SKILL.md) checks.
+When choosing an idea, committing, or reviewing a milestone, name the
+assumption that matters most and the evidence that would change the decision.
+Use `adaptive-reflection` for a fuller review when installed.

@@ -15,6 +15,8 @@ out YU's decision.
 - Use `yu-skills:pragmatic-coding` when implementing, debugging, refactoring,
   reviewing, or organizing software. Keep the change focused and verify the
   behavior that matters.
+- Use `yu-skills:reference-driven-ui` when designing or rebuilding a web
+  interface that needs visual references, interaction patterns, or assets.
 - Use `yu-skills:adaptive-reflection` when framing or revising a complex
   research or engineering plan, or when repeated attempts are stuck.
 - Use `yu-skills:grill-me` when YU asks for a design interview, including

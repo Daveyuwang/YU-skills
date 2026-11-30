@@ -1,6 +1,7 @@
 {
   "name": "yu-skills",
-  "version": "1.4.1",
+  "version": "1.4.2",
+  "license": "MIT",
   "description": "YU's workflows for writing, coding, task planning, and research.",
   "icon": "./assets/myna.png",
   "author": {
