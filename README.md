@@ -27,6 +27,7 @@ experiment, or check whether a paper’s evidence supports its claims.
 - [Research ideas](skills/research-ideas/SKILL.md) turns a research question into a novelty assessment and an experiment plan.
 - [Research writing](skills/research-writing/SKILL.md) shapes manuscript sections, tables, and claims around the evidence.
 - [Research figures](skills/research-figures/SKILL.md) develops scientific plots and method diagrams.
+  For Matplotlib examples from published papers and the companion `scientific-figure-making` skill, see Chen Liu’s [figures4papers](https://github.com/ChenLiu-1996/figures4papers).
 - [Research integrity](skills/research-integrity/SKILL.md) checks a manuscript for inconsistent claims and gaps in its experimental evidence.
 
 ### Planning and review
