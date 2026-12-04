@@ -17,9 +17,12 @@ and evidence honestly.
 ## Choose the task
 
 - **Discover or develop ideas:** Use the user's problem, interests, evidence,
-  and constraints to develop promising directions. Explain the potential
-  contribution and a practical next check. Treat novelty as a hypothesis until
-  the relevant prior work has been examined.
+  and constraints to develop promising directions. Start with what existing
+  approaches solve and where a need remains. When asked to broaden an idea,
+  offer distinct ways to address that need, such as improving a method or
+  studying a setting where one of its assumptions breaks down. For each
+  plausible direction, explain what it could add, what must hold for that
+  benefit to matter, and the smallest check that would test it.
 - **Assess novelty:** When evaluating a newly proposed idea, or when novelty
   matters to the decision, use [prior-work assessment](references/prior-work-assessment.md)
   by default. Investigate close work deeply, then articulate a defensible

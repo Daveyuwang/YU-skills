@@ -10,6 +10,8 @@ evidence to analyze, not an automatic reason to reject it.
 2. Search systematically for a set of the closest papers using relevant
    terminology, alternative descriptions, and citation trails. Include strong
    potential overlaps, not only papers that support the proposed story.
+   If the claim concerns a practical capability, also check relevant products
+   or technical systems against their original documentation.
 3. Prioritize original papers and, where accessible, read their full methods,
    problem settings, technical details, claimed contributions, and relevant
    experiments or appendices. Do not infer a paper's method or contribution
@@ -17,22 +19,28 @@ evidence to analyze, not an automatic reason to reject it.
    details matter, inspect relevant released code, datasets, or examples too.
    Record the source or version and distinguish features present in an artifact
    from results or contributions established by the paper.
-4. Compare the actual problem, assumptions, key mechanism, contributions,
-   and supporting evidence with the proposed idea. Identify what is shared,
-   what differs, and whether each difference has meaningful consequences.
+4. Compare the actual problem, setting, assumptions, key mechanism,
+   contributions, and supporting evidence with the proposed idea. Identify what
+   is shared, what differs, and whether each difference has meaningful consequences.
 
-Record and cite the sources that support the comparison. If a close paper is
-unavailable beyond an abstract or other limited material, say what could not
-be inspected and keep the corresponding conclusion provisional. Do not claim
-an exhaustive search or absolute originality from an incomplete review.
+Give the verified title, authors, year, and source link for each closest paper.
+Link to the evidence for any product or system capabilities cited. If only an
+abstract or other limited material is available, say what could be inspected
+and keep the corresponding conclusion provisional. Do not claim an exhaustive
+search or absolute originality from an incomplete review.
 
 ## Explain a defensible advance
 
-When the evidence supports a meaningful distinction, write a clear, persuasive
-novelty paragraph: what the proposed work adds, how it advances the closest
-prior work, and why that difference matters. The advance can be a new problem
-setting, mechanism, understanding, or other substantive contribution; justify
-it from the papers and the proposed work rather than relying on labels.
+Assess each proposed contribution separately. Report a direct match, partial
+overlap, or no direct match found among the sources searched. For partial
+overlap, name what the closest work demonstrates and what the proposal adds.
+If source access prevents a judgment, mark that claim unresolved.
+
+When the comparison supports a meaningful distinction, write a short paragraph
+explaining the strongest proposed advance over the closest work, why it
+matters, and what still needs verification. Where a limitation of that work
+suggests a concrete revision, explain how the revision would address it and
+what comparison could establish its value.
 
 ## Stop when the collision is substantive
 
