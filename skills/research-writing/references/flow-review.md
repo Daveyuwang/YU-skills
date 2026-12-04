@@ -27,7 +27,9 @@ keep headings in the final text only when they suit the document and venue.
 ## Sentence and paragraph transitions
 
 - Look for missing premises, abrupt topic changes, repeated points, and terms
-  that shift meaning. Repair the underlying relationship first.
+  that shift meaning. Repair the underlying relationship first. Use the
+  [redundancy review](redundancy-review.md) when repetition is the main
+  problem.
 - Make causal, contrastive, comparative, sequential, or illustrative
   relationships explicit when a reader needs help following them. Choose the
   wording that actually matches the logic.

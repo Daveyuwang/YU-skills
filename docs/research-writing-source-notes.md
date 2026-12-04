@@ -66,6 +66,14 @@ points without removing necessary notation or reproducibility details.
   grouping, explicit attributes, captions and notes, selective highlighting,
   and editable output.
 
+- **Redundancy:** On 2026-12-03 YU asked for guidance on avoiding redundancy
+  and repetition between sections and inside a section, calling it a very
+  important problem. The [redundancy reference](../skills/research-writing/references/redundancy-review.md)
+  states the rule and lists the overlaps met while revising a full paper
+  draft with YU: which restatements serve the reader, where sections tend to
+  repeat one another, and what repeats inside a section. The list of cases is
+  the agent's consolidation, not YU's wording.
+
 The contribution-focused framing also reflects YU's global
 `anti-defensive-writing` preference. The skill contains the operational
 guidance; these notes document its origins.

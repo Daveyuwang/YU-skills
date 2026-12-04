@@ -40,6 +40,11 @@ language and context of the task.
 - **Allocate detail by importance.** Explain the central ideas and mechanisms
   enough to understand them; compress routine or distracting details where
   doing so does not sacrifice accuracy or necessary reproducibility.
+- **Say each thing once.** Give every claim, definition, condition, and number
+  one home, and let other places point to it or restate it only at a
+  different level of detail. Remove redundancy and repetition (冗余、重复)
+  between sections and inside a section: it hides what is new, and it comes
+  back after each revision pass unless it is checked again.
 - **Support substantive claims.** Check their accuracy and trace them to
   appropriate evidence, especially in the abstract and introduction. Empirical
   performance, advantage, and robustness claims need relevant experimental
@@ -65,7 +70,8 @@ language and context of the task.
    identify the consequential problems, where they occur, and concrete ways
    to fix them. Scale the depth to the request.
 4. Check the result for readable flow, consistent terminology, accurate
-   support, and an appropriate level of detail.
+   support, an appropriate level of detail, and repetition between sections
+   and inside each section.
 
 Use the references that match the requested task:
 
@@ -79,6 +85,8 @@ Use the references that match the requested task:
 - [Introducing the pipeline](references/pipeline-introduction.md) for
   presenting the proposed approach and its contributions in the introduction.
 - [Flow review](references/flow-review.md) for a focused coherence review.
+- [Redundancy review](references/redundancy-review.md) for finding and
+  removing repetition between sections and inside a section.
 - [Methods writing](references/method-writing.md) for a Methods section.
 - [Experiments writing](references/experiments-writing.md) for comparison and
   ablation plans, demonstrations, experimental results, captions, and layout.

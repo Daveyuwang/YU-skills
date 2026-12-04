@@ -43,6 +43,10 @@ Adapt the tone and format to the task and audience.
 - Use complete, natural sentences. Avoid stacked dramatic fragments, questions
   answered immediately for effect, repeated punchy endings, and three-item
   lists built merely for rhythm. Keep every item that the content requires.
+- Say each point once. Cut a sentence that restates the one before it, a
+  closing line that repeats the opening, and a passage that explains again
+  what another part of the text already covers. Keep a restatement only when
+  it adds a detail, a condition, or a conclusion the earlier one lacked.
 - Delete a sentence whose only job is to head off a possible objection
   (只是为了防止被质疑) and that does not advance the argument. Keep the
   text's core points. Keep a condition, scope, or qualification that changes
