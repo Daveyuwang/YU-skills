@@ -8,7 +8,8 @@ make the relationship to the present paper clear.
 
 1. Identify the papers most directly related to the task and method first,
    including close alternatives or predecessors that readers need to assess
-   the contribution.
+   the contribution. This is the most important part of the section: some
+   reviewers reject a paper for leaving out a closely related method.
 2. Choose a small set of meaningful topics from the relevant research
    directions and technical approaches. Group the papers by the ideas or
    problems they address; a paper may belong to more than one group.

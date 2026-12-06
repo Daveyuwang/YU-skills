@@ -3,8 +3,10 @@ name: research-writing
 description: >-
   Draft, revise, or review manuscript prose, tables, and captions. Use for
   paper framing, titles, abstracts, introductions, related work, methods,
-  experimental results, and conclusions, including 论文写作、摘要、引言、
-  论文润色、实验组织 and 论文表格.
+  experiments and ablation plans, experimental results, conclusions and
+  limitations, and for revising a whole paper before submission with a
+  self-review, including 论文写作、摘要、引言、相关工作、方法、实验、结论、
+  局限、论文润色、改论文、投稿前自查、实验组织 and 论文表格.
 ---
 
 # Research Writing
@@ -35,8 +37,12 @@ language and context of the task.
   argument. Use topic sentences where they help, without imposing the same
   paragraph pattern everywhere.
 - **Make the logic explicit.** Order ideas so each follows from what the reader
-  already knows. Use transitions when they clarify a real relationship;
+  already knows. Mark the relationship between sentences and paragraphs with
+  connectives such as hence, thus, therefore, so, in addition, whereas,
+  though, although, but and despite, chosen to match the actual logic;
   connecting words alone cannot repair a missing explanation.
+- **Keep the logic consistent.** Claims, conditions, terms and numbers agree
+  everywhere they appear, and no later sentence contradicts an earlier one.
 - **Allocate detail by importance.** Explain the central ideas and mechanisms
   enough to understand them; compress routine or distracting details where
   doing so does not sacrifice accuracy or necessary reproducibility.
@@ -69,35 +75,42 @@ language and context of the task.
 3. Draft or revise the prose directly when writing is requested. For a review,
    identify the consequential problems, where they occur, and concrete ways
    to fix them. Scale the depth to the request.
-4. Check the result for readable flow, consistent terminology, accurate
-   support, an appropriate level of detail, and repetition between sections
-   and inside each section.
+4. Check the result every time, whatever the task: flow with explicit
+   connectives, logic consistency, no redundancy and no unnecessary
+   repetition between sections or inside one, consistent terminology,
+   accurate support, and an appropriate level of detail. Use
+   [flow review](references/flow-review.md) and
+   [redundancy review](references/redundancy-review.md) for this check.
 
-Use the references that match the requested task:
+## Route the request
 
-- [Title writing](references/title-writing.md) for paper titles and method names.
-- [Abstract writing](references/abstract-writing.md) for an abstract.
-- [Introduction writing](references/introduction-writing.md) for an introduction.
-- [Related work writing](references/related-work-writing.md) for positioning
-  the paper among the most relevant research.
-- [Technical challenge storylines](references/technical-challenge-storylines.md)
-  for developing the prior-work or new-task challenge narrative.
-- [Introducing the pipeline](references/pipeline-introduction.md) for
-  presenting the proposed approach and its contributions in the introduction.
-- [Flow review](references/flow-review.md) for a focused coherence review.
-- [Redundancy review](references/redundancy-review.md) for finding and
-  removing repetition between sections and inside a section.
-- [Methods writing](references/method-writing.md) for a Methods section.
-- [Experiments writing](references/experiments-writing.md) for comparison and
-  ablation plans, demonstrations, experimental results, captions, and layout.
-- [Research tables](references/research-tables.md) for designing, formatting,
-  or reviewing tables in a paper.
-- [Conclusion writing](references/conclusion-writing.md) for conclusions,
-  limitations, and future directions.
-- [Claim–evidence checks](references/claim-evidence.md) for verifying
-  substantive claims against the appropriate sources and results.
-- [Manuscript revision](references/manuscript-revision.md) for substantive
-  whole-paper revision using a five-part self-review.
+Pick the row that matches the request and read every file in it, in full,
+before writing or reviewing. The example files hold excerpts with the moves
+they make; compare the draft with the matching example move by move, and in
+the reply name the examples used. Do not work from this file alone.
 
-Read multiple references when the task requires them. For a narrow edit, use
-the relevant guidance without expanding the work beyond the requested scope.
+| Request | Read |
+| --- | --- |
+| Title or method name | [title-writing](references/title-writing.md) |
+| Abstract | [abstract-writing](references/abstract-writing.md) |
+| Introduction | [introduction-writing](references/introduction-writing.md), [technical-challenge-storylines](references/technical-challenge-storylines.md), [pipeline-introduction](references/pipeline-introduction.md), [introduction-examples](references/introduction-examples.md) |
+| Related work | [related-work-writing](references/related-work-writing.md) |
+| Method section or method figure | [method-writing](references/method-writing.md), [method-examples](references/method-examples.md) |
+| Experiments: what to run, results text, captions, layout | [experiments-writing](references/experiments-writing.md), [experiments-examples](references/experiments-examples.md); for tables also [research-tables](references/research-tables.md) |
+| Conclusion, limitations, future work | [conclusion-writing](references/conclusion-writing.md) |
+| Flow, connectives, or logic consistency of a draft | [flow-review](references/flow-review.md) |
+| Repetition between or inside sections | [redundancy-review](references/redundancy-review.md) |
+| Whether claims are supported | [claim-evidence](references/claim-evidence.md) |
+| Revise or self-review a whole paper (改论文、投稿前自查) | [manuscript-revision](references/manuscript-revision.md), plus the rows above for every section the manuscript contains, examples included |
+
+When the request names this skill but no section or task:
+
+- A whole manuscript was supplied, or the request is to improve or revise the
+  paper: run the whole-paper revision in
+  [manuscript-revision](references/manuscript-revision.md).
+- One section or excerpt was supplied: use that section's row.
+- Nothing shows which is meant: ask one question about the scope before
+  starting.
+
+Read multiple rows when the task requires them. For a narrow edit, use the
+relevant guidance without expanding the work beyond the requested scope.

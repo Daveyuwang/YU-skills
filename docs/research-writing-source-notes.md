@@ -20,6 +20,29 @@ line of thought, paragraph purpose, sentence motivation, flow, and consistent
 terms, including “一段文字一定要表达好一件事情.” The skill adapts these
 points without removing necessary notation or reproducibility details.
 
+On 2026-12-06 YU asked to fill in both guides. Flow review gained the three
+reader questions, the signal that a hard-to-write reverse outline means an
+unclear claim or topic sentences, the transition words grouped by
+relationship, and a worked check on the incoherent paragraph from page 2 of
+the method guide. The Methods guide gained the list of common problems from
+page 1 and the rule that a symbol no formula uses is not written. The
+before-and-after pairs on pages 4 and 5 (notation, overview) and the density
+example on page 3 moved into
+[method examples](../skills/research-writing/references/method-examples.md)
+with their moves; the paper behind the pairs is not named in the slides.
+
+The same day YU asked that agents reach all of this through disclosure and
+retrieval, and that writing flow with connectives (hence, thus, therefore, in
+addition, so, whereas, though, although, but, despite, not limited to these)
+with logic consistency, no redundancy and no unnecessary repetition. The
+skill description gained the revision triggers, SKILL.md gained a routing
+table that names every file to read for each request and a rule for a bare
+mention of the skill, whole-paper revision now reads every section's guide
+and examples as a fixed step, and flow review gained the connective rule and
+a logic-consistency check. Fresh agents were given seven requests (bare
+mention, introduction, method, experiments, related work and limitations,
+revise the paper, flow) and their file logs checked.
+
 ## YU's writing notes
 
 - **Titles and abstracts:** Start titles from meaningful task, problem, and
@@ -31,6 +54,27 @@ points without removing necessary notation or reproducibility details.
   State the challenge early when natural, but give prior work enough context
   when needed. Present the actual contribution rather than an artificial
   sequence of patches to a naive solution.
+- **Introduction examples (2026-12-06):** YU pasted the full introduction note
+  again and asked to fill what the first adaptation left out, adding that an
+  agent must be able to use the note's examples and apply them. Restored: the
+  purpose of the challenge discussion (leave the reader curious how it can be
+  solved), the reason against building up from a naive solution, the two
+  paragraph plans, and a revise step. The note's excerpts (a 6DoF pose
+  estimation chain, ManhattanSDF, Deep Snake, Seeing a Rose in Five Thousand
+  Ways, Neural Body, DreamBooth, and an unnamed 3D GAN counterexample) moved
+  into [introduction examples](../skills/research-writing/references/introduction-examples.md)
+  with the moves each makes and how to apply them. Paper attributions follow
+  the note where it names the paper; DreamBooth and the arXiv links were
+  matched against arXiv titles and abstracts. The fill-in sentence templates
+  were left out so drafts borrow moves rather than wording. A second pass the
+  same day, after YU asked whether every note was taken in, added the rule
+  that an incremental contribution is not written as patches either, the
+  importance marks (重要) on backward questions 1 and 3 and on the advantages
+  and insight, the root-cause form of the general-challenge sentence, and the
+  full five-step 3D GAN counterexample with the notes' "generally not
+  recommended" wording. Two choices stayed as the agent's: the fill-in
+  templates are not included, and an earlier use of the insight is framed as
+  motivation rather than as backing (the notes: 背书).
 - **Technical challenges:** The notes distinguish established tasks with prior
   methods, earlier versions of an insight, and new tasks or settings. Explain
   limitations with their technical causes and credit related work. The
@@ -47,11 +91,47 @@ points without removing necessary notation or reproducibility details.
   Draft the design first, then add the other elements. The final order can
   differ. The overview connects the setting and core contribution to the
   figure and module roadmap.
+- **Method examples (2026-12-06):** YU pasted the full method note. Added to
+  the [Methods guide](../skills/research-writing/references/method-writing.md):
+  the importance mark on planning each subsection's three parts, the
+  problem-driven motivation, the two-part design (structures, then the
+  forward process from input to output), an implementation-details section,
+  the method figure's job (show the novelty, leave understanding to the text),
+  and the paragraph and sentence checks. The overview excerpts moved into
+  [method examples](../skills/research-writing/references/method-examples.md)
+  with their moves. Neural Scene Flow Fields and Dynamic MLP Maps are
+  attributed by content and arXiv abstracts; the note does not name them. The
+  note links a private flow document, which the skill does not include;
+  [flow review](../skills/research-writing/references/flow-review.md) covers
+  sentence flow.
 - **Experiments:** Plan relevant comparisons, component and design-choice
   ablations, and applications or demos. Captions should identify settings and
   notation. YU prefers single-column figures and tables on the right of a
   two-column layout when practical. A demo shows capability in its conditions;
   it does not by itself establish general performance or an upper bound.
+- **Notes pasted again (2026-12-06):** YU pasted the experiments, related
+  work, conclusion and revision notes. Added: the ablation rationale (readers
+  care about core contributions and wonder whether design choices help), the
+  demo principles (aim at the downstream community, push to newer and harder
+  data, interactive demos), and
+  [experiments examples](../skills/research-writing/references/experiments-examples.md)
+  that describe the linked papers' experiment designs from their experiments
+  sections (NeRF in the Wild, NeRF, Dynamic MLP Maps, the dynamic-humans-in-
+  minutes paper, Vid2Avatar); the Neural Body and AniNeRF remarks are kept as
+  the notes' own assessments. Related work: the closest-papers step is marked
+  most important, since reviewers reject papers that miss them. Conclusion:
+  the reason to write limitations (reviewers count their absence as a
+  weakness), the rule to write task-goal or setting limitations rather than
+  technical defects, and the notes' limitation example from Dynamic MLP Maps,
+  which the first adaptation had used as a caution and now serves as the
+  model with its moves. A technical limitation that changes how a claim reads
+  is still reported, as a condition at the claim or in the appendix (the
+  agent's reconciliation with the claim-evidence rule). Revision: the
+  contribution question again asks whether the targeted failure cases are
+  common and well known, reversing the first adaptation, and the claim check
+  notes that a wrong claim in the abstract or introduction can be enough to
+  reject a paper. The notes link several private Notion pages and a demo
+  video, which the skill does not include.
 - **Related work and conclusion:** Discuss the closest papers first, then
   organize them by relevant topics. Consider meaningful limits of the task or
   setting. The linked [limitations discussion](https://github.com/pengsida/learning_research/issues/12)

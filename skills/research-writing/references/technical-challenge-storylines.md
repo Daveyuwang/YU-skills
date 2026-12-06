@@ -54,19 +54,16 @@ A new task or setting can still have related prior work. Describe the precise
 gap without assuming that no methods exist anywhere; support claims about
 novelty and the literature, or flag them as unresolved to the author.
 
-## Example papers
+## Examples
 
-YU supplied these examples to study how an introduction develops a challenge:
-
-- [Seeing a Rose in Five Thousand Ways](https://arxiv.org/html/2212.04965)
-  sets out the goal, explains several constraints of learning from one image,
-  and relates them to earlier approaches.
-- [NeRF in the Wild](https://arxiv.org/pdf/2008.02268) identifies assumptions
-  of an established method and explains why those assumptions are challenged
-  by an unconstrained setting.
-
-Both discuss relevant earlier work. Use them as illustrations of structure,
-not as citations to insert into an unrelated manuscript.
+[Introduction examples](introduction-examples.md) holds excerpts for each
+pattern: the pose-estimation chain for pattern 1, Deep Snake and ManhattanSDF
+for pattern 2, and Seeing a Rose in Five Thousand Ways for pattern 3, with the
+moves each one makes and how to apply them. Read the matching example before
+drafting or reviewing the challenge paragraphs, and compare the draft with it
+move by move. [NeRF in the Wild](https://arxiv.org/pdf/2008.02268) is a second
+example of pattern 3: it identifies assumptions of an established method and
+explains why an unconstrained setting breaks them.
 
 ## Across all three
 

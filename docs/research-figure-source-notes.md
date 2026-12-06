@@ -18,6 +18,12 @@ were not made universal rules. The reusable lessons are to follow the actual
 method and evidence, prioritize the core module, place feedback locally, keep
 examples subordinate, and inspect the rendered result at its final size.
 
+On 2026-12-06 YU's method note added that the method figure's job is to show
+the novelty while the Methods text carries understanding: it should not look
+like prior pipeline figures, and when the whole pipeline is not novel the
+novel module is the focus. The pipeline reference states this with the
+condition that reused parts stay recognizable and the figure stays accurate.
+
 In November 2026, YU asked for more standardized diagram structures, reusable
 graphics similar to Canva elements, and a possible Canva agent workflow. The
 skill now offers structured diagram conventions as a conditional mode and

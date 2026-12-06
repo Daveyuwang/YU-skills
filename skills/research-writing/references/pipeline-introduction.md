@@ -27,9 +27,12 @@ instead of inventing a mechanism, observation, result, or comparative benefit.
 - Describe what the essential steps do and how they connect, even when the
   pipeline is simple. Make the relevant inputs, operations, and outputs clear
   when needed to understand the contribution. Do not substitute abstract
-  insights or novel-sounding module names for the actual process. YU cautions
-  against “把pipeline步骤讲得新奇.” Explain the intended advantage, while
-  reserving detailed implementation for the Methods section.
+  insights or novel-sounding module names for the actual process. YU's notes
+  list the opposite style, which makes simple pipeline steps sound novel
+  (把pipeline步骤讲得新奇), as generally not recommended: aim to explain in
+  the introduction how the core contribution actually works. Explain the
+  intended advantage, while reserving detailed implementation for the Methods
+  section.
 - Separate a design rationale or anticipated advantage from a demonstrated
   experimental result. State comparisons and conditions only as supported.
 - If an appropriate teaser exists, refer to its actual figure number and use
@@ -40,6 +43,12 @@ instead of inventing a mechanism, observation, result, or comparative benefit.
 
 These patterns can overlap. Select and combine them according to the actual
 contributions, rather than forcing the work into a fixed template.
+
+Each pattern has a worked excerpt in
+[introduction examples](introduction-examples.md) (Neural Body, DreamBooth,
+Deep Snake), together with a counterexample that names modules without their
+steps. Read the matching one before drafting or reviewing, and check the draft
+against its moves.
 
 ### One contribution, multiple advantages
 

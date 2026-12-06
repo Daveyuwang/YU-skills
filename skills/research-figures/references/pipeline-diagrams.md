@@ -6,6 +6,17 @@ only when they exist in the work. Draw the general process clearly; use
 specific examples as local explanations rather than substitutes for the
 method itself.
 
+## Show what is new
+
+For a paper's method figure, YU's notes give the figure a different job from
+the text: the figure shows the novelty, and the Methods text makes the reader
+understand. Draw it so it does not look like prior methods' pipeline figures,
+with the difference coming from what is actually new. If the pipeline as a
+whole is not very novel, make the novel module the visual focus. Several
+small figures can replace one large figure, at some cost to the paper's look.
+Reused parts stay recognizable as reused, and the rules below still apply:
+the figure must match the method and read correctly.
+
 ## Establish the flow
 
 1. Map the starting point, main path, important dependencies, and any real

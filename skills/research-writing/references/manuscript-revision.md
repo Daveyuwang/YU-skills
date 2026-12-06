@@ -8,17 +8,39 @@ manuscript; for an excerpt or a narrow edit, adapt only the relevant questions.
 
 1. Read the manuscript and available evidence. Identify the central claims,
    contributions, and the scope of the material that can actually be checked.
-2. Write a tailored self-review question list covering the five groups below.
+2. Read the guide and the examples for every section the manuscript contains
+   (the table below), before judging any section. This step is not optional
+   and does not depend on whether the task is to review or to rewrite: a
+   whole-paper pass without the examples misses what the examples show. In
+   the findings, name the example each section-level point rests on.
+3. Write a tailored self-review question list covering the five groups below.
    For an editable working manuscript, append it as a clearly marked temporary
    section at the end of the paper. Keep a LaTeX document structurally valid;
    if there is an `\end{document}`, place the section before it.
-3. Use the questions to prioritize and make the requested revisions. Resolve
+4. Use the questions to prioritize and make the requested revisions. Resolve
    what the supplied material supports; identify missing evidence, proposed
    experiments, or design issues that prose alone cannot fix. Do not invent
    results or treat an unanswered question as an established flaw.
-4. Revisit the questions and tell the author about consequential unresolved
+5. Check the whole paper for flow with explicit connectives, logic
+   consistency, redundancy and unnecessary repetition, using
+   [flow review](flow-review.md) and [redundancy review](redundancy-review.md).
+6. Revisit the questions and tell the author about consequential unresolved
    issues. Keep the working list out of a clean submission-ready deliverable
    if one is requested, while preserving it separately when appropriate.
+
+The guides and examples to read in step 2:
+
+| Section | Guide and examples |
+| --- | --- |
+| Introduction | [introduction-writing](introduction-writing.md), [technical-challenge-storylines](technical-challenge-storylines.md), [pipeline-introduction](pipeline-introduction.md), [introduction-examples](introduction-examples.md) |
+| Related work | [related-work-writing](related-work-writing.md) |
+| Method | [method-writing](method-writing.md), [method-examples](method-examples.md) |
+| Experiments | [experiments-writing](experiments-writing.md), [experiments-examples](experiments-examples.md) |
+| Conclusion and limitations | [conclusion-writing](conclusion-writing.md) |
+| Abstract and title | [abstract-writing](abstract-writing.md), [title-writing](title-writing.md) |
+
+If the manuscript is too long to hold with every guide at once, go section
+by section: read one section's row, review that section, then move on.
 
 If the user requests review only or does not want embedded notes, present the
 questions and findings separately without editing the manuscript. Do not claim
@@ -32,14 +54,18 @@ What new knowledge, capability, or meaningful contribution does the reader
 gain? Are the approach and its likely improvement already well explored or
 predictable from closely related work? If the method is straightforward,
 what supported insight, setting, or practical value makes it worth reporting?
-An often-encountered failure case can itself be important; assess the novelty
-and value of the explanation or solution, not the rarity of the failure.
+Are the failure cases the paper targets common, well-known ones, so that
+solving them adds little the reader did not know? Is the technique already
+well explored, its improvement predictable, or the method straightforward?
+What matters is whether the explanation or solution is new, not how rare the
+failure is.
 
 ### 2. Clarity and reproducibility
 
 Can the intended reader understand and reproduce the relevant method and
-experiments from the supplied details? Are the roles, motivations, and
-connections of important modules clear? Identify missing technical information
+experiments from the supplied details, or are technical details missing? Does
+every module have a motivation? Are the roles and connections of important
+modules clear? Identify missing technical information
 instead of guessing it.
 
 ### 3. Strength of results
@@ -49,7 +75,8 @@ to appropriate baselines and variability? Even when a method performs better,
 are its absolute results adequate for the intended use? Consider the relevant
 setting and tradeoffs; a small numerical gain is not automatically unimportant.
 Trace the claims, especially in the abstract and introduction, to the results
-and conditions that support them; use [claim–evidence checks](claim-evidence.md)
+and conditions that support them: a wrong or unsupported claim there is
+enough for some reviewers to reject the paper; use [claim–evidence checks](claim-evidence.md)
 for the detailed process.
 
 ### 4. Completeness of evaluation

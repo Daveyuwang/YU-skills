@@ -13,7 +13,8 @@ Consider three complementary questions:
 2. **Ablation:** What do the key contributions, modules, and design choices
    contribute, and under which conditions?
 3. **Applications and demos:** Which meaningful or challenging cases reveal
-   the method's capabilities and practical value?
+   the method's capabilities and practical value, and how far can the method
+   be pushed?
 
 Select the questions and experiments that fit the actual work; not every
 paper needs all three forms. Distinguish experiments that have been completed
@@ -35,6 +36,11 @@ from proposed ones, and do not invent data, results, or claims.
 
 ## Ablations and sensitivity
 
+A paper has a few core contributions and a number of design choices inside
+each module. Readers care most about how the core contributions affect
+performance, and they wonder whether the design choices really help. The
+ablations usually answer both, in two parts.
+
 - Test the core contributions and important components against the complete
   method. A central table, optionally paired with qualitative comparisons, can
   show their effects together.
@@ -48,6 +54,13 @@ from proposed ones, and do not invent data, results, or claims.
   of tables or figures.
 
 ## Applications and demonstrations
+
+YU's notes tie demos and applications closely to a paper's impact. Aim them at
+the downstream research community and work out what that community cares
+about. Once the method works on its target data, try it on more, newer and
+harder data to find its limits: readers want to see how far a method can go,
+and showing that is a real contribution. An interactive demo, for example on
+Hugging Face, also draws attention to the paper.
 
 Choose meaningful applications or challenging cases that expose the method's
 distinctive capabilities. Describe the input, conditions, and any selection
@@ -70,8 +83,11 @@ formal upper bound. Connect the demo to the paper's main contribution.
 
 For detailed table design, use [research tables](research-tables.md).
 
-For examples of component and sensitivity ablations, see
-[NeRF, Section 6.4](https://arxiv.org/pdf/2003.08934) and
-[Learning Neural Volumetric Representations of Dynamic Humans in Minutes, Section 4.3](https://arxiv.org/pdf/2302.12237).
-These illustrate possible organization; they are not required templates or
-citations for unrelated work.
+## Use the examples
+
+Before planning experiments or reviewing an experiments section, read
+[experiments examples](experiments-examples.md): variants of the method when
+no baseline exists, main and per-module ablation tables, and demos on harder
+data. Compare the plan with the matching example and name the example a
+suggested experiment follows. The examples illustrate organization; they are
+not required templates or citations for unrelated work.
