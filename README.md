@@ -25,6 +25,7 @@ experiment, or check whether a paper’s evidence supports its claims.
 
 - [Clear writing](skills/clear-writing/SKILL.md) revises English or Chinese prose for clarity and concision.
 - [Research ideas](skills/research-ideas/SKILL.md) turns a research question into a novelty assessment and an experiment plan.
+- [Research loop](skills/research-loop/SKILL.md) builds a runnable baseline table, searches for better designs, and checks what the strongest candidate contributes. Try `$yu-skills:research-loop` with a topic, paper, or existing run table.
 - [Research writing](skills/research-writing/SKILL.md) shapes manuscript sections, tables, and claims around the evidence.
 - [Research figures](skills/research-figures/SKILL.md) develops scientific plots and method diagrams.
   For Matplotlib examples from published papers and the companion `scientific-figure-making` skill, see Chen Liu’s [figures4papers](https://github.com/ChenLiu-1996/figures4papers).

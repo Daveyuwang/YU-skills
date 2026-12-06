@@ -32,6 +32,8 @@ out YU's decision.
   method diagrams.
 - Use `yu-skills:research-ideas` to find a research question or motivation,
   assess novelty, or plan implementation and experiments for a chosen idea.
+- Use `yu-skills:research-loop` to run a benchmark-driven project, reproduce
+  strong baselines, or search and refine designs against a measured comparator.
 - Use `yu-skills:research-integrity` for a requested audit of manuscript
   consistency, claims, or experimental evidence.
 - Use `yu-skills:oss-ideas` to find, compare, validate, or commit to an

@@ -27,5 +27,8 @@ For research-idea discovery, novelty assessment, or implementation and
 experiment planning for a chosen direction in this repository, use the
 [research-ideas skill](skills/research-ideas/SKILL.md).
 
+For a benchmark-driven project that needs runnable baselines or a search for
+better designs, use the [research-loop skill](skills/research-loop/SKILL.md).
+
 For a requested paper-integrity or evidence audit in this repository, use the
 [research-integrity skill](skills/research-integrity/SKILL.md).

@@ -35,6 +35,9 @@ and evidence honestly.
   Treat the direction as a working hypothesis instead of restarting a general
   novelty review.
 
+For a request to build a runnable baseline table and search for better
+designs, use the companion `research-loop` skill if installed.
+
 Follow the user's requested scope and any later change of direction. Separate
 facts from hypotheses, proposed tests from completed results, and verified
 literature from material that could not be inspected. Do not invent citations,
