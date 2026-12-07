@@ -6,7 +6,7 @@ description: >-
   experiments and ablation plans, experimental results, conclusions and
   limitations, and for revising a whole paper before submission with a
   self-review, including 论文写作、摘要、引言、相关工作、方法、实验、结论、
-  局限、论文润色、改论文、投稿前自查、实验组织 and 论文表格.
+  局限、论文润色、改论文、缩写论文、投稿前自查、检查论文、实验组织 and 论文表格.
 ---
 
 # Research Writing
@@ -19,19 +19,25 @@ language and context of the task.
 ## Working principles
 
 - **Center the strongest supported contribution.** Make the work's specific
-  value and the conditions in which it matters clear. Organize the narrative
-  around the problem, approach, and evidence rather than the chronological
-  history of the project. Match claims and comparisons to the evidence; if
-  the original framing exceeds what the results support, narrow or reconsider
-  it and make substantive changes visible to the author. Avoid unnecessary
+  value and the conditions in which it matters clear. Organize the narrative by
+  logic rather than the chronological history of trial-and-error research:
+  establish what problem exists in prior work, why it matters, and why the
+  method solves it before detailing how the method works (先讲清楚为什么做，
+  再讲具体怎么做). Match claims and comparisons to the evidence; if the
+  original framing exceeds what the results support, narrow or reconsider it
+  and make substantive changes visible to the author. Avoid unnecessary
   self-undermining language. Delete a sentence that exists only to pre-empt
   criticism and does not advance the argument, while keeping the core claims.
   Keep the conditions a reader needs to interpret a result, and move a
   disclosure the paper still owes (a preset outcome, a robustness check) to
   the appendix when it does not carry the main line.
-- **Write for the reader.** Provide the background and definitions the
-  intended audience needs, and make the relationship between the section's
-  purpose, its paragraphs, and their supporting explanations visible.
+- **Write for the reader.** Minimize the reader's cognitive cost
+  (尽量降低理解成本). Technical rigor and readability do not conflict: explain
+  complex problems and mechanisms in clear, accurate prose so even researchers
+  outside the subfield can tell what the paper studies and why it matters.
+  Provide needed background and definitions, and make the relationship
+  between the section's purpose, its paragraphs, and their supporting
+  explanations visible.
 - **Give each paragraph a job.** Make its main point easy to recognize, keep
   its content relevant to that point, and connect it to the surrounding
   argument. Use topic sentences where they help, without imposing the same
@@ -42,10 +48,17 @@ language and context of the task.
   though, although, but and despite, chosen to match the actual logic;
   connecting words alone cannot repair a missing explanation.
 - **Keep the logic consistent.** Claims, conditions, terms and numbers agree
-  everywhere they appear, and no later sentence contradicts an earlier one.
+  everywhere they appear, and no later sentence contradicts an earlier one. Keep
+  one thread running through the whole paper: the challenges raised in the
+  introduction must map to solutions in the method, evidence in the
+  experiments, and closure in the conclusion.
 - **Allocate detail by importance.** Explain the central ideas and mechanisms
   enough to understand them; compress routine or distracting details where
-  doing so does not sacrifice accuracy or necessary reproducibility.
+  doing so does not sacrifice accuracy or necessary reproducibility. Keep the
+  abstract and introduction free of dense numbers and uninformative confidence
+  intervals, leaving full numerical breakdowns and uncertainty intervals to
+  the experiments unless the venue requires them or an interval carries a
+  core claim.
 - **Say each thing once.** Give every claim, definition, condition, and number
   one home, and let other places point to it or restate it only at a
   different level of detail. Remove redundancy and repetition (冗余、重复)

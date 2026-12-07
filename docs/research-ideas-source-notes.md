@@ -27,3 +27,13 @@ condition for substantive overlap or evidence against the core claim.
 > 请围绕这个方向讨论：核心主张需要什么样的实现来支撑，哪些设计选择最关键，应该设置什么基线、消融和诊断实验，以及什么结果能够支持或挑战我们的解释。遇到技术困难、相似工作或实验风险时，先尝试提出仍然保留核心思想的调整方案，并说明各方案的代价和验证方式；不要仅因存在困难或不确定性，就轻易建议放弃方向或换一个故事。
 >
 > 请明确区分“需要通过实验回答的不确定性”“可以通过实现调整解决的问题”和“可能动摇核心主张的关键风险”。对于最后一类，请给出具体依据、最小验证实验和可能的修正路径。只有当关键证据确实表明核心主张难以成立时，再建议重新考虑方向。我们的目标是建设性地推进这个 idea，同时用严格的实现和实验检验它。
+
+## Simplicity and evidence-driven experiments (2026-12-07)
+
+YU added that researchers should not add method or mathematical complexity
+merely to look novel when a simple approach solves a valuable problem, and that
+each experiment or figure must answer a specific question supporting the core
+thesis rather than accumulating results. Updated
+[SKILL.md](../skills/research-ideas/SKILL.md),
+[implementation planning](../skills/research-ideas/references/implementation-planning.md),
+and [novelty](../skills/research-loop/references/novelty.md).

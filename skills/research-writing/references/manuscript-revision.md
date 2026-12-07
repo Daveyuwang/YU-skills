@@ -21,9 +21,11 @@ manuscript; for an excerpt or a narrow edit, adapt only the relevant questions.
    what the supplied material supports; identify missing evidence, proposed
    experiments, or design issues that prose alone cannot fix. Do not invent
    results or treat an unanswered question as an established flaw.
-5. Check the whole paper for flow with explicit connectives, logic
-   consistency, redundancy and unnecessary repetition, using
-   [flow review](flow-review.md) and [redundancy review](redundancy-review.md).
+5. Check the whole paper for an end-to-end thread (mapping introduction
+   challenges to method solutions, experiment evidence, and conclusion
+   responses), flow with explicit connectives, logic consistency, redundancy
+   and unnecessary repetition, using [flow review](flow-review.md) and
+   [redundancy review](redundancy-review.md).
 6. Revisit the questions and tell the author about consequential unresolved
    issues. Keep the working list out of a clean submission-ready deliverable
    if one is requested, while preserving it separately when appropriate.
@@ -58,7 +60,9 @@ Are the failure cases the paper targets common, well-known ones, so that
 solving them adds little the reader did not know? Is the technique already
 well explored, its improvement predictable, or the method straightforward?
 What matters is whether the explanation or solution is new, not how rare the
-failure is.
+failure is. Complexity is not novelty: if a simple method effectively solves a
+valuable problem, preserve its simplicity instead of adding extra modules or
+gratuitous mathematical formality.
 
 ### 2. Clarity and reproducibility
 
@@ -77,7 +81,9 @@ setting and tradeoffs; a small numerical gain is not automatically unimportant.
 Trace the claims, especially in the abstract and introduction, to the results
 and conditions that support them: a wrong or unsupported claim there is
 enough for some reviewers to reject the paper; use [claim–evidence checks](claim-evidence.md)
-for the detailed process.
+for the detailed process. At the same time, trim dense numerical lists and
+uninformative confidence intervals from the abstract and introduction so those
+sections carry headline takeaways rather than table dumps.
 
 ### 4. Completeness of evaluation
 

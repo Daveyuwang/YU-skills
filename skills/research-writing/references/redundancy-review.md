@@ -15,8 +15,12 @@ different work:
 - The abstract, the introduction, and the results can report the same
   headline findings, and the numbers must agree exactly. The abstract states
   the finding, the introduction adds its conditions and what it means for the
-  contribution, and the results give the full evidence. The same numbers are
-  fine. The same sentences are not.
+  contribution, and the results give the full evidence. Keep the abstract and
+  introduction to a few headline numbers rather than copying dense numerical
+  lists or uninformative confidence intervals from the results (retain an
+  interval there only when the venue requires it or it backs a core claim).
+  Repeating those selective headline numbers is fine; repeating the same
+  sentences is not.
 - The conclusion returns to the central takeaway at a higher level. It does
   not copy the abstract or report the results again.
 - A caption can restate a definition or a condition so that the figure or

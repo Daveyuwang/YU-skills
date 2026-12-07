@@ -13,6 +13,9 @@ against them first; [method examples](method-examples.md) shows each one.
 - Information density is wrong: unimportant content is long and important
   content is brief.
 - Notation is overused.
+- Artificial complexity: extra modules, steps, or formal mathematics added to
+  make a simple solution look novel. Complexity does not equal novelty; if a
+  simple mechanism solves a valuable problem well, explain it directly.
 - The text dives into technical details with no overview. Before readers see
   the whole, details are like the blind men and the elephant (盲人摸象).
 - Motivation is missing: the reader cannot tell why the design is this way.

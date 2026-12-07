@@ -153,6 +153,29 @@ revise the paper, flow) and their file logs checked.
   draft with YU: which restatements serve the reader, where sections tend to
   repeat one another, and what repeats inside a section. The list of cases is
   the agent's consolidation, not YU's wording.
+- **Dense numbers and confidence intervals (2026-12-07):** YU asked to add the
+  rule that the abstract and introduction should avoid dense numbers and
+  uninformative confidence intervals. Added this guidance to
+  [SKILL.md](../skills/research-writing/SKILL.md),
+  [abstract writing](../skills/research-writing/references/abstract-writing.md),
+  [introduction writing](../skills/research-writing/references/introduction-writing.md),
+  [redundancy review](../skills/research-writing/references/redundancy-review.md),
+  and
+  [manuscript revision](../skills/research-writing/references/manuscript-revision.md),
+  keeping exceptions when the venue requires intervals or an interval carries
+  a core claim.
+- **Paper story, thread, simplicity, evidence, and readability (2026-12-07):**
+  YU added five core principles: logic-driven presentation answering why before
+  how instead of research chronology; an end-to-end thread aligning
+  introduction challenges, method solutions, experiments, and conclusion; no
+  artificial method or mathematical complexity to look novel; experiments and
+  figures serving specific questions and claims rather than piling up results;
+  and lowering the reader's cognitive cost without sacrificing rigor. Added to
+  [SKILL.md](../skills/research-writing/SKILL.md),
+  [flow review](../skills/research-writing/references/flow-review.md),
+  [manuscript revision](../skills/research-writing/references/manuscript-revision.md),
+  [method writing](../skills/research-writing/references/method-writing.md), and
+  [experiments writing](../skills/research-writing/references/experiments-writing.md).
 
 The contribution-focused framing also reflects YU's global
 `anti-defensive-writing` preference. The skill contains the operational

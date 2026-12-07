@@ -6,6 +6,12 @@ depth to the task, available results, field, and venue.
 
 ## Plan the evidence
 
+Experiments exist to supply evidence for the core thesis, not to accumulate
+results. Before designing an experiment or planning a figure, ask: what
+specific question does this experiment answer, and which claim in the paper
+does this figure support? Keep only analyses that advance or test the central
+argument.
+
 Consider three complementary questions:
 
 1. **Comparison:** How does the method perform against relevant alternatives

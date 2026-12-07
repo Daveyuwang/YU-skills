@@ -11,11 +11,14 @@ it instead of presenting completed work as a new proposal.
 
 1. Translate the central claim into the implementation and evidence it needs.
    Identify the core mechanism, important design choices, assumptions, and
-   practical constraints.
-2. Plan relevant baselines, ablations, and diagnostic experiments. Specify
-   what observations would support the claimed effect and what would challenge
-   the proposed explanation. Make comparisons and controls appropriate to the
-   actual task and resources.
+   practical constraints. Keep the design as simple as the problem allows: do
+   not add extra modules or mathematical complexity merely to appear novel.
+2. Plan relevant baselines, ablations, and diagnostic experiments. Before adding
+   an experiment or figure, specify the exact question it answers and which
+   part of the central claim it supports; avoid running experiments just to
+   pile up results. Specify what observations would support the claimed effect
+   and what would challenge the proposed explanation. Make comparisons and
+   controls appropriate to the actual task and resources.
 3. When difficulties arise, first consider adjustments that preserve the core
    idea. Explain the tradeoffs and the smallest useful test for each serious
    option. Distinguish a proposed experiment from a completed result.

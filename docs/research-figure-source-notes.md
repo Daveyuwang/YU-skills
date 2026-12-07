@@ -35,3 +35,7 @@ YU prefers Flaticon first, SVG Repo second, and The Noun Project as an
 optional fallback for icons. YU supplied the [Flaticon AI robot example](https://www.flaticon.com/free-icon/ai_2814666)
 to show when a free PNG can be useful. The skill checks the format and terms
 on each selected asset.
+
+On 2026-12-07, YU emphasized that figures exist to support specific claims or
+clarify the core contribution rather than pile up plots. Added this pre-design
+check to [SKILL.md](../skills/research-figures/SKILL.md).

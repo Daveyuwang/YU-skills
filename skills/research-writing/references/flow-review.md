@@ -6,15 +6,17 @@ the sequence, and see how each part advances the section's purpose?
 
 ## Read as the reader
 
-A draft makes sense to its author because the author wrote it. Before any
-other check, reread it as someone who knows less about the topic, and ask:
+A draft makes sense to its author because the author wrote it. Technical
+rigor and readability do not conflict: lower the reader's effort by stating
+complex problems in plain, precise prose. Before any other check, reread the
+draft as someone who knows less about the topic, and ask:
 
-- Would a reader from the intended audience understand the vocabulary and
-  the terms as they are used here?
+- Would someone outside the subfield understand what the paper studies, why
+  it matters, and what each key term means as used here?
 - How does each paragraph connect back to the central claim, and is that
   connection easy to see?
-- Would someone outside the subfield understand what the passage is trying
-  to say?
+- Where does notation, jargon, or buried structure force the reader to guess
+  what could be stated directly?
 
 ## Reverse outline (反向提纲)
 
@@ -110,6 +112,11 @@ neighboring sentences:
   each sentence reads well.
 - **Numbers.** The same quantity has the same value and the same unit in the
   abstract, text, tables and captions.
+- **End-to-end thread (主线闭环).** Across a full paper, check that one
+  thread connects all sections: each challenge posed in the introduction has a
+  matching solution in the method, supporting evidence in the experiments, and
+  an answer in the conclusion. Flag orphaned challenges, extra modules that
+  address no stated problem, or experiments that test unrelated questions.
 - **Reasoning.** Each conclusion follows from what was stated before it. A
   step the reader has to supply is a gap; a later sentence that undoes an
   earlier one is a contradiction.

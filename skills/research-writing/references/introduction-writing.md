@@ -101,4 +101,8 @@ follows.
 ## Revise
 
 An introduction usually needs several passes. After drafting, run the
-[reverse outline](flow-review.md) on it and revise.
+[reverse outline](flow-review.md) on it and revise. Check that representative
+evidence stays focused on the main takeaway and at most a few headline numbers:
+trim dense numerical lists, per-dataset breakdowns, and uninformative
+confidence intervals that belong in the experiments section (unless the venue
+requires them or an interval directly backs a central claim).

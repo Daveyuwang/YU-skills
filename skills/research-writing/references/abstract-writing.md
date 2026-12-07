@@ -46,7 +46,10 @@ paper; do not turn the abstract into an exhaustive inventory.
   bridge it to the challenge so the reader does not encounter an unexplained
   jump. Avoid describing every implementation step.
 - State why the contribution matters and include the strongest relevant
-  evidence available. Preserve the conditions of comparisons and avoid
-  inventing metrics, results, or claims of superiority.
+  evidence available. Keep evidence in the abstract to a few headline findings
+  or numbers rather than crowding it with dense numbers, secondary metrics, or
+  uninformative confidence intervals (retain intervals only when the venue
+  requires them or an interval backs a core claim). Preserve the conditions of
+  comparisons and avoid inventing metrics, results, or claims of superiority.
 - Revise for a coherent sequence and the venue's constraints. Do not force a
   fixed number of sentences or add a formulaic opening.

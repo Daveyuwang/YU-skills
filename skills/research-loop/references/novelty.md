@@ -17,7 +17,9 @@
    raise a new question about when it works or what it costs. Specify a
    comparison where the closest method and the proposed explanation predict
    different outcomes. Retire a novelty claim when the same work already
-   establishes it and no substantive difference remains.
+   establishes it and no substantive difference remains, and do not add
+   gratuitous modules or complexity merely to manufacture novelty when a simple
+   method already solves the problem effectively.
 4. **Return to the experiment.** Add a newly identified close comparator to
    the baseline table if it changes the test. Run the discriminating comparison
    at the scale the claim requires and record what would overturn the

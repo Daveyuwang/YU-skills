@@ -14,11 +14,14 @@ the brief, existing manuscript, venue, and explicit task instructions.
 
 ## Establish the brief
 
-Identify the main message, relevant manuscript or source data, intended
-audience, required formats, final display size, and venue constraints. Infer
-what can be inferred from the supplied context; flag essential missing
-information rather than inventing it. For a revision, preserve the useful
-parts of the existing design and change what the task calls for.
+Before creating a figure, ask which specific claim or question in the paper
+it supports. Figures exist to provide evidence or clarify the central
+contribution, not to fill space or accumulate extra plots. Identify the main
+message, relevant manuscript or source data, intended audience, required
+formats, final display size, and venue constraints. Infer what can be inferred
+from the supplied context; flag essential missing information rather than
+inventing it. For a revision, preserve the useful parts of the existing design
+and change what the task calls for.
 
 When visual references are useful, consider relevant examples from the same
 field and other fields. Extract helpful techniques for flow, hierarchy,
