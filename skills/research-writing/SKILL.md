@@ -127,3 +127,7 @@ When the request names this skill but no section or task:
 
 Read multiple rows when the task requires them. For a narrow edit, use the
 relevant guidance without expanding the work beyond the requested scope.
+
+For an active literature review or evidence-grounded manuscript workflow with
+a locked protocol, search log, verified evidence table, contradiction log, and
+AI-use audit log, use the companion `research-literature` skill if installed.

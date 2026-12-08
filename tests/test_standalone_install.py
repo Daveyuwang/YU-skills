@@ -26,3 +26,6 @@ class StandaloneInstallTests(unittest.TestCase):
 
     def test_research_loop_guides_resolve_with_only_one_skill_installed(self):
         self.check_standalone_guides("research-loop")
+
+    def test_research_literature_guides_resolve_with_only_one_skill_installed(self):
+        self.check_standalone_guides("research-literature")

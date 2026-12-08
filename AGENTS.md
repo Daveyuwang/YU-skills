@@ -30,5 +30,10 @@ experiment planning for a chosen direction in this repository, use the
 For a benchmark-driven project that needs runnable baselines or a search for
 better designs, use the [research-loop skill](skills/research-loop/SKILL.md).
 
+For an active literature review or evidence-grounded manuscript workflow with a
+locked protocol, search log, verified evidence table, contradiction tracking,
+and AI-use audit log, use the
+[research-literature skill](skills/research-literature/SKILL.md).
+
 For a requested paper-integrity or evidence audit in this repository, use the
 [research-integrity skill](skills/research-integrity/SKILL.md).

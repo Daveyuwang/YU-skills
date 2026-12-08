@@ -29,6 +29,12 @@ automatic, heavyweight audit.
   claims against accessible configurations, evaluation logic, data provenance,
   and result files. Matching artifacts is not a reproduction. Claim
   reproduction only if the relevant work was actually run and checked.
+- **Literature-workspace artifacts available (`protocol.md`, `search_log.csv`,
+  `evidence.xlsx` or `evidence.csv`, `contradictions.md`, `audit_log.md`):**
+  Verify that manuscript claims trace to human-verified rows, original findings
+  are not conflated with secondary citations or inferences, logged
+  contradictions are not flattened into consensus, and scope changes from the
+  protocol are transparent.
 
 State what was examined and what remains unavailable. Missing access does not
 prove a missing artifact, a failed experiment, or misconduct.

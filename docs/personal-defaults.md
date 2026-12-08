@@ -34,6 +34,11 @@ out YU's decision.
   assess novelty, or plan implementation and experiments for a chosen idea.
 - Use `yu-skills:research-loop` to run a benchmark-driven project, reproduce
   strong baselines, or search and refine designs against a measured comparator.
+- Use `yu-skills:research-literature` once a research or literature-review
+  project has started and needs a protocol-locked, evidence-grounded six-file
+  workflow (`protocol.md`, `search_log.csv`, `evidence.xlsx`,
+  `contradictions.md`, `manuscript.md`, `audit_log.md`) and AI-use disclosure
+  log.
 - Use `yu-skills:research-integrity` for a requested audit of manuscript
   consistency, claims, or experimental evidence.
 - Use `yu-skills:oss-ideas` to find, compare, validate, or commit to an
