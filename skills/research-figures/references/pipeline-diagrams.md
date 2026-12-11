@@ -31,10 +31,12 @@ the figure must match the method and read correctly.
 
 ## Group and connect
 
-- Use light dashed outlines and whitespace to group phases, subsystems, or
-  related items when that helps reading. Give group names their own space;
-  do not draw a group around every word.
-- Within a figure, use dashed boundaries consistently for grouping. Give
+- Group phases, subsystems, or related items with whitespace and one quiet
+  treatment, such as a light dashed outline or a light fill without an
+  outline, when that helps reading. When the look follows a reference
+  figure, take the grouping treatment from it. Give group names their own
+  space; do not draw a group around every word.
+- Within a figure, use one grouping treatment consistently. Give
   feedback, optional actions, or other relationships distinct and clearly
   labeled connectors. A boundary does not replace a real flow connection.
 - Keep repeated objects in consistent order, shape, and identity. Change only
@@ -49,3 +51,12 @@ correct outcomes, make those relationships visible instead of removing them
 to save space. Generalize module labels where useful, but do not invent or
 alter the supporting example. After rendering, check whether the method is
 understandable without relying on the example alone.
+
+## Keep the example and the symbols readable
+
+The design is the subject and the example illustrates it. Show the example
+as a few small notes in one colour and as counts on the paths it takes, and
+draw the branches this example does not use quietly. Keep the paper's
+symbols in the figure with a short plain phrase beside each one. The
+[figure set](figure-set.md) reference covers the example, the encodings, the
+wording, and the caption for all figures of a paper.
