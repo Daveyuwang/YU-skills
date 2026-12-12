@@ -36,6 +36,8 @@ experiment, or check whether a paper’s evidence supports its claims.
 
 ### Planning and review
 
+- [Zoom out](skills/zoom-out/SKILL.md) recovers the goal from a project's history, questions major decisions, and tests what can be removed without losing what matters.
+  The [original prompt YU shared](docs/zoom-out-original-prompt.txt) is preserved for comparison when revising the skill.
 - [Adaptive reflection](skills/adaptive-reflection/SKILL.md) revisits a research or engineering plan when new evidence changes the next step.
 - [Cross-check](skills/cross-check/SKILL.md) asks the other coding agent for an adversarial review, including ARIS reviews. It requires Python 3.10+ and both the `codex` and `claude` CLIs signed in under the same profile.
 - [Handoff](skills/handoff/SKILL.md) writes a Markdown brief that another session, agent, or teammate can pick up.

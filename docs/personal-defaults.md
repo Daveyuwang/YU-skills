@@ -17,6 +17,9 @@ out YU's decision.
   behavior that matters.
 - Use `yu-skills:reference-driven-ui` when designing or rebuilding a web
   interface that needs visual references, interaction patterns, or assets.
+- Use `yu-skills:zoom-out` for a first-principles review of an existing
+  project when YU wants to revisit the goal, challenge major decisions,
+  or simplify the project as a whole.
 - Use `yu-skills:adaptive-reflection` when framing or revising a complex
   research or engineering plan, or when repeated attempts are stuck.
 - Use `yu-skills:grill-me` when YU asks for a design interview, including
