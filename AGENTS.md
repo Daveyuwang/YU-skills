@@ -23,6 +23,9 @@ For coding tasks in this repository, use the
 For complex, multi-stage work in this repository, use the
 [adaptive-reflection skill](skills/adaptive-reflection/SKILL.md).
 
+For requests to install or run PaperBanana in this repository, use the
+[PaperBanana skill](skills/paperbanana/SKILL.md).
+
 For research-idea discovery, novelty assessment, or implementation and
 experiment planning for a chosen direction in this repository, use the
 [research-ideas skill](skills/research-ideas/SKILL.md).

@@ -30,6 +30,8 @@ experiment, or check whether a paper’s evidence supports its claims.
 - [Research writing](skills/research-writing/SKILL.md) shapes manuscript sections, tables, and claims around the evidence.
 - [Research figures](skills/research-figures/SKILL.md) develops scientific plots and method diagrams.
   For Matplotlib examples from published papers and the companion `scientific-figure-making` skill, see Chen Liu’s [figures4papers](https://github.com/ChenLiu-1996/figures4papers).
+- [PaperBanana](skills/paperbanana/SKILL.md) drafts a method diagram from text and a caption using retrieved examples and model critique.
+  Codex (`$yu-skills:paperbanana`), Claude Code (`/yu-skills:paperbanana`), and Antigravity (`/paperbanana`) can share one [PaperBanana installation](https://github.com/dwzhu-pku/PaperBanana) and provider configuration.
 - [Research integrity](skills/research-integrity/SKILL.md) checks a manuscript for inconsistent claims and gaps in its experimental evidence.
 
 ### Planning and review

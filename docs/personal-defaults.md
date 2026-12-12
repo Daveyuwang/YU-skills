@@ -28,8 +28,11 @@ out YU's decision.
   shortening, organizing experiments, or responding to reviewers in either
   language, also apply the installed `anti-defensive-writing` skill if
   available.
-- Use `yu-skills:research-figures` for paper figures, scientific plots, and
-  method diagrams.
+- Use `yu-skills:paperbanana` for PaperBanana setup and runs, or when YU
+  asks for automated method diagram drafts using retrieved examples and
+  model critique.
+- Use `yu-skills:research-figures` by default for other paper figures,
+  scientific plots, and method diagrams.
 - Use `yu-skills:research-ideas` to find a research question or motivation,
   assess novelty, or plan implementation and experiments for a chosen idea.
 - Use `yu-skills:research-loop` to run a benchmark-driven project, reproduce
