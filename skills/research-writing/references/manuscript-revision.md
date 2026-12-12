@@ -38,6 +38,7 @@ The guides and examples to read in step 2:
 | Related work | [related-work-writing](related-work-writing.md) |
 | Method | [method-writing](method-writing.md), [method-examples](method-examples.md) |
 | Experiments | [experiments-writing](experiments-writing.md), [experiments-examples](experiments-examples.md) |
+| Tables, in the body and the appendix | [research-tables](research-tables.md), [table-examples](table-examples.md) |
 | Conclusion and limitations | [conclusion-writing](conclusion-writing.md) |
 | Abstract and title | [abstract-writing](abstract-writing.md), [title-writing](title-writing.md) |
 

@@ -87,7 +87,9 @@ formal upper bound. Connect the demo to the paper's main contribution.
   Defer to the venue's format, figure readability, and placement near the
   relevant discussion; do not force a brittle layout.
 
-For detailed table design, use [research tables](research-tables.md).
+For table design, read [research tables](research-tables.md) and the
+[table examples](table-examples.md): a table of compared conditions with
+one reference row, a results table, highlighting, and appendix tables.
 
 ## Use the examples
 

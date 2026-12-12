@@ -145,6 +145,24 @@ revise the paper, flow) and their file logs checked.
   consolidates YU's preferences for sparse rules, clear labels and alignment,
   grouping, explicit attributes, captions and notes, selective highlighting,
   and editable output.
+  On 2026-12-11 YU asked for the lessons from the table revisions of early
+  December 2026 to go into this skill (「把表格的经验也写进 research-writing」).
+  The table reference gained what belongs in a table, the table of compared
+  conditions, the header check, spacing, and production rules, and
+  [table examples](../skills/research-writing/references/table-examples.md)
+  holds four worked cases with their moves. The highlighting rule changed:
+  the earlier text allowed restrained colour, and the reference now asks for
+  bold on single cells with no fills on results, after YU compared the
+  tables with those of an accepted paper in the area and settled on plain
+  bold (2026-12-08). YU's words behind other points: 「表1还是不要图形化了，
+  换回table吧。然后在table 1的基础上改进。」 (2026-12-08), 「table底部的note
+  要不要concise and clear. or even remove?」 (2026-12-01), and 「appendix的
+  写作和表格的captions. be concise and easy to understand. no redundancies」
+  (2026-12-08). YU also pointed out that the gaps between model families
+  looked odd (2026-12-08). The checks on width, type size, venue versions,
+  and repeated values come from the assistant's own misses and from one
+  question YU asked about a table (「为什么很多数值是相同的？」, 2026-12-11),
+  not from rules YU stated.
 
 - **Redundancy:** On 2026-12-03 YU asked for guidance on avoiding redundancy
   and repetition between sections and inside a section, calling it a very

@@ -109,7 +109,8 @@ the reply name the examples used. Do not work from this file alone.
 | Introduction | [introduction-writing](references/introduction-writing.md), [technical-challenge-storylines](references/technical-challenge-storylines.md), [pipeline-introduction](references/pipeline-introduction.md), [introduction-examples](references/introduction-examples.md) |
 | Related work | [related-work-writing](references/related-work-writing.md) |
 | Method section or method figure | [method-writing](references/method-writing.md), [method-examples](references/method-examples.md) |
-| Experiments: what to run, results text, captions, layout | [experiments-writing](references/experiments-writing.md), [experiments-examples](references/experiments-examples.md); for tables also [research-tables](references/research-tables.md) |
+| Experiments: what to run, results text, captions, layout | [experiments-writing](references/experiments-writing.md), [experiments-examples](references/experiments-examples.md); for tables also the next row |
+| Table: design, restyle, review, captions and notes, highlighting, appendix tables | [research-tables](references/research-tables.md), [table-examples](references/table-examples.md) |
 | Conclusion, limitations, future work | [conclusion-writing](references/conclusion-writing.md) |
 | Flow, connectives, or logic consistency of a draft | [flow-review](references/flow-review.md) |
 | Repetition between or inside sections | [redundancy-review](references/redundancy-review.md) |
