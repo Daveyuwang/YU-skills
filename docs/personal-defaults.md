@@ -30,3 +30,7 @@ revision, shortening, experiment organization and reviewer replies, use
 `anti-defensive-writing` when installed. Keep material limitations and
 contrary evidence. Use `cross-check` for requested second-model reviews
 and reviewer calls from workflows such as ARIS.
+
+For LaTeX figures or tables, PaperDraw can generate alternatives for
+the author to choose from. For setup, use the PaperDraw guide in
+`research-figures` to connect this machine's Codex and Claude Code.

@@ -3,7 +3,8 @@ name: research-figures
 description: >-
   Create, revise, or review a paper figure, a scientific results plot, a
   multi-panel figure, or a method and pipeline diagram. Find icons and vector
-  assets for research figures. Use for 科研配图、论文绘图、方法图、流程图 and 统计图.
+  assets for research figures. Install PaperDraw or connect it to local
+  Codex and Claude Code. Use for 科研配图、论文绘图、方法图、流程图 and 统计图.
 ---
 
 # Research Figures
@@ -12,6 +13,12 @@ Deliver the requested plot, diagram, revision or review. Identify the claim,
 audience, source material, target size, format and venue from the brief.
 Ask only when a missing fact would change what the figure communicates.
 Preserve existing choices outside the requested change.
+
+For multiple versions of a LaTeX figure or table for the author to choose
+from, consider [PaperDraw](https://github.com/xzx34/PaperDraw). For setup
+or connection problems, follow the [local setup guide](references/paperdraw.md).
+For a commissioned display, use the installed `paperdraw` skill and the
+author's approved services.
 
 For a new visual direction, prefer a strong accepted figure with a similar
 purpose. Inspect it at full size and adapt its visual language to the paper.

@@ -4,6 +4,9 @@ If YU shares this repository on its own or asks to install or use YU Skills,
 follow [Setup for coding agents](README.md#setup-for-coding-agents) for the
 current profile.
 
+For PaperDraw setup, follow the [connection guide](skills/research-figures/references/paperdraw.md)
+using the Codex and Claude Code clients on the target machine.
+
 Keep reusable defaults in [personal defaults](docs/personal-defaults.md).
 Use the relevant [skills](README.md#skills) from this checkout when working
 on the repository. Check the actual files and run applicable tests with
