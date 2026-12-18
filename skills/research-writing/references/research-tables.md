@@ -2,11 +2,7 @@
 
 Use these as YU's default preferences for paper tables. Adapt them to the
 content, accessibility, and the venue's instructions; preserve the underlying
-data and requested deliverable. Before designing, restyling, or reviewing a
-table, in any section of the paper, also read the
-[table examples](table-examples.md) and compare the table with the matching
-example. For a request about tables alone, these two files are the whole
-reading. The flow and redundancy reviews are for prose.
+data and requested deliverable. See [table examples](table-examples.md) for worked cases.
 
 ## What goes in a table
 
@@ -81,8 +77,9 @@ For the table that lists what the experiments compare:
 
 ## Caption, notes, and emphasis
 
-- Place the table caption above the table unless the venue specifies
-  otherwise. Briefly state what is compared, or the takeaway in a short bold
+- YU normally places the caption above the table. Strict ZLab style places
+  it below. Follow a specified placement or binding venue requirement.
+  Briefly state what is compared, or the takeaway in a short bold
   first sentence. Avoid repeating a long discussion from the main text.
 - Define in the caption only what the reader needs to read this table and
   cannot find stated once in the text: a formula for a derived column, what

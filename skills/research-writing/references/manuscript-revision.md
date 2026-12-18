@@ -4,50 +4,18 @@ Use a question-driven self-review to improve the paper, not merely to list
 possible objections. Apply this workflow to substantive revision of a full
 manuscript; for an excerpt or a narrow edit, adapt only the relevant questions.
 
-## Working process
+## Check the complete argument
 
-1. Read the manuscript and available evidence. Identify the central claims,
-   contributions, and the scope of the material that can actually be checked.
-2. Read the guide and the examples for every section the manuscript contains
-   (the table below), before judging any section. This step is not optional
-   and does not depend on whether the task is to review or to rewrite: a
-   whole-paper pass without the examples misses what the examples show. In
-   the findings, name the example each section-level point rests on.
-3. Write a tailored self-review question list covering the five groups below.
-   For an editable working manuscript, append it as a clearly marked temporary
-   section at the end of the paper. Keep a LaTeX document structurally valid;
-   if there is an `\end{document}`, place the section before it.
-4. Use the questions to prioritize and make the requested revisions. Resolve
-   what the supplied material supports; identify missing evidence, proposed
-   experiments, or design issues that prose alone cannot fix. Do not invent
-   results or treat an unanswered question as an established flaw.
-5. Check the whole paper for an end-to-end thread (mapping introduction
-   challenges to method solutions, experiment evidence, and conclusion
-   responses), flow with explicit connectives, logic consistency, redundancy
-   and unnecessary repetition, using [flow review](flow-review.md) and
-   [redundancy review](redundancy-review.md).
-6. Revisit the questions and tell the author about consequential unresolved
-   issues. Keep the working list out of a clean submission-ready deliverable
-   if one is requested, while preserving it separately when appropriate.
+Trace the main claims through the supplied sections and evidence. Use the
+questions below to prioritize gaps that affect interpretation, reproducibility
+or the paper's contribution. Consult section guides and examples in the
+skill's [reference list](../SKILL.md#references-by-task) where useful.
 
-The guides and examples to read in step 2:
-
-| Section | Guide and examples |
-| --- | --- |
-| Introduction | [introduction-writing](introduction-writing.md), [technical-challenge-storylines](technical-challenge-storylines.md), [pipeline-introduction](pipeline-introduction.md), [introduction-examples](introduction-examples.md) |
-| Related work | [related-work-writing](related-work-writing.md) |
-| Method | [method-writing](method-writing.md), [method-examples](method-examples.md) |
-| Experiments | [experiments-writing](experiments-writing.md), [experiments-examples](experiments-examples.md) |
-| Tables, in the body and the appendix | [research-tables](research-tables.md), [table-examples](table-examples.md) |
-| Conclusion and limitations | [conclusion-writing](conclusion-writing.md) |
-| Abstract and title | [abstract-writing](abstract-writing.md), [title-writing](title-writing.md) |
-
-If the manuscript is too long to hold with every guide at once, go section
-by section: read one section's row, review that section, then move on.
-
-If the user requests review only or does not want embedded notes, present the
-questions and findings separately without editing the manuscript. Do not claim
-to review material that was not supplied.
+For a review, return findings with locations and evidence. For a revision,
+make supported fixes and recheck the argument, numbers, terminology and
+cross-references after editing. Keep working questions outside the
+manuscript unless annotations were requested. Identify any unresolved
+issues or missing material. Never invent results.
 
 ## Five question groups
 
@@ -58,8 +26,7 @@ gain? Are the approach and its likely improvement already well explored or
 predictable from closely related work? If the method is straightforward,
 what supported insight, setting, or practical value makes it worth reporting?
 Are the failure cases the paper targets common, well-known ones, so that
-solving them adds little the reader did not know? Is the technique already
-well explored, its improvement predictable, or the method straightforward?
+solving them adds little the reader did not know?
 What matters is whether the explanation or solution is new, not how rare the
 failure is. Complexity is not novelty: if a simple method effectively solves a
 valuable problem, preserve its simplicity instead of adding extra modules or

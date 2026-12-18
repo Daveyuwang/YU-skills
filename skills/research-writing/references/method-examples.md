@@ -4,16 +4,9 @@ These excerpts come from YU's method notes and show the moves that the
 [Methods guide](method-writing.md) describes. Most come from computer vision
 papers, but the moves do not depend on the field.
 
-Use them while drafting or reviewing:
-
-1. Pick the example whose situation matches the section or paragraph.
-2. Read its **Moves** and find the sentence in the draft that makes each move.
-   A move with no sentence is a gap; a sentence that makes no move is a
-   candidate to cut or to move to implementation details.
-3. Write or fix the sentence with the same move in the paper's own terms
-   (**Apply it**). Borrow the move, not the vocabulary, and never copy the
-   example's wording into a manuscript.
-4. In a review, name the example each suggested fix follows.
+Use a comparable passage to diagnose a specific gap. Borrow the reasoning
+that fits this paper and write in the author's own terms. A different
+structure can serve the same purpose. Never copy the example's wording.
 
 ## 1. Overview: the setting in one or two sentences
 

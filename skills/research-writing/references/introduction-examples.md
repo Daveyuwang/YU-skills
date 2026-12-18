@@ -6,18 +6,9 @@ the [introduction](introduction-writing.md),
 [pipeline](pipeline-introduction.md) guides describe. Most come from computer
 vision papers, but the moves do not depend on the field.
 
-Use them while drafting or reviewing:
-
-1. Pick the example whose situation matches the paper.
-2. Read its **Moves** and find the sentence in the draft that makes each move.
-   A move with no sentence is a gap; a sentence that makes no move is a
-   candidate to cut.
-3. Write or fix the sentence with the same move in the paper's own terms
-   (**Apply it**). Borrow the move, not the vocabulary, and never copy the
-   example's wording into a manuscript.
-4. In a review, name the example each suggested fix follows.
-
-Open the full paper when the context of an excerpt matters.
+Use a comparable passage to diagnose a specific gap. Borrow the reasoning
+that fits this paper and write in the author's own terms. A different
+structure can serve the same purpose. Never copy the example's wording.
 
 ## 1. Openings
 

@@ -8,79 +8,39 @@ description: >-
 
 # Research Figures
 
-Design professional, clear, restrained figures around the paper's actual
-message and evidence. These are YU's defaults for new figures; adapt them to
-the brief, existing manuscript, venue, and explicit task instructions.
+Deliver the requested plot, diagram, revision or review. Identify the claim,
+audience, source material, target size, format and venue from the brief.
+Ask only when a missing fact would change what the figure communicates.
+Preserve existing choices outside the requested change.
 
-## Establish the brief
+For a new visual direction, prefer a strong accepted figure with a similar
+purpose. Inspect it at full size and adapt its visual language to the paper.
+Use the paper's own content and evidence to determine composition. For
+a targeted fix, use the existing design as the reference.
 
-Before creating a figure, ask which specific claim or question in the paper
-it supports. Figures exist to provide evidence or clarify the central
-contribution, not to fill space or accumulate extra plots. Identify the main
-message, relevant manuscript or source data, intended audience, required
-formats, final display size, and venue constraints. Infer what can be inferred
-from the supplied context; flag essential missing information rather than
-inventing it. For a revision, preserve the useful parts of the existing design
-and change what the task calls for.
-
-Look at figures in accepted papers before designing, from the same field and
-from other fields. Open them at full size and say what was taken from each.
-For the look of a figure (typeface, colours, containers, arrows), follow one
-accepted figure that does the same job and apply its treatment as a whole.
-What the figure shows and how it is composed come from the current content,
-and that is where the originality lies.
-
-## Route the request
-
-Pick every row that matches and read the files in it, in full, before
-drawing or reviewing. Reading them is a fixed step, also for a small change.
-In the reply, name the files used. Do not work from this file alone.
-
-| Request | Read |
-| --- | --- |
-| Method, pipeline, or interaction diagram | [pipeline-diagrams](references/pipeline-diagrams.md), [figure-set](references/figure-set.md), [production-checks](references/production-checks.md) |
-| Opening figure, scenario figure, or example figure | [figure-set](references/figure-set.md), [pipeline-diagrams](references/pipeline-diagrams.md), [production-checks](references/production-checks.md) |
-| Conventional or standardized diagram | [structured-diagrams](references/structured-diagrams.md), [production-checks](references/production-checks.md) |
-| Results plot | [result-plots](references/result-plots.md), [production-checks](references/production-checks.md) |
-| Redesign, restyle, fix, or review of an existing figure | [figure-revision](references/figure-revision.md), [figure-set](references/figure-set.md), and the files in the row above for its kind of figure |
-| Version for another venue, a poster, a website, or slides | [figure-set](references/figure-set.md), [production-checks](references/production-checks.md) |
-| Icon or illustration | [visual-assets](references/visual-assets.md) |
+For layout decisions, example comparisons or a final figure and table
+review, consult `zlab-figure-guide` if installed. Its visual index links
+the diagrams, plots and counterexamples in
+[Zhuang Liu's guide](https://github.com/zlab-princeton-internal/figure-guide).
+Follow the brief and binding venue rules. Use YU's design preferences
+before lab style unless strict ZLab style is requested.
 
 ## Shared design preferences
 
-- **Give the main idea visual priority.** Allocate space by importance rather
-  than making every panel equal. Use alignment, spacing, and whitespace to
-  make the core method and key relationships easy to find; examples support
-  the method rather than becoming the main visual subject.
-- **Keep figure text concise.** By default, omit an internal overall title and
-  panel letters such as a, b, c. Refer to positions in the caption when that is
-  unambiguous. Avoid commas in figure text and keep long explanations in the
-  caption. Preserve exact quoted source text and follow venue or explicit
-  labeling requirements when needed.
-- **Match typography to meaning.** One kind of entity keeps one typeface and
-  one size in all figures of the paper. The label face need not be the
-  manuscript's body font, but it is the same in every figure. Keep reading
-  text near 9 pt and nothing under 8 pt at the printed size, and let the
-  figure's height follow. Use a compatible monospaced font for code,
-  tool output, filenames, or paths when useful, and appropriate mathematical
-  typography for notation consistent with the manuscript. Keep each role
-  consistent and do not squeeze content into tiny or excessively condensed
-  text.
-- **Use color purposefully.** Assign coordinated roles to the main structure,
-  important method elements, entities, and supporting material. Keep related
-  elements consistent and supporting elements visually quieter. Reinforce
-  important distinctions with shape, line style, or labels. Check text against
-  its immediate background, including colored fills, and review grayscale and
-  color-vision accessibility.
-- **Use symbols for their real meaning.** Do not replace natural-language
-  phrases with symbols such as `+`, `±`, `×`, `→`, or `=`. Actual mathematics
-  and connections in a flow diagram may use the appropriate symbols.
-- **Use icons and illustrations selectively.** When emoji are appropriate,
-  YU prefers original Apple emoji PNG assets over improvised line-art icons.
-  Keep each emoji independently movable and editable as an image component;
-  do not pretend an unavailable asset is original. Keep official brand marks
-  faithful to their sources. Generate a conceptual illustration when useful,
-  but do not use it to invent experimental evidence or distort data.
+- Give the contribution visual priority. Use spacing, alignment and
+  hierarchy to distinguish the method from supporting examples.
+- Keep labels short. Leave explanations to the caption. Omit internal
+  titles and panel letters when the caption identifies panels unambiguously.
+  Use symbols for actual mathematics or relationships in a diagram.
+- Match typography to meaning throughout the paper. YU targets 9 pt with
+  an 8 pt minimum at print size. ZLab compares text with the printed
+  caption. Adapt the layout to fit while preserving the manuscript's
+  notation and the venue's requirements.
+- Use consistent colors and reinforce distinctions with labels, line
+  styles or shapes. Check contrast, grayscale and color vision accessibility.
+- Use icons when they clarify meaning. For emoji, YU prefers original
+  Apple PNGs as separate editable components where available and permitted.
+  Preserve brand marks and distinguish illustration from measured evidence.
 
 ## Represent the work faithfully
 
@@ -95,14 +55,13 @@ For a more systematic or conventional diagram, use
 [structured diagrams](references/structured-diagrams.md). Select a formal
 notation only when the task or audience calls for it.
 
-For a new icon or illustration, start with a live keyword search. Follow
-[visual assets](references/visual-assets.md) to verify and compare candidates,
-using the worked example as a reference. The guide also covers Canva when
-requested.
+For new icons and illustrations, see [visual assets](references/visual-assets.md)
+for finding candidates and checking licenses, including Canva when requested.
 
-For data plots, follow [result plots](references/result-plots.md). Use
-reproducible plotting code and choose a form appropriate to the variables. Do not connect discrete categories by default. Show units,
-denominators, and uncertainty when they are needed to interpret the data.
+For data plots, see [result plots](references/result-plots.md). Use
+reproducible plotting code and choose a form appropriate to the variables.
+Avoid connecting discrete categories. Show units, denominators and
+uncertainty when needed to interpret the data.
 Identify material differences in populations or measurements in the figure or
 caption, and explain reference lines or thresholds. Do not present a
 descriptive proportion as an inferential result without the evidence for it.
@@ -124,10 +83,7 @@ match the evidence? Revise the specific problems found and re-render; do not
 treat an automated check as a substitute for visual and scientific review.
 Report unresolved issues or unavailable assets honestly.
 
-Before reporting a figure as done, run the
-[production checks](references/production-checks.md) on the file the paper
-includes, not on a preview. When a figure already exists, follow
-[figure revision](references/figure-revision.md): name whether the change is
-a redesign, a restyle, or a fix, and keep what that kind of change keeps.
-For a paper with several figures or versions, keep them consistent with
-[the figure set](references/figure-set.md).
+Use the applicable [production checks](references/production-checks.md)
+on the final export. For existing figures, see [figure revision](references/figure-revision.md)
+to preserve what should stay fixed. Check consistency with
+[the figure set](references/figure-set.md) when other versions are affected.

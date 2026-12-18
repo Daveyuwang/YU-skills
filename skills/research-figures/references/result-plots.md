@@ -1,6 +1,6 @@
 # Result Plots
 
-Read this before drawing or revising a plot of experimental results.
+Use the claim and the actual data to select and verify the comparison.
 
 ## Choose the form from the comparison
 
@@ -28,8 +28,8 @@ Read this before drawing or revising a plot of experimental results.
   `Protection: unwanted items left unprocessed (%)`. The text then needs no
   sentence that translates figure labels into its own terms.
 - Model names carry family and version, as in the text.
-- The script reads the numbers from the results file. A second script
-  recomputes the plotted values and compares them with what was drawn.
+- The script reads the numbers from the results file. Independently
+  recompute the plotted values and compare them with what was drawn.
 - Compute from unrounded values and round last.
 
 ## Uncertainty and notes

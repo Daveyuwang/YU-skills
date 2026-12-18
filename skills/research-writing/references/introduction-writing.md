@@ -89,20 +89,12 @@ contribution; the challenge storylines give more detailed options.
 
 ## Use the examples
 
-Before drafting or reviewing an introduction, read
-[introduction examples](introduction-examples.md). Pick the example whose
-situation matches the paper (familiar or new task, prior methods or an
-earlier insight, one or two contributions, an observation) and compare the
-draft with it move by move: for each move the example makes, find the
-sentence in the draft that makes it, or note that it is missing. Borrow the
-move, not the vocabulary. In a review, name the example a suggested fix
-follows.
+See [introduction examples](introduction-examples.md) for ways to introduce
+a new task, distinguish earlier work or motivate a contribution.
 
 ## Revise
 
-An introduction usually needs several passes. After drafting, run the
-[reverse outline](flow-review.md) on it and revise. Check that representative
-evidence stays focused on the main takeaway and at most a few headline numbers:
-trim dense numerical lists, per-dataset breakdowns, and uninformative
-confidence intervals that belong in the experiments section (unless the venue
-requires them or an interval directly backs a central claim).
+For an unclear argument, try a [reverse outline](flow-review.md).
+Keep the evidence focused on the main takeaway. Move dense numerical lists,
+per-dataset breakdowns and uncertainty intervals to the experiments section
+unless the venue requires them here or they directly back a central claim.

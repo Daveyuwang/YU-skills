@@ -2,7 +2,7 @@
 
 Use the baseline table, the agreed objective, and the project's existing run
 records. Spend the screening budget on observations that can change the next
-design. The counts below illustrate a laptop search and can be scaled to fit.
+design. Scale the search to uncertainty and budget.
 
 1. **Calibrate the fast run.** Try a smaller model, dataset, or training
    horizon. A 5–10 second run is useful if it preserves the relevant behavior
@@ -15,7 +15,7 @@ design. The counts below illustrate a laptop search and can be scaled to fit.
    Use run variation and the smallest practically useful gain to decide which
    apparent improvements deserve more compute.
 3. **Generate a diverse batch.** Inspect where the comparator fails or incurs
-   cost. For a broad search, sketch up to 40 mechanism-level ideas. For each,
+   cost. Consider distinct mechanisms. For each,
    name the change, the failure it addresses, and a prediction that could be
    wrong. Group duplicates. Use ordinary parameter tuning to give comparators
    a fair chance and use structural changes to explore new designs.
@@ -23,15 +23,14 @@ design. The counts below illustrate a laptop search and can be scaled to fit.
    pass. Retire clear losses, repeat borderline cases when worth the budget,
    and retain candidates that meet the quality or cost objective. Log every
    attempted design, including failed runs, with its configuration, seed,
-   score, time, peak memory, and raw output where available. After each
-   result, write one plain sentence about what changed and use it to choose
-   the next test. Keep explanations tentative until tested.
-5. **Refine survivors.** Try 3–5 targeted variants of a promising mechanism
+   score, time, peak memory, and raw output where available. Use the observed differences
+   to choose the next test. Keep explanations tentative until tested.
+5. **Refine survivors.** Try targeted variants of a promising mechanism
    when affordable. Include an ablation or control that could explain a
-   surprising result. Follow up on informative failures too. Now check the
-   closest prior work in [Create novelty](novelty.md) before an expensive
-   scale-up. Record what remains worth testing after that comparison.
-6. **Confirm finalists.** Advance the top 2–3 candidates if warranted. Lock
+   surprising result. Follow up on informative failures too. Before an
+   expensive scale-up, [check what prior work established](novelty.md)
+   and record what remains worth testing.
+6. **Confirm finalists.** Advance credible candidates. Lock
    their designs, evaluation procedure, and comparator. Repeat at larger scale
    or longer training with fresh seeds and untouched evaluation data. Compare
    paired differences and their uncertainty against the agreed objective.

@@ -15,6 +15,11 @@ Not yet checked.
 
 Not yet recorded.
 
+## Verification
+
+For each open criterion, link the latest check, what failed or remains
+unknown, and the result of any fix and recheck.
+
 ## Next action
 
 Not yet recorded.

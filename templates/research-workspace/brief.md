@@ -9,6 +9,12 @@
 - Current idea or hypothesis: Not yet recorded.
 - Intended deliverable and scope: Not yet recorded.
 
+## Acceptance criteria
+
+- Observable result or decision this work should support: Not yet recorded.
+- Check, comparison and threshold where relevant: Not yet recorded.
+- Evidence location and conditions for stopping or revising: Not yet recorded.
+
 ## Evidence and baseline
 
 - Evidence that would support or challenge the central claim: Not yet recorded.

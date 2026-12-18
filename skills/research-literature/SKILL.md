@@ -1,14 +1,9 @@
 ---
 name: research-literature
 description: >-
-  Run an evidence-grounded literature review and traceable manuscript workflow
-  after a research project has started. Locks scope in protocol.md, logs
-  searches in search_log.csv, extracts source-anchored claims into
-  evidence.xlsx, tracks conflicts in contradictions.md, drafts manuscript.md
-  strictly from human-verified evidence with [EVIDENCE NEEDED] markers, and
-  logs AI assistance in audit_log.md for submission disclosure. Use for 文献综述、
-  系统综述、循证文献梳理、文献证据表、矛盾文献记录、可追溯论文写作 and
-  AI使用声明.
+  Manage an active literature review with a locked protocol, reproducible
+  searches, verified evidence, contradictions, manuscript and AI disclosure
+  log. Use for 系统综述、文献证据表、矛盾文献记录、可追溯论文写作 and AI使用声明.
 ---
 
 # Research Literature
@@ -19,14 +14,12 @@ evidence-grounded drafting. Do not impose this six-file workflow on early
 open-ended ideation (`research-ideas`) or routine single-section prose edits
 (`research-writing`).
 
-Read [workspace files and schemas](references/workspace-files.md) before
-creating or updating any of the six project files. Reuse existing project files
-when equivalents already exist, and enter at the stage the user needs without
-redoing completed work.
+Use the [workspace schemas](references/workspace-files.md) for affected
+files. Reuse existing artifacts and enter at the requested stage. Respect
+the evidence dependencies below. When a claim needs human verification,
+mark the gap and continue other work that has adequate support.
 
-## Six-file workflow and gates
-
-Work through these six artifacts in order, respecting every gate:
+## Deliverables and acceptance criteria
 
 1. **`protocol.md` (Freeze scope before searching).** Define the research
    questions, literature inclusion and exclusion criteria, evidence hierarchy
@@ -65,6 +58,11 @@ Work through these six artifacts in order, respecting every gate:
    spent (record `not tracked` rather than guessing if duration was not
    measured), so the author can write an accurate AI-use disclosure
    (AI 使用声明) directly from the log at submission.
+
+Check that search totals reconcile, evidence IDs resolve, disagreements
+remain visible and manuscript claims trace to verified sources. Fix broken
+links and discrepancies supported by the records. Report any unresolved
+verification or disclosure gaps.
 
 ## Companion skills
 

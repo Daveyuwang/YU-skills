@@ -1,9 +1,6 @@
 # Revising a Figure
 
-Read this before changing or reviewing a figure that already exists, whether
-the request is a redesign, a new look, a list of fixes, or a review.
-
-## Name the kind of change first
+Use the request to determine what must stay unchanged.
 
 | Kind | What changes | What stays |
 | --- | --- | --- |
@@ -12,31 +9,22 @@ the request is a redesign, a new look, a list of fixes, or a review.
 | Fix | The named places | Everything else, including the strongest mark of each block |
 | Review | Nothing | Everything. The output is a list of issues |
 
-State which one the request is before drawing. "Change the style, not the
-design" is a restyle, so no module moves and no element is removed. In a
-restyle, redraw an illustration or icon only when YU asks, or to make one
-object look the same in two figures. If the request does not say which kind
-it is, give your reading in one line and go on.
-
-For a review, follow "Run a review round" below up to the list, and run
-items 1 to 7 and 9 of the [production checks](production-checks.md). Put the
-annotated image in a scratch folder, not in the project.
+For reviews, give specific findings with locations and supporting evidence.
+Use annotations where they clarify the issue. For authorized fixes, apply
+the requested changes and check the result against the original at the same
+scale. Follow the applicable [production checks](production-checks.md).
 
 ## Redesign from the message
 
-- Write the takeaways first, archive the old figure, and thumbnail several
-  compositions that differ in skeleton. Do not start from the last sketch.
-- Treat existing figures as provisional until YU has reviewed them. Derive
-  what to show from the argument, not from what is already drawn.
+- Start from the takeaways. Preserve the original and explore different
+  compositions when the current structure obscures the argument.
 - When several rounds only patch details, list the constraints nobody chose
   on purpose (canvas size, one panel, lane direction, a fixed height) and
   draw one prototype without them, beside the current figure.
 
 ## Take the look from one accepted figure
 
-YU's position: originality lies in what the figure shows and how it is
-designed. Taking the look of an accepted paper's figure is the way out of a
-generated look and does not make the figure less original.
+When a new look is needed, use a coherent reference.
 
 1. Find an accepted figure that does the same job (method overview, scenario,
    opening scenes). Open it at full size. Sources: the papers the manuscript
@@ -45,16 +33,11 @@ generated look and does not make the figure less original.
    https://topconf-paper-figure-gallery.cn/). Viewing needs no approval.
    Downloading a file does. If another figure or version of the same paper
    already follows a reference, use that reference.
-2. Write the mapping element by element: text colour, title treatment,
-   container fill and outline, arrow weight, icon style, where names sit,
-   typeface, smallest type size.
-3. Apply the whole mapping. Two partial versions were rejected: a list of
-   devices taken from several figures, and a draft that copied the reference
-   layout but kept the house colours, hairlines, dark tabs, and pills.
-4. Show two or three candidates that differ in one named choice, such as the
-   typeface, at print size beside the current figure. YU picks one.
-5. When a look has been rejected twice, stop drawing and ask, with named
-   accepted figures as the options.
+2. Adapt the typography, colour, containers, arrows and icon treatment as
+   a coherent set. Check at print size against the existing figure.
+3. If YU asks to choose, show candidates that differ in a meaningful way.
+   If feedback rejects the direction, use the reason to revise it. Ask
+   for a preference when the feedback leaves a consequential choice open.
 
 Reference figures often set text at 5 to 6 pt. YU's floor is 8 pt, so a new
 design or a redesign carries fewer elements than its reference. A restyle
@@ -87,22 +70,9 @@ How to apply:
 - Before sending a fix, put the new crop beside the old one at the same
   scale and ask whether the new one has less design.
 
-## Run a review round
+## Verify revisions
 
-1. Review the render as a reader of the paper. Number the issues on an
-   annotated image, give one proposed change for each, and list what you
-   looked at and would leave alone.
-2. YU picks the items. Apply those and nothing else, then record which items
-   were not changed.
-3. Keep the files from before the round, and make a before and after image
-   at the same scale.
-4. Check a forwarded review or another model's critique point by point
-   against the render and the paper. Adopt the points that hold, and say
-   which were not adopted and why. Praise from a model does not settle
-   readability. YU's eye does.
-5. Before changing which comparison a result figure sets side by side, read
-   the paragraphs and captions that point to it and list its other copies.
-   Change the figure and that text together or not at all.
-
-A rule written after one round of feedback is not absolute. "Put every text
-in a container" produced an over-boxed figure one round later.
+Check critiques against the rendered figure and the evidence. Correct
+confirmed problems in scope, re-render and inspect the result. Before
+regrouping a comparison, check the surrounding discussion, captions and
+other copies. Keep them consistent and flag any change beyond the brief.

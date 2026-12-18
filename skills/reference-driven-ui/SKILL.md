@@ -9,34 +9,27 @@ description: >-
 
 # Reference-Driven UI
 
-## Workflow
+Deliver the requested design or working interface for the user's main task.
+Use the brief, supplied references, existing components, design tokens and
+supported devices to decide what must stay consistent.
 
-1. **Read the brief and the existing UI.** Identify the chosen style, primary
-   user task, target devices, stack, and existing components. Use the user's
-   references as the starting point. Research the design decisions still open.
-2. **Find and inspect examples.** Search by page type and style for layout,
-   and by the interaction's name for behavior. Inspect screenshots and try a
-   working demo of the main interaction when available. Note one decision
-   each example informs. Prefer shipped flows, switch sources when blocked,
-   and label findings based only on text descriptions.
-3. **Set the direction.** Pick an anchor reference and specify the layout,
-   hierarchy, type, color, spacing, and interaction behavior that matter to the
-   brief. For media-led designs, look to original publishers and check the
-   actual files at their intended crops and sizes before locking the layout.
-   Adapt the principles into an original design. If the user wants to choose,
-   show distinct directions with references and tradeoffs, then use their choice.
-4. **Build in the project's stack.** Prefer existing components, native
-   controls, and local assets where they fit. Check the source, stack fit,
-   dependencies, license, and attribution terms before adopting external code
-   or media. Apply the project's tokens and preserve defaults and flows unless
-   the brief changes them.
-5. **Verify the result.** Render at representative sizes and the narrowest
-   supported width. Compare with the chosen direction and check that controls
-   fit their containers. Exercise the main flow and key states with relevant
-   inputs, including keyboard and touch. For drag or swipe controls, test page
-   scrolling with a touch gesture starting on the control. Check reduced motion
-   where relevant. Fix issues and recheck. Share the direction and direct source
-   links, plus a runnable preview and browser checks for implementation work.
+## Resolve open design questions
+
+Look for shipped examples where the brief leaves a meaningful decision
+open. Inspect the actual layout or interaction when available. For media,
+check the intended crop and resolution. Adapt the relevant principles into
+an original design. Offer options when requested and otherwise choose a
+coherent direction. Verify dependencies, usage rights and attribution for
+external code and assets. Link sources that informed the result.
+
+## Check the result
+
+For implementation, use the project's stack and provide a runnable preview.
+Inspect the rendered interface at representative sizes, including the
+narrowest supported width. Compare it with the brief and exercise the main
+flow, error recovery and relevant keyboard, touch and reduced-motion states.
+For swipe controls, test scrolling from the control. Fix and recheck defects.
+Distinguish observed behavior from anything judged on screenshots alone.
 
 ## Where to look
 
@@ -48,16 +41,6 @@ description: >-
 | Motion and microinteractions | [Aceternity UI](https://ui.aceternity.com/), [Magic UI](https://magicui.design/), [React Bits](https://reactbits.dev/) |
 | Icons, photography, illustrations, and animation assets | [Lucide](https://lucide.dev/), [Unsplash](https://unsplash.com/), [Storyset](https://storyset.com/), [LottieFiles](https://lottiefiles.com/) |
 
-For an **interactive editorial site**, use Awwwards or Recent for layout. Find
-a working example of the specific behavior, such as [JuxtaposeJS](https://juxtapose.knightlab.com/)
-for image comparison, and try it before prototyping.
-For a **minimal dashboard**, start with comparable filters, tables, and empty
-states in SaaSFrame or Mobbin and build on the project's UI primitives.
-
-## Optional delegation
-
-If delegation is available and permitted, have subagents independently source
-visual references, UX patterns and components, or media assets. Give them the
-same brief and ask for direct links, what to use, and any license or stack
-constraints. The lead agent selects the direction, assigns separate files if
-delegating implementation, and verifies the integrated UI.
+For example, a comparison feature might use [JuxtaposeJS](https://juxtapose.knightlab.com/)
+to study drag behavior. Dashboard work may benefit more from seeing how
+a comparable product handles filters and empty states.

@@ -1,29 +1,23 @@
 ---
 name: cross-check
 description: >-
-  Hand work to the other coding agent for an adversarial check and bring back
-  verified findings: Claude Code sends to Codex (GPT), and Codex sends to
-  Claude Code (Claude). Use whenever YU wants a second model to attack,
-  review, audit, red-team, or give a second opinion on a plan, diff, bug
-  diagnosis, experiment, result, claim, or draft, even when YU only says "ask
-  Codex", "let GPT check", or "have Claude look". Also use whenever another
-  skill sends work to a reviewer model, including every ARIS review skill
-  (research-review, auto-review-loop, kill-argument, experiment-audit,
-  paper-claim-audit), so the model defaults and handoff rules apply. Also
-  applies to 交叉审查、对抗性检查、第二意见 and 让 Codex 或 Claude 审一下.
+  Request an independent review from the other model family (Claude Code
+  or Codex) and verify its findings. Use for explicit second opinions,
+  adversarial reviews by another model and reviewer calls from workflows
+  such as ARIS. Includes 交叉审查、第二意见 and 让 Codex 或 Claude 审一下.
 ---
 
 # Cross-check
 
-A strong model from another family tries to break the work before anyone acts
-on it. Its value comes from independence: it does not share the author's
-context, assumptions, or blind spots. It also knows only the brief and the
-files it can read, so the brief decides what the check can find.
+For an authorized independent review, give the other model enough primary
+material to test the claims without seeing your verdict. Return findings
+you can substantiate and identify any remaining uncertainty.
 
 ## Peer and model
 
 The peer is the other agent: Codex when you run in Claude Code, Claude Code
-when you run in Codex. Defaults are the strongest models YU uses:
+when you run in Codex. YU's configured defaults take precedence over the
+built-ins below.
 
 | Peer | Model | Effort |
 | --- | --- | --- |
@@ -65,22 +59,13 @@ review, audit, or argue against the work.
 
 ## Workflow
 
-1. **Name the decision.** State what will change depending on the result. A
-   check tied to one decision gets a focused answer, so split broad requests.
-2. **Write the brief** to `<project>/.cross-check/<YYYY-MM-DD>-<slug>/brief.md`
-   (or the project's own trace location) from the
-   [brief template](references/brief.md). A reviewer handed the author's
-   conclusion tends to confirm it, so:
-   - Point to primary material: absolute paths, diff ranges, commands, raw
-     outputs. Save a copy into the run directory of anything the peer cannot
-     read, such as web pages, chat-only context, or files on another machine.
-   - Quote YU's requirements verbatim with dates and label any paraphrase.
-   - State each claim as the author makes it, with the evidence it rests on.
-     Ask the peer to break it ("find a case where X fails"), not to confirm it.
-   - Leave out your verdict, confidence, and preferred answer. Include your
-     reasoning only when the reasoning is under review, and label it so.
-   - List settled decisions with their source so the peer does not reargue
-     them. The peer may still flag a factual error in one.
+1. **Define success.** Identify the decision and the acceptance criteria
+   the reviewer should try to disprove.
+2. **Write** `<project>/.cross-check/<YYYY-MM-DD>-<slug>/brief.md` or use
+   the project's trace location. Adapt the [brief template](references/brief.md).
+   Quote decisive requirements accurately. Provide reproducible commands,
+   primary sources and any constraints the reviewer must respect. Share
+   only authorized material. Keep your preferred answer out of the brief.
 3. **Check the brief.** A reader without this conversation could do the check
    from the brief and the files. Every path and diff range resolves, and the
    brief describes the files as they are now. No secrets or `.env*` contents.
@@ -101,12 +86,11 @@ review, audit, or argue against the work.
    The peer can be wrong with confidence, and agreement is not proof.
 6. **Rebut or confirm fixes if useful.** Write disputed findings with your
    evidence, or the fixes you made, to `round-02.md` and send it with
-   `--prompt-file` to continue the same session. Stop after two or three
-   rounds, or when a round adds no new evidence.
-7. **Report to YU:** findings that matter for the decision, what you changed or
-   will change, what you rejected and why, insights beyond defects, what stays
-   open, the served model and effort, and the run directory. Quote the raw
-   reply where exact wording matters.
+   `--prompt-file` to continue the same session. Repeat only while new
+   evidence can change the decision and the review budget permits.
+7. **Report the outcome.** Include the deciding evidence, unresolved issues,
+   served model, available effort evidence and run directory. When fixes
+   are authorized, verify them against the case that failed.
 
 ## When you are the peer
 

@@ -1,11 +1,8 @@
 # Check the File That Ships
 
-Run these checks on every figure before reporting it as done. For a review
-without changes, run items 1 to 7 and 9. Items 8, 10, and 11 follow a
-change. A sharp PNG preview passed several review rounds while the PDF in
-the paper had blurred pictures, so the checks start from the file the paper
-includes. When a venue version of the figure exists, check that one for the
-venue's draft.
+Inspect the actual deliverable at its intended size. Choose checks for the
+format and affected outputs. For a paper submission, verify the version
+included in the manuscript. A preview alone can hide export defects.
 
 1. **Inspect the PDF or SVG that goes into the paper.** Rasterise it at high
    resolution (1200 dpi works) and look at portraits, icons, thin lines, and
@@ -38,8 +35,8 @@ venue's draft.
    source is often the fix.
 10. **Rebuild the paper.** A paper PDF compiled before the figure changed
     does not show the new figure. Rebuild, then rerun the project's checks.
-11. **Leave a record.** Keep the files from before the change, a before and
-    after image, what changed, and what was looked at and left alone.
+11. **Verify corrections.** Recheck the failing case on the new export and
+    preserve the evidence needed to reproduce any remaining issue.
 
 Report what was not checked. An automated check does not replace looking at
 the page.

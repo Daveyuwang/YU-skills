@@ -7,23 +7,16 @@ keep assets independently movable in editable deliverables when possible.
 
 ## Search for icons
 
-Run a live keyword search for the requested element before opening any
-worked-example asset links. Use the catalog's search or a site-filtered web
-query with terms that name the concept and, if useful, the style or format.
+Reuse suitable supplied or licensed project assets. When sourcing a new
+one, search by concept, style or format and check the actual file.
 For example, search for `AI robot`, `retrieval database`, or
 `outline document`. Compare results at the final display size and match
 stroke weight, fill, and color to the figure. Look for related icons from
 the same pack when the figure needs several.
 
-1. Start with [Flaticon](https://www.flaticon.com/). Use the site's search or
-   a site-filtered web search. Its free tier offers PNG for eligible icons.
-   Check which formats are available on the user's plan. [Flaticon plans](https://www.flaticon.com/pricing)
-2. Search [SVG Repo](https://www.svgrepo.com/) next if Flaticon lacks a good
-   match, the required SVG, or suitable terms. Read the license shown on the
-   individual icon page. [SVG Repo licensing](https://www.svgrepo.com/page/licensing)
-3. Use [The Noun Project](https://thenounproject.com/) as an optional fallback.
-   Check the icon's license and download options. CC BY icons on the free
-   tier require credit. [Noun Project icon licenses](https://help.thenounproject.com/hc/en-us/articles/200509798-What-licenses-do-you-offer-for-icons)
+Possible sources include [Flaticon](https://www.flaticon.com/),
+[SVG Repo](https://www.svgrepo.com/) and [The Noun Project](https://thenounproject.com/).
+Check the terms for the individual asset and the user's plan.
 
 ## Confirm the file and usage terms
 
@@ -44,18 +37,9 @@ the same pack when the figure needs several.
 
 ## Present candidates
 
-For an icon search or an important figure element, show two or three
-verified candidates. Include at least one result from the current keyword
-search whose asset page is absent from the worked examples. Try a synonym
-or the next catalog if the first query yields no suitable new result.
-
-For each candidate, link the asset page and give the verified format,
-whether that format is free or paid, and any required credit. Show a
-preview when available. If fewer than two options can be verified, give
-the ones you checked and report the gap. Explain the fit and recommend one.
-Ask the user to choose when the options meaningfully change the figure's
-style, interpretation, or delivery. Use a clear match in the draft when
-the choice is easy to reverse.
+For a search request, show verified options with source links, format,
+cost and required credit. Recommend a fit and flag material tradeoffs.
+Use a clear, reversible choice in the draft when authorized.
 
 ## Example: AI agent in a pipeline
 

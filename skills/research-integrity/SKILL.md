@@ -9,12 +9,10 @@ description: >-
 
 # Research Integrity Review
 
-Examine whether the paper's claims, methods, results, and citations agree with
-the evidence available. This is a focused review for the user or a human
-reviewer, not a verdict on intent, misconduct, or whether AI wrote the paper.
-Use it when an integrity review is requested or a concrete evidence concern
-calls for one; do not turn ordinary writing or idea development into an
-automatic, heavyweight audit.
+Deliver a scoped assessment of whether claims, methods, results and
+citations agree with the available evidence. Use this workflow for an
+audit request or a concrete evidence concern. Reserve routine edits for
+the requested writing task.
 
 ## Set the evidence scope
 
@@ -60,6 +58,9 @@ locations, explain the mismatch and its significance, and state any plausible
 alternative explanation or missing information. A serious contradiction needs
 an anchored claim and the evidence that conflicts with it; an unverified
 suspicion is not the same as a finding.
+
+If corrections were requested, update only what the evidence supports
+and recheck affected claims, tables and summaries against the sources.
 
 Distinguish observations from inferences. If no material issue is found, say
 so for the material actually checked rather than certifying the whole paper.

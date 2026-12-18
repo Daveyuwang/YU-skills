@@ -6,9 +6,6 @@ Adapt the guidance to the field, the material, and the requested scope.
 
 ## Common problems
 
-YU's notes list the problems that recur in Methods sections. Check a draft
-against them first; [method examples](method-examples.md) shows each one.
-
 - The line of thought is unclear: paragraphs or sentences do not connect.
 - Information density is wrong: unimportant content is long and important
   content is brief.
@@ -128,9 +125,8 @@ Check three levels after drafting.
 
 ## Use the examples
 
-Before drafting or reviewing an overview or a module subsection, read
-[method examples](method-examples.md). Pick the matching example, compare the
-draft with it move by move, and name the example a suggested fix follows.
+See [method examples](method-examples.md) for ways to connect an overview
+to a module's rationale and implementation.
 
 If a rationale, implementation detail, or other information essential to the
 requested task cannot be recovered from the material, flag the gap to the author

@@ -10,9 +10,40 @@ YU’s workflows for writing, research, and software development. Use them with
 your agent to turn design references into a working interface, plan an
 experiment, or check whether a paper’s evidence supports its claims.
 
-[Browse the skills](#skills) · [Installation](#installation) · [Agent setup](#setup-for-coding-agents)
+[Task prompts](#giving-the-agent-a-task) · [Browse the skills](#skills) · [Installation](#installation) · [Agent setup](#setup-for-coding-agents)
+
+## Giving the agent a task
+
+State the outcome, the deliverable and what would convince you it works.
+Add context, constraints or a budget only where the project leaves them open.
+Use as much of this example as you need.
+
+```text
+Goal       Let a new contributor run the tests from a fresh checkout.
+Context    They have Python and Git. Keep the existing test framework.
+Deliver    A tested README command and any missing setup instructions.
+Accept     From the root, the command finds the expected tests and they pass.
+```
+
+For a review, specify the decision the findings should support.
+
+> Review the proposed fix without editing files. Can a fresh checkout still
+> collect zero tests and report success? Show the evidence and any gaps.
+
+For a mid-task change, give the new condition and keep the existing goal.
+
+> Also support Windows PowerShell. Keep the working Linux command and the
+> original deadline. Verify both documented paths.
+
+The [workflow defaults](docs/personal-defaults.md) cover execution, error
+recovery and verification. Host reasoning mode, permissions and spending
+limits remain separate.
 
 ## Skills
+
+The collection has 17 skills. Choose by the deliverable. For a proposed
+experiment, start with Research ideas. For results from actual runs, use
+Research loop. For a product decision, use OSS ideas.
 
 ### Design and development
 
@@ -34,11 +65,33 @@ experiment, or check whether a paper’s evidence supports its claims.
   Codex (`$yu-skills:paperbanana`), Claude Code (`/yu-skills:paperbanana`), and Antigravity (`/paperbanana`) can share one [PaperBanana installation](https://github.com/dwzhu-pku/PaperBanana) and provider configuration.
 - [Research integrity](skills/research-integrity/SKILL.md) checks a manuscript for inconsistent claims and gaps in its experimental evidence.
 
+### Zhuang Liu Lab guides
+
+These two skills apply Zhuang Liu's guides at Princeton. Each links the
+original English and Chinese editions at a specific revision, so an agent
+can check the wording, examples and exceptions behind a recommendation.
+
+- [ZLab writing guide](skills/zlab-writing-guide/SKILL.md) covers manuscript revision, citations, the appendix, submission and release. Its [rule index](skills/zlab-writing-guide/references/rules.md) distinguishes repeated rule numbers by section. [Writing guide upstream](https://github.com/zlab-princeton-internal/writing-guide)
+- [ZLab figure guide](skills/zlab-figure-guide/SKILL.md) covers plots, diagrams, tables, captions and layout. Its [visual index](skills/zlab-figure-guide/references/visuals.md) links all eleven images and explains what to inspect. [Figure guide upstream](https://github.com/zlab-princeton-internal/figure-guide)
+
+> Use `$yu-skills:zlab-writing-guide` to check my introduction and conclusion.
+> Link the relevant original rules and distinguish evidence gaps from style.
+
+> Use `$yu-skills:zlab-figure-guide` to compare my teaser with the MoCo
+> examples. Check the exported PDF at its final size.
+
+For offline use, keep the original files under the personal source path
+in each skill. Check out the indicated Git revision there, preserving
+`README.md`, `README_CN.md` and, for figures, `examples/`. The originals
+stay outside the plugin. Without a local copy, agents can use the pinned
+GitHub links. Ask for the latest version to compare with upstream.
+
 ### Planning and review
 
-- [Zoom out](skills/zoom-out/SKILL.md) recovers the goal from a project's history, questions major decisions, and tests what can be removed without losing what matters.
-  The [original prompt YU shared](docs/zoom-out-original-prompt.txt) is preserved for comparison when revising the skill.
-- [Adaptive reflection](skills/adaptive-reflection/SKILL.md) revisits a research or engineering plan when new evidence changes the next step.
+- [Zoom out](skills/zoom-out/SKILL.md) checks a plan or unblocks a decision. For a broader review, it recovers the goal from project history and tests what can be removed.
+  In version 1.8, replace calls to `adaptive-reflection` with `zoom-out`.
+  The [planning prompts](docs/adaptive-reflection-source-notes.md) and
+  [original project review prompt](docs/zoom-out-original-prompt.txt) remain available.
 - [Cross-check](skills/cross-check/SKILL.md) asks the other coding agent for an adversarial review, including ARIS reviews. It requires Python 3.10+ and both the `codex` and `claude` CLIs signed in under the same profile.
 - [Handoff](skills/handoff/SKILL.md) writes a Markdown brief that another session, agent, or teammate can pick up.
 

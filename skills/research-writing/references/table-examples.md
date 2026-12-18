@@ -1,10 +1,9 @@
 # Table Examples
 
 Four worked cases from the revision of one paper's tables. Each gives the
-design, the moves it makes, and how to apply them. Compare a table with the
-matching case before designing, restyling, or reviewing it, and name the
-case in the reply. The labels are shortened and the numbers in the excerpts
-are placeholders.
+design, the moves it makes, and how to apply them. Use a case when it helps
+clarify the comparison. The labels are shortened and the numbers in the
+excerpts are placeholders.
 
 ## 1. A table of compared conditions: one reference row
 

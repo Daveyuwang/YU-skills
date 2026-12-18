@@ -18,8 +18,11 @@ one.
 - Link to existing specs, architecture decisions, issues, commits, or diffs by
   path or URL. Include the working directory or revision if it is needed to
   resolve a reference. Check that the intended reader can access key material.
-- Include a short **Suggested skills** section naming skills relevant to the
-  next action.
+- Name a skill only when it helps with the next action. Include the check
+  that will show the remaining work is complete.
+
+Read the saved brief on its own. Check that the next reader can locate the
+work, distinguish verified results from plans and resume without guessing.
 
 Redact credentials, unnecessary personal information, and sensitive details
 from the brief and its links. Save to the user's requested path, or create a

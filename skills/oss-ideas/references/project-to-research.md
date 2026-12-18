@@ -6,10 +6,6 @@ rigorous technical report, which can later become a conference paper. The
 working system gives the research a better demo, evaluation in real use, and
 artifacts that others can run.
 
-The risk is overlap. Product features alone rarely make a research
-contribution, so the move needs its own novelty check and, where needed,
-changes to the project or the study that create a distinct contribution.
-
 ## Prepare while building
 
 These cost little during development and much to reconstruct later:
@@ -30,13 +26,11 @@ exposes something unmeasured, a mechanism with evidence for why it works, or
 an analysis of a failure mode. State it as a claim that an experiment can
 support or refute.
 
-## Check novelty, then adapt
-
-For each research claim, find the closest papers and tools. Compare the
-problem setting, mechanism, and evidence. State the difference and how an
-experiment could demonstrate it. If prior work already supports the same
-claim, revise the question or evaluation. Drop the claim if no meaningful
-difference survives. Use `research-ideas` for a deeper review when installed.
+Use `research-ideas` for the novelty assessment and experiment plan when
+installed. Otherwise check the closest papers and tools for the same
+setting, mechanism and evidence. Name the test that would distinguish the
+claim. If the claim is already established, revise the question or drop
+the claim. The product or technical report may still be valuable.
 
 ## Choose the deliverable
 

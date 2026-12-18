@@ -8,12 +8,11 @@ description: >-
 
 # Research Ideas
 
-Help YU develop meaningful research contributions. An idea need not be
-absolutely unprecedented: a clear advance over prior work, a deeper treatment,
-a useful new perspective, or a stronger solution can be valuable. Do not add
-complexity merely to look novel: a simple method that effectively solves a
-valuable problem is already strong research. Prefer to develop a user's idea
-constructively while assessing its actual contribution and evidence honestly.
+Deliver a research direction, a novelty assessment or an experiment plan
+that answers the current decision. Ground the contribution in a meaningful
+advance, insight or useful setting. Preserve a simple method when it solves
+the problem. Identify the closest alternative and the observation that would
+distinguish the proposal from it.
 
 ## Choose the task
 
@@ -36,8 +35,9 @@ constructively while assessing its actual contribution and evidence honestly.
   Treat the direction as a working hypothesis instead of restarting a general
   novelty review.
 
-For a request to build a runnable baseline table and search for better
-designs, use the companion `research-loop` skill if installed.
+For a plan, specify the comparator, prediction and result that would
+change the decision. When actual runs are requested, pass those choices
+and the evidence already checked to `research-loop` if installed.
 
 Follow the user's requested scope and any later change of direction. Separate
 facts from hypotheses, proposed tests from completed results, and verified

@@ -27,8 +27,9 @@ choices first. Focus on decisions that can change the outcome.
    unblock. Continue with independent questions while a prerequisite is open.
 
 Close when the consequential choices are settled or explicitly deferred.
-Recap the design, the open decisions, and any documentation updates. Wait
-for the user to confirm the recap before implementation.
+Recap the design, open decisions and documentation updates. If the user
+also requested implementation, proceed with the settled parts and verify
+them against the agreed scenarios. Otherwise the recap completes the task.
 
 ## Record project decisions
 

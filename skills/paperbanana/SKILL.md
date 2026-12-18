@@ -9,6 +9,9 @@ description: >-
 
 # PaperBanana
 
+For setup, deliver a usable local runner and report which checks passed.
+For generation, deliver an inspected draft that matches the supplied method.
+
 Use the [official runner](https://github.com/dwzhu-pku/PaperBanana/blob/main/skill/run.py)
 to produce a draft PNG. Keep the checkout, credentials, and reference data
 outside the skill so plugin updates leave them in place.
@@ -75,5 +78,6 @@ generation to confirm access to the selected models.
 Check the saved paths and open the new PNGs. The runner can exit successfully
 without saving an image. Multiple candidates use numbered suffixes such as
 `_0.png`. Compare labels, arrow directions, and omitted or invented steps
-against the source. Return the file paths and flag any unresolved errors
-before recommending a draft.
+against the source. Correct local input or export problems and recheck.
+Keep any further provider calls within the authorized budget. Return paths
+and identify unresolved errors before recommending a draft.

@@ -1,9 +1,9 @@
 # Adaptive Reflection: Source Notes
 
-Source: YU's instruction in the project conversation. The
-[adaptive-reflection skill](../skills/adaptive-reflection/SKILL.md) applies it
-to difficult, evolving work at meaningful decision points. It preserves the
-ability to proceed normally when there is no actionable concern.
+YU supplied these prompts in the project conversation. The former
+`adaptive-reflection` workflow now lives in
+[Plan or unblock work](../skills/zoom-out/SKILL.md#plan-or-unblock-work).
+Use it at consequential decisions. Continue normally when the plan holds.
 
 ## 反思检查（用户原文）
 

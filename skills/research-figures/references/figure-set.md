@@ -1,7 +1,7 @@
 # The Figures of One Paper as a Set
 
-Read this when a paper has more than one figure, when a figure gets a version
-for another venue or medium, or when the paper's terms change.
+Use these patterns where they fit the paper's argument. A single running
+example works well when several figures explain the same observation.
 
 ## Give each figure one job
 
@@ -17,8 +17,8 @@ the same thing, one of them has no job.
 
 ## One example through all figures
 
-- Take the example in every schematic figure from the same recorded run, and
-  read its numbers from the record.
+- When figures share an example, use the same recorded run and read its
+  numbers from that record.
 - In the method figure, mark what this run did: counts on the paths it took
   (`6 bills`, `1 bill`), and the rows and branches it did not use drawn
   quietly, in grey or dashed.

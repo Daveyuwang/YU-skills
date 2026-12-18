@@ -4,9 +4,8 @@
    Work out the input, expected output, metric, available hardware, and run
    budget. Name the comparison that would answer the user's question.
 2. **Find the strongest relevant methods.** Search for recent work on that
-   exact setting and follow comparisons back to the original papers. Aim for
-   3–5 strong methods when available. Check newer versions against the
-   authors' papers and releases. Record the search date, paper, version,
+   exact setting and follow comparisons back to the original papers. Check
+   newer versions against the authors' papers and releases. Record the search date, paper, version,
    official code or its availability, and reported score with its protocol.
    A newer release earns its place through evidence on the target task.
 3. **Choose the benchmark.** Record the data version, split, preprocessing,

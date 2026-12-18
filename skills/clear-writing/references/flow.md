@@ -1,7 +1,7 @@
 # Flow, Connectives and Consistency
 
-Use this for any text longer than a short message, and whenever the request
-is about flow, coherence or logic. Run the checks in order.
+Use these checks to diagnose unclear or inconsistent prose. Focus on the
+parts that affect the reader's understanding.
 
 ## 1. Read as the reader
 
@@ -25,10 +25,8 @@ tells the reader what that is.
 
 ## 3. Mark the relationships with connectives
 
-Name the relationship between each pair of neighboring sentences, and between
-neighboring paragraphs. When a relationship exists, mark it with a connective
-from the matching row. YU wants connectives used; the lists are not limited
-to these words.
+Use an explicit connective where the relationship could be missed. Choose
+one that expresses the logic of the passage.
 
 | Relationship | English | 中文 |
 | --- | --- | --- |
@@ -45,8 +43,6 @@ to these words.
 - Vary them. The same connective several sentences in a row reads as a tic.
 - A pair of sentences with no nameable relationship is a break in the logic.
   Fix the content first: cut one sentence, move it, or add the missing step.
-- Mid-sentence `so` is a connective (`the test failed, so we reverted`). The
-  rule against opening a paragraph with `So` still holds.
 
 ## 4. Check consistency
 

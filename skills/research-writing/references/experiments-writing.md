@@ -87,15 +87,6 @@ formal upper bound. Connect the demo to the paper's main contribution.
   Defer to the venue's format, figure readability, and placement near the
   relevant discussion; do not force a brittle layout.
 
-For table design, read [research tables](research-tables.md) and the
-[table examples](table-examples.md): a table of compared conditions with
-one reference row, a results table, highlighting, and appendix tables.
-
-## Use the examples
-
-Before planning experiments or reviewing an experiments section, read
-[experiments examples](experiments-examples.md): variants of the method when
-no baseline exists, main and per-module ablation tables, and demos on harder
-data. Compare the plan with the matching example and name the example a
-suggested experiment follows. The examples illustrate organization; they are
-not required templates or citations for unrelated work.
+See [research tables](research-tables.md) for layout and
+[experiment examples](experiments-examples.md) for comparisons without
+a direct baseline, ablations and tests on harder data.

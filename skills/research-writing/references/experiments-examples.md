@@ -5,13 +5,8 @@ the descriptions below were taken from each paper's experiments section, so
 an agent can compare a plan or draft with them without opening the PDFs.
 Most are computer vision papers, but the designs do not depend on the field.
 
-Use them while planning experiments or reviewing an experiments section:
-
-1. Pick the example whose situation matches (no baseline, a main ablation,
-   per-module ablations, a demo).
-2. Read its **Design** and check whether the plan or draft has each element.
-3. Carry the design over in the paper's own terms (**Apply it**), and in a
-   review name the example a suggested experiment follows.
+Use a relevant design to assess whether the proposed comparison would
+test the paper's claim. Adapt the controls to the question and data.
 
 ## 1. Comparisons when the task is new: variants of the method
 

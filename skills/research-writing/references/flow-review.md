@@ -49,19 +49,9 @@ keep headings in the final text only when they suit the document and venue.
   that shift meaning. Repair the underlying relationship first. Use the
   [redundancy review](redundancy-review.md) when repetition is the main
   problem.
-- Mark the relationship with a connective wherever two sentences or two
-  paragraphs are logically linked: a consequence (hence, thus, therefore,
-  so), an addition (in addition), a contrast (whereas, but), a concession
-  (though, although, despite). YU wants these used, and the list is not
-  limited to them. The reader should not have to infer whether the next
-  sentence follows from the last one, opposes it or adds to it.
-- Choose the connective that matches the logic, and vary them: the same word
-  three sentences in a row reads as a tic. A connective where no such
-  relationship holds is worse than none, so fix the logic first when a pair
-  of sentences has no nameable relationship.
-
-Connectives are guideposts for the relationship between two thoughts. Decide
-the relationship first, then pick a word from that row.
+- Use explicit connectives where they clarify the logic. Choose one that
+  expresses the actual relationship. If no connection makes sense, look
+  for a missing premise or a misplaced sentence.
 
 | Relationship | Words that signal it |
 | --- | --- |
@@ -90,16 +80,10 @@ cannot be done, which is the signal above. Then label the relationship
 between each pair of neighboring sentences with a row of the table: no row
 fits, so no transition word can repair it. The fix is to choose the one point
 the paragraph is for and cut or move the rest.
-**Apply it.** Do the same on a draft paragraph: write its point in one
-sentence, then name the relationship between each pair of neighboring
-sentences. A pair with no nameable relationship is a break: report it and its
-cause. A pair with a clear relationship and no connective gets one from the
-matching row.
 
 ## Logic consistency
 
-A paper must not contradict itself. Check the whole manuscript, not only
-neighboring sentences:
+A paper must not contradict itself. Compare the relevant passages throughout the available text.
 
 - **Claims.** The abstract, introduction, results and conclusion state the
   same claims with the same strength. A claim that is hedged in one place and

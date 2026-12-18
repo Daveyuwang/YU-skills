@@ -21,14 +21,11 @@ class StandaloneInstallTests(unittest.TestCase):
                     with self.subTest(skill=skill, guide=guide.name, link=link):
                         self.assertTrue((guide.parent / unquote(target.path)).exists())
 
-    def test_oss_ideas_guides_resolve_with_only_one_skill_installed(self):
-        self.check_standalone_guides("oss-ideas")
-
-    def test_research_loop_guides_resolve_with_only_one_skill_installed(self):
-        self.check_standalone_guides("research-loop")
-
-    def test_research_literature_guides_resolve_with_only_one_skill_installed(self):
-        self.check_standalone_guides("research-literature")
-
-    def test_zoom_out_guides_resolve_with_only_one_skill_installed(self):
-        self.check_standalone_guides("zoom-out")
+    def test_all_skills_install_independently(self):
+        root = Path(__file__).resolve().parents[1] / "skills"
+        skills = sorted(path for path in root.iterdir() if path.is_dir())
+        self.assertTrue(skills)
+        for skill in skills:
+            with self.subTest(skill=skill.name):
+                self.assertTrue((skill / "SKILL.md").is_file())
+                self.check_standalone_guides(skill.name)
