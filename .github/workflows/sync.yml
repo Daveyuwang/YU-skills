@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths:
       - sync.py
+      - auto_sync.py
+      - startup.py
+      - docs/sync.md
       - personal/**
       - skills/**
       - tests/**

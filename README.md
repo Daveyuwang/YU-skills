@@ -9,18 +9,43 @@
 **17 skills for research, writing and software development.** Give your agent
 a goal, a deliverable and a way to check the result.
 
-[Install](#installation) · [Skills](#skills) · [PaperDraw](#paperdraw) · [Agent setup](#setup-for-coding-agents)
+[Install](#installation) · [Sync](#sync-between-computers) · [Skills](#skills) · [PaperDraw](#paperdraw) · [Agent setup](#setup-for-coding-agents)
 
 ## Installation
 
-For the same personal setup on Windows and macOS, follow
-[Sync YU profiles](docs/sync.md). From a checkout, run
-`python3 sync.py --agent both` on macOS or `python sync.py --agent both`
-on Windows. This installs the plugin, the shared global instructions and
-[anti-defensive-writing](personal/skills/anti-defensive-writing/SKILL.md).
-Use `--agent codex` or `--agent claude` for a single client.
+For YU’s full setup, install Git, Python 3.10+ and both CLIs. Run once on
+each computer. Use `python` on Windows and `python3` on macOS.
 
-### Plugin only
+```sh
+git clone https://github.com/Daveyuwang/YU-skills.git
+cd YU-skills
+python3 sync.py --agent both --enable-auto-sync
+```
+
+Use `--agent codex` for Codex alone. Omit `--enable-auto-sync` for a one-time
+install. Both modes include [shared instructions](docs/personal-defaults.md)
+and [anti-defensive-writing](personal/skills/anti-defensive-writing/SKILL.md).
+
+## Sync between computers
+
+Review the new `SessionStart` hook once in **Codex Settings → Hooks** or
+`/hooks`. Sign-in and new sessions check for updates in the background.
+Use **Codex (YU Sync)** in the Windows Start menu or macOS `~/Applications`
+to finish the check before opening the app.
+
+Edit the shared files in this checkout on either computer. Review the diff,
+then publish from the same computer.
+
+```sh
+python3 sync.py --publish "Clarify figure review criteria"
+python3 sync.py --status
+```
+
+Publishing tests the installation before pushing. Background checks only
+pull. Offline starts keep the local version. Local edits stop an update,
+and failed installations roll back. See [sync and recovery](docs/sync.md).
+
+## Plugin only
 
 Ask your agent to install [YU Skills](https://github.com/Daveyuwang/YU-skills)
 in your current profile, or run the commands for your CLI.
@@ -116,7 +141,9 @@ local checkout and [sync the current agent](docs/sync.md). Run
 with `--check`. Respect a request for only the plugin or individual skills.
 Report the active profile and any unresolved differences. Start a new
 session to load changed instructions. Configure [PaperDraw](#paperdraw)
-only when requested.
+only when requested. For automatic updates, use [the sync setup](docs/sync.md)
+on each requested device. Edit shared instructions and skills in the
+checkout and use `--publish` when the user asks to publish them.
 
 ## Development and updates
 

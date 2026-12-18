@@ -12,6 +12,14 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parent
+if __name__ == "__main__" and ROOT == (Path.home() / ".yu-skills/auto").resolve():
+    # The login task and session hook run a local copy of the reviewed updater.
+    settings = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+    os.environ.update(settings["env"])
+    os.environ["PATH"] = os.pathsep.join([*settings["folders"], os.environ.get("PATH", os.defpath)])
+    ROOT = Path(settings["root"])
+    if ROOT.is_dir():
+        os.chdir(ROOT)
 DEFAULTS = ROOT / "docs/personal-defaults.md"
 PERSONAL = ROOT / "personal/skills"
 PLUGIN = "yu-skills@yu-workflows"
@@ -83,12 +91,12 @@ def target_files(agent):
             print(f"Kept independent English skill at {legacy}")
 
 
-def apply_file(path, old, new):
+def apply_file(path, old, new, *, backup=True):
     if path.is_symlink() or (path.parent.is_symlink() and path.name == "SKILL.md"):
         raise ValueError(f"Preserving linked file. Check its source first: {path}")
     if (path.read_bytes() if path.exists() else b"") != old:
         raise ValueError(f"Changed during sync: {path}. Retry.")
-    if path.exists():
+    if path.exists() and backup:
         folder = Path.home() / ".yu-skills/backups"
         folder.mkdir(parents=True, exist_ok=True, mode=0o700)
         with tempfile.NamedTemporaryFile(dir=folder, prefix=path.parent.name + "-", suffix="-" + path.name,
@@ -114,7 +122,9 @@ def executable(agent):
     if exe:
         return exe
     if agent == "codex" and sys.platform == "win32":
-        cmd = "Get-Process codex -ErrorAction SilentlyContinue | Where-Object Path | Select-Object -First 1 -ExpandProperty Path"
+        cmd = """$app = Get-AppxPackage OpenAI.Codex | Select-Object -First 1
+if ($app) { Join-Path $app.InstallLocation 'app/resources/codex.exe' }
+else { Get-Process codex -ErrorAction SilentlyContinue | Where-Object Path | Select-Object -First 1 -ExpandProperty Path }"""
         path = subprocess.run(["powershell.exe", "-NoProfile", "-Command", cmd],
                               capture_output=True, text=True).stdout.strip()
         if path and Path(path).is_file():
@@ -130,7 +140,7 @@ def executable(agent):
     raise ValueError(f"Install {agent} CLI or set {agent.upper()}_BIN to the executable.")
 
 
-def plugin(agent, check):
+def plugin(agent, check, *, local=False):
     exe = executable(agent)
     codex = agent == "codex"
     home = home_for(agent)
@@ -165,13 +175,19 @@ def plugin(agent, check):
             return False
         home.mkdir(parents=True)
     item = installed()
-    if matches(item):
+    if matches(item) and not local:
         return True
     if check:
         return False
     data = run("marketplace", "list", "--json")
     markets = data["marketplaces"] if codex else data
     market = next((m for m in markets if m["name"] == "yu-workflows"), None)
+    if local and market:
+        path = Path(market["root" if codex else "installLocation"])
+        if path.resolve() != ROOT:
+            raise ValueError(f"{agent}: use the registered local marketplace checkout at {path}")
+        if matches(item):
+            return True
     if not market:
         run("marketplace", "add", str(ROOT))
     else:
@@ -193,13 +209,31 @@ def plugin(agent, check):
     return True
 
 
+def agents(agent):
+    return ["codex", "claude"] if agent == "both" else [agent]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--agent", choices=["codex", "claude", "both"], default="codex")
-    parser.add_argument("--check", action="store_true", help="Report differences without applying updates")
+    parser.add_argument("--agent", choices=["codex", "claude", "both"])
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--check", action="store_true", help="Report differences without applying updates")
+    mode.add_argument("--enable-auto-sync", action="store_true", help="Install login, Codex launch and session updates")
+    mode.add_argument("--disable-auto-sync", action="store_true", help="Remove automatic triggers and launcher")
+    mode.add_argument("--update", action="store_true", help="Fast-forward main and verify local profiles")
+    mode.add_argument("--status", action="store_true", help="Show last update and local revision")
+    mode.add_argument("--publish", metavar="MESSAGE", help="Commit and push shared source edits on main")
+    mode.add_argument("--launch", action="store_true", help="Update before opening the Codex desktop app")
+    mode.add_argument("--background", action="store_true", help=argparse.SUPPRESS)
     args = parser.parse_args()
+    if any((args.enable_auto_sync, args.disable_auto_sync, args.update, args.status,
+            args.publish is not None, args.launch, args.background)):
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        sys.modules["sync"] = sys.modules[__name__]
+        import auto_sync
+        return auto_sync.dispatch(args)
     ok = True
-    for agent in (["codex", "claude"] if args.agent == "both" else [args.agent]):
+    for agent in agents(args.agent or "codex"):
         try:
             changes = [row for row in target_files(agent) if row[1] != row[2]]
             ready = plugin(agent, args.check)
