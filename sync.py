@@ -59,8 +59,46 @@ def merge(text, defaults):
 
 
 def home_for(agent):
+    if agent == "antigravity":
+        return (Path.home() / ".gemini/config").resolve()
     key = "CODEX_HOME" if agent == "codex" else "CLAUDE_CONFIG_DIR"
     return Path(os.environ.get(key) or Path.home() / ("." + agent)).expanduser().resolve()
+
+
+def antigravity_files(skills):
+    """Track only files from this checkout, leaving unrelated skills and notes alone."""
+    record = Path.home() / ".yu-skills/antigravity.json"
+    previous = record.read_bytes() if record.exists() else b""
+    managed = json.loads(previous) if previous else {}
+    source = ROOT / "skills"
+    files = {}
+    for path in source.rglob("*"):
+        if path.is_symlink():
+            raise ValueError(f"Linked skill source: {path}")
+        if path.is_file() and "__pycache__" not in path.parts and path.name != ".DS_Store":
+            files[path.relative_to(source).as_posix()] = path.read_bytes()
+    if not files or not isinstance(managed, dict):
+        raise ValueError("Check Antigravity skill sources and installation record.")
+
+    def digest(data):
+        return hashlib.sha256(data.replace(b"\r\n", b"\n")).hexdigest()
+
+    for name in sorted(files.keys() | managed.keys()):
+        target = skills / name
+        if target.resolve() != target or not target.is_relative_to(skills) or ".." in Path(name).parts:
+            raise ValueError(f"Unexpected Antigravity path: {target}")
+        old = target.read_bytes() if target.exists() else b""
+        new = files.get(name)
+        if new is None:
+            if not target.exists():
+                continue
+            if digest(old) != managed[name]:
+                raise ValueError(f"Preserving edited retired skill file: {target}")
+        elif target.exists() and digest(old) == digest(new):
+            new = old
+        yield target, old, new
+    hashes = {name: digest(data) for name, data in files.items()}
+    yield record, previous, (json.dumps(hashes, sort_keys=True, indent=2) + "\n").encode()
 
 
 def target_files(agent):
@@ -69,6 +107,10 @@ def target_files(agent):
         override = home / "AGENTS.override.md"
         instructions = override if override.is_file() and override.read_bytes().strip() else home / "AGENTS.md"
         skills = Path.home() / ".agents/skills"
+    elif agent == "antigravity":
+        instructions = home / "AGENTS.md"
+        skills = home / "skills"
+        yield from antigravity_files(skills)
     else:
         instructions = home / "CLAUDE.md"
         skills = home / "skills"
@@ -141,6 +183,9 @@ else { Get-Process codex -ErrorAction SilentlyContinue | Where-Object Path | Sel
 
 
 def plugin(agent, check, *, local=False):
+    if agent == "antigravity":
+        # Native skills are installed and verified through target_files().
+        return True
     exe = executable(agent)
     codex = agent == "codex"
     home = home_for(agent)
@@ -211,12 +256,15 @@ def plugin(agent, check, *, local=False):
 
 
 def agents(agent):
+    if agent == "all":
+        return ["codex", "claude", "antigravity"]
     return ["codex", "claude"] if agent == "both" else [agent]
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--agent", choices=["codex", "claude", "both"])
+    parser.add_argument("--agent", choices=["codex", "claude", "antigravity", "both", "all"],
+                        help="both selects Codex and Claude Code, all also includes Antigravity")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--check", action="store_true", help="Report differences without applying updates")
     mode.add_argument("--enable-auto-sync", action="store_true", help="Install login, Codex launch and session updates")
@@ -246,7 +294,8 @@ def main():
                 print(f"{agent}: out of sync" + (" (plugin differs)" if not ready else ""))
                 ok = False
             else:
-                print(f"{agent}: verified defaults, personal skills and {PLUGIN}")
+                package = "native YU skills" if agent == "antigravity" else PLUGIN
+                print(f"{agent}: verified defaults, personal skills and {package}")
         except (ValueError, OSError, subprocess.SubprocessError, KeyError) as exc:
             print(f"{agent}: {exc}", file=sys.stderr)
             ok = False

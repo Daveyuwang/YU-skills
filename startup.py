@@ -23,7 +23,7 @@ def hook(path, old, new):
     data = json.loads(before.decode("utf-8-sig")) if before else {}
     hooks = data.setdefault("hooks", {})
     entries = hooks.get("SessionStart", [])
-    if old is not None:
+    if old is not None and old != new:
         entries = [e for e in entries if e != old]
     if new and new not in entries:
         entries.append(new)
@@ -117,7 +117,8 @@ def enable(agent, origin):
     # Preserve executable lookup in non-interactive login shells. No credentials.
     folders = [str(Path(shutil.which("git")).parent)]
     for a in sync.agents(agent):
-        folders.append(str(Path(sync.executable(a)).parent))
+        if a != "antigravity":
+            folders.append(str(Path(sync.executable(a)).parent))
     env = {k: os.environ[k] for k in ("CODEX_BIN", "CLAUDE_BIN") if k in os.environ}
     env.update(CODEX_HOME=str(sync.home_for("codex")), CLAUDE_CONFIG_DIR=str(sync.home_for("claude")))
     for file in ("sync.py", "auto_sync.py", "startup.py"):

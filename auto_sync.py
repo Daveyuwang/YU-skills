@@ -123,7 +123,7 @@ def validate():
 def verify(agents):
     for agent in agents:
         if any(before != after for _, before, after in sync.target_files(agent)):
-            raise ValueError(f"{agent} instructions or personal skills have local changes. Reconcile them first.")
+            raise ValueError(f"{agent} instructions or skills have local changes. Reconcile them first.")
         if not sync.plugin(agent, True):
             raise ValueError(f"{agent} plugin differs from the checkout. Check local edits or installation.")
 
@@ -199,7 +199,8 @@ def transaction(agents, before, after, paths, *, publishing, preinstalled=()):
         pending = [agent for agent in agents if agent not in preinstalled]
         files = changes(pending)
         for path, old, new in files:
-            if path not in paths or old != paths[path]:
+            # A new native skill can add paths unknown to the previous revision.
+            if (path not in paths and path.exists()) or old != paths.get(path, b""):
                 raise ValueError(f"Unexpected profile change at {path}")
             backup = None
             if path.exists():
@@ -264,10 +265,11 @@ def publish(agents, message):
             sync.ROOT = Path(tmp)
             sync.DEFAULTS = sync.ROOT / SHARED[0]
             sync.PERSONAL = sync.ROOT / "personal/skills"
-            verify([a for a in agents if a not in preinstalled])
+            pending = [a for a in agents if a not in preinstalled]
+            verify(pending)
+            paths = {p: old for a in pending for p, old, _ in sync.target_files(a)}
         finally:
             sync.ROOT, sync.DEFAULTS, sync.PERSONAL = original
-    paths = {p: old for a in agents for p, old, _ in sync.target_files(a)}
     git("add", "-u", "--", *SHARED)
     git("diff", "--cached", "--check")
     git("commit", "-m", message, "--", *SHARED)
@@ -308,7 +310,8 @@ def run(args):
             validate()
             for a in agents:
                 for path, old, new in changes([a]):
-                    if old and (path.name == "SKILL.md" or sync.HEADING.encode() in old):
+                    if old and (path.name == "SKILL.md" or sync.HEADING.encode() in old
+                                or (a == "antigravity" and path.name != "AGENTS.md")):
                         raise ValueError(f"Existing managed edits at {path}. Reconcile before enabling.")
                 sync.plugin(a, False, local=True)
                 for path, old, new in changes([a]):

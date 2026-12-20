@@ -24,8 +24,11 @@ class Triggers(unittest.TestCase):
             entry = {"matcher": "startup", "hooks": [{"command": "new"}]}
             with patch.object(Path, "home", return_value=root):
                 startup.hook(hooks, None, entry)
+                data = json.loads(hooks.read_text())
+                data["hooks"]["SessionStart"].reverse()
+                hooks.write_text(json.dumps(data))
                 startup.hook(hooks, entry, entry)
-                self.assertEqual(len(json.loads(hooks.read_text())["hooks"]["SessionStart"]), 2)
+                self.assertEqual(json.loads(hooks.read_text()), data)
                 startup.hook(hooks, entry, None)
                 self.assertEqual(json.loads(hooks.read_text()), keep)
             with patch.object(startup, "PLIST", root / "test.plist"), patch.object(
@@ -97,7 +100,7 @@ class TwoDevices(unittest.TestCase):
         self.git(self.b, "clone", str(self.remote), "YU skills")
         self.identity(self.b / "YU skills")
         for home in (self.a, self.b):
-            self.invoke(home, "--agent", "both", "--enable-auto-sync",
+            self.invoke(home, "--agent", "all", "--enable-auto-sync",
                         inject=None if sys.platform == "darwin" else "startup.platform_setup = lambda *a, **kw: None")
 
     def identity(self, root):
@@ -141,10 +144,10 @@ auto_sync.verify = simulate
         self.assertEqual(profile.read_bytes(), preview)
         self.assertNotIn(b"Preview defaults", (self.a / ".claude/CLAUDE.md").read_bytes())
         self.invoke(self.a, "--agent", "codex", "--check")
-        self.invoke(self.a, "--agent", "both")
-        self.invoke(self.a, "--publish", "Publish both previews")
+        self.invoke(self.a, "--agent", "all")
+        self.invoke(self.a, "--publish", "Publish all previews")
         self.invoke(self.b, "--update")
-        self.invoke(self.b, "--agent", "both", "--check")
+        self.invoke(self.b, "--agent", "all", "--check")
         self.assertIn(b"Preview defaults", (self.b / ".codex/AGENTS.md").read_bytes())
 
     def test_two_way_startup_conflict_offline_and_rollback(self):
@@ -173,14 +176,20 @@ auto_sync.verify = simulate
                        env=dict(os.environ, HOME=str(self.b), USERPROFILE=str(self.b)), timeout=120)
         self.assertIn(b"From desktop", user.read_bytes())
         self.assertIn(b"From desktop", (self.b / ".claude/CLAUDE.md").read_bytes())
+        self.assertIn(b"From desktop", (self.b / ".gemini/config/AGENTS.md").read_bytes())
         self.invoke(self.b, "--update")
         with (b / skill).open("a", encoding="utf-8") as f:
             f.write("\nFrom laptop.\n")
+        extra = Path("skills/zoom-out/references/extra.md")
+        (b / extra).write_text("New file", encoding="utf-8")
+        self.git(b, "add", str(extra))
         self.invoke(self.b, "--publish", "Improve a skill")
         self.invoke(self.a, "--update")
         self.assertIn("From laptop", (a / skill).read_text(encoding="utf-8"))
-        self.invoke(self.a, "--agent", "both", "--check")
+        self.assertEqual((self.a / ".gemini/config" / extra).read_bytes(), b"New file")
+        self.invoke(self.a, "--agent", "all", "--check")
         previous = self.git(b, "rev-parse", "HEAD")
+        self.git(a, "rm", str(extra))
         for path in (skill, defaults):
             with (a / path).open("a", encoding="utf-8") as f:
                 f.write("\nNext version.\n")
@@ -197,13 +206,15 @@ auto_sync.verify = simulate
         self.assertEqual(self.git(self.remote, "rev-parse", "main"), previous)
         self.assertEqual(self.git(a, "rev-parse", "HEAD"), previous)
         self.assertIn("Next version", (a / skill).read_text(encoding="utf-8"))
+        self.assertTrue((self.a / ".gemini/config" / extra).exists())
         self.invoke(self.a, "--publish", "Both plugin and defaults")
         self.assertIn("Rolled back", self.invoke(self.b, "--update", expected=1, inject=failure))
         self.assertEqual(self.git(b, "rev-parse", "HEAD"), previous)
         self.assertNotIn(b"Next version", user.read_bytes())
-        self.invoke(self.b, "--agent", "both", "--check")
+        self.invoke(self.b, "--agent", "all", "--check")
         self.invoke(self.b, "--update")
         self.assertIn(b"Next version", user.read_bytes())
+        self.assertFalse((self.b / ".gemini/config" / extra).exists())
         self.remote.rename(self.remote.with_suffix(".offline"))
         self.invoke(self.b, "--background", installed=True)
         self.assertIn(b"Next version", user.read_bytes())

@@ -13,7 +13,7 @@ a goal, a deliverable and a way to check the result.
 
 ## Installation
 
-For YU’s full setup, install Git, Python 3.10+ and both CLIs. Run once on
+For Codex and Claude Code, install Git, Python 3.10+ and both CLIs. Run once on
 each computer. Use `python` on Windows and `python3` on macOS.
 
 ```sh
@@ -22,8 +22,10 @@ cd YU-skills
 python3 sync.py --agent both --enable-auto-sync
 ```
 
-Use `--agent codex` for Codex alone. Omit `--enable-auto-sync` for a one-time
-install. Both modes include [shared instructions](docs/personal-defaults.md)
+Use `--agent all` to include [Antigravity](https://antigravity.google/docs/skills/)
+or `--agent antigravity` for its native skills alone. Use `--agent codex` for
+Codex alone. Omit `--enable-auto-sync` for a one-time install.
+All modes include [shared instructions](docs/personal-defaults.md)
 and [anti-defensive-writing](personal/skills/anti-defensive-writing/SKILL.md).
 
 ## Sync between computers
@@ -31,7 +33,9 @@ and [anti-defensive-writing](personal/skills/anti-defensive-writing/SKILL.md).
 Review the new `SessionStart` hook once in **Codex Settings → Hooks** or
 `/hooks`. Sign-in and new sessions check for updates in the background.
 Use **Codex (YU Sync)** in the Windows Start menu or macOS `~/Applications`
-to finish the check before opening the app.
+to finish the check before opening the app. Opening Claude Code or
+Antigravity alone does not trigger a check. To include Antigravity in an
+existing installation, follow [the upgrade steps](docs/sync.md#add-antigravity).
 
 Edit the shared files in this checkout on either computer. Review the diff,
 then publish from the same computer.
@@ -137,8 +141,9 @@ Cross-check needs Python 3.10+ and both CLIs signed in.
 
 When a user shares this repository alone or asks for YU Skills, use a
 local checkout and [sync the current agent](docs/sync.md). Run
-`sync.py --agent codex` or `sync.py --agent claude` with Python, then repeat
-with `--check`. Respect a request for only the plugin or individual skills.
+`sync.py --agent codex`, `sync.py --agent claude` or `sync.py --agent antigravity`
+with Python, then repeat with `--check`. Respect a request for only the
+plugin or individual skills.
 Report the active profile and any unresolved differences. Start a new
 session to load changed instructions. Configure [PaperDraw](#paperdraw)
 only when requested. For automatic updates, use [the sync setup](docs/sync.md)

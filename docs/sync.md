@@ -8,7 +8,8 @@ and device preferences in local profiles.
 
 ## First setup
 
-Install Git, Python 3.10+ and the CLI for each client you want to update.
+Install Git, Python 3.10+ and the CLI for each selected plugin client
+(Codex or Claude Code). Antigravity uses native files and needs no CLI.
 Check that Git can read the repository without prompting. Publishing also
 needs write access. Use `--agent codex` for Codex alone.
 
@@ -44,6 +45,32 @@ For manual installation, omit `--enable-auto-sync`. Verify with
 personal skills, plugin contents, version and enabled state without model
 calls. Use `python` for the remaining commands on Windows.
 
+## Add Antigravity
+
+`--agent both` keeps Codex and Claude Code in sync. Use `--agent all`
+for all three clients or `--agent antigravity` for Antigravity alone.
+Each machine keeps its own selection. Existing installations keep their
+selection when they pull an update.
+
+On a computer already running automatic sync, use the registered checkout.
+First run `python3 sync.py --update` to receive the new installer. Review
+any differences reported by `python3 sync.py --agent all --check`, especially
+earlier manual copies. Then install and enable the three clients together.
+
+```sh
+python3 sync.py --agent all
+python3 sync.py --agent all --check
+python3 sync.py --agent all --enable-auto-sync
+```
+
+Antigravity reads [global skills](https://antigravity.google/docs/skills/)
+from `~/.gemini/config/skills/` and [global rules](https://antigravity.google/docs/rules/)
+from `~/.gemini/config/AGENTS.md`. The installer copies the YU skill
+folders with their references and scripts. It records managed files in
+`~/.yu-skills/antigravity.json` to retire unchanged files on later updates.
+Unrelated skills and files stay in place. A local edit to a retired file
+stops the update for review.
+
 ## When updates run
 
 | Event | Behavior |
@@ -55,9 +82,9 @@ calls. Use `python` for the remaining commands on Windows.
 
 The original app icon is unchanged. Use the shortcut for the first session
 after a change, or run `python3 sync.py --update` before the CLI. A desktop
-app already in memory may need a new session. Select `both` to update Claude
-Code whenever Codex checks. WSL is a separate profile. On Linux, automatic
-setup installs only the Codex session hook.
+app already in memory may need a new session. Opening Claude Code or
+Antigravity alone does not trigger a check. WSL is a separate profile.
+On Linux, automatic setup installs only the Codex session hook.
 
 ## Publish from either computer
 
@@ -101,7 +128,7 @@ python3 sync.py --disable-auto-sync
   files, a diverged branch or changed managed profile contents. Compare your
   edits with the checkout and preserve anything you want to keep. To repair
   an installed copy from the reviewed checkout, run `python3 sync.py --agent both`
-  explicitly. Retry `--update` after reconciliation.
+  (or the selected target shown by `--status`). Retry `--update` after reconciliation.
 - **Rollback** restores the previous checkout, profile files and plugin
   versions if installation or verification fails. An interrupted update
   leaves `~/.yu-skills/auto/pending.json` for the next run to recover.
