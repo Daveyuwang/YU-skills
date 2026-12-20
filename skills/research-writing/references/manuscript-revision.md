@@ -17,9 +17,18 @@ cross-references after editing. Keep working questions outside the
 manuscript unless annotations were requested. Identify any unresolved
 issues or missing material. Never invent results.
 
+For a full draft or submission check, also follow the
+[final PDF checks](submission.md). Review-only work should report issues
+in the supplied file and leave the original unchanged.
+
 ## Five question groups
 
 ### 1. Contribution and insight
+
+Can a reader state the essential idea in one sentence after the first
+page? Check whether the opening figure, algorithm and main result support
+that same sentence. Use [simplification and organization](method-writing.md#simplify-first-then-organize)
+to identify unexplained choices and details that belong in the appendix.
 
 What new knowledge, capability, or meaningful contribution does the reader
 gain? Are the approach and its likely improvement already well explored or

@@ -4,6 +4,17 @@ Use the paper's reported setup to identify relevant questions; use accessible
 code, data, configurations, and outputs to verify what actually ran where
 possible. Do not infer artifact-level behavior solely from the manuscript.
 
+For a readiness check of YU's AI method paper, verify two distinct
+benchmarks at minimum, preferably 4–5 external baselines, and at least two
+parameter scales or, for training-free LLMs, backbones from at least two
+providers. Check the individual removal of each remaining method component
+against the full method on its prespecified metric. Include heuristics,
+auxiliary steps and benchmark-specific rules regardless of claimed novelty.
+Flag a missing, tied, beneficial or inconclusive removal as a gap in the
+necessity claim. Verify first place against the
+eligible leaders. Separate YU's acceptance criteria from factual errors
+and from other authors' obligations.
+
 - **Comparisons:** Check whether important baselines, metrics, and conditions
   support the reported comparison. Account for meaningful differences in
   training data, tuning, compute, or model variants and for justified limits

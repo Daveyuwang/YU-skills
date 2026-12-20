@@ -16,10 +16,15 @@ class StandaloneInstallTests(unittest.TestCase):
                 content = guide.read_text(encoding="utf-8")
                 for link in re.findall(r"\[[^\]\n]*\]\(([^)\s]+)\)", content):
                     target = urlsplit(link)
-                    if target.scheme or target.netloc or not target.path:
+                    if target.scheme or target.netloc:
                         continue
                     with self.subTest(skill=skill, guide=guide.name, link=link):
-                        self.assertTrue((guide.parent / unquote(target.path)).exists())
+                        file = guide.parent / unquote(target.path) if target.path else guide
+                        self.assertTrue(file.is_file())
+                        if target.fragment and file.suffix == ".md":
+                            headings = re.findall(r"^#{1,6}\s+(.+)$", file.read_text(encoding="utf-8"), re.M)
+                            anchors = {re.sub(r"[^\w -]", "", h.lower()).replace(" ", "-") for h in headings}
+                            self.assertIn(unquote(target.fragment), anchors)
 
     def test_all_skills_install_independently(self):
         root = Path(__file__).resolve().parents[1] / "skills"

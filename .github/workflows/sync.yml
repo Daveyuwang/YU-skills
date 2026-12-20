@@ -39,6 +39,7 @@ jobs:
         with:
           node-version: '22'
       - run: npm install -g @openai/codex@0.179.0 @anthropic-ai/claude-code@2.1.352
+      - run: python -m pip install pymupdf
       - run: python -B -m unittest discover -s tests -v
         env:
           YU_TEST_CLI: '1'

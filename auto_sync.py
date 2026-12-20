@@ -149,9 +149,12 @@ def restore(journal):
         if digest(current) != row["new"]:
             raise ValueError(f"Concurrent edit preserved at {path}. Inspect pending.json.")
         sync.apply_file(path, current or b"", old)
-    for agent in journal["agents"]:
+    # A publisher may have installed the candidate for testing before publishing.
+    # Those profiles were already current and were never written by us.
+    changed = [a for a in journal["agents"] if a not in journal.get("preinstalled", [])]
+    for agent in changed:
         sync.plugin(agent, False, local=True)
-    verify(journal["agents"])
+    verify(changed)
     if journal.get("publishing"):
         # Put the unpublished edits back in the index for the author to correct.
         git("cherry-pick", "--no-commit", journal["after"])
@@ -178,8 +181,9 @@ def update(agents, background):
     return f"Updated {before[:10]} to {after[:10]}. Verified {', '.join(agents)}."
 
 
-def transaction(agents, before, after, paths, *, publishing):
-    journal = dict(before=before, after=after, agents=agents, publishing=publishing, files=[])
+def transaction(agents, before, after, paths, *, publishing, preinstalled=()):
+    journal = dict(before=before, after=after, agents=agents, publishing=publishing,
+                   preinstalled=preinstalled, files=[])
     save(JOURNAL, journal)
     try:
         if not publishing:
@@ -192,7 +196,8 @@ def transaction(agents, before, after, paths, *, publishing):
         if git("diff", "--name-only", before, after, "--", "skills"):
             if tuple(map(int, version.split("."))) <= tuple(map(int, previous.split("."))):
                 raise ValueError("The skill update needs a newer plugin version.")
-        files = changes(agents)
+        pending = [agent for agent in agents if agent not in preinstalled]
+        files = changes(pending)
         for path, old, new in files:
             if path not in paths or old != paths[path]:
                 raise ValueError(f"Unexpected profile change at {path}")
@@ -205,7 +210,7 @@ def transaction(agents, before, after, paths, *, publishing):
                     backup = tmp.name
             journal["files"].append(dict(path=str(path), backup=backup, new=digest(new)))
         save(JOURNAL, journal)
-        for agent in agents:
+        for agent in pending:
             sync.plugin(agent, False, local=True)
         for path, old, new in files:
             sync.apply_file(path, old, new, backup=False)
@@ -247,7 +252,8 @@ def publish(agents, message):
                 save(path, data)
         elif (major, minor, patch) <= tuple(map(int, previous.split("."))):
             raise ValueError("Choose a newer plugin version.")
-    # Compare installed profiles against the unedited revision before writing anything.
+    # Match one *complete* revision per client. Never mix old defaults and new skills.
+    preinstalled = [a for a in agents if not changes([a]) and sync.plugin(a, True)]
     with tempfile.TemporaryDirectory() as tmp:
         archive = Path(tmp) / "previous.zip"
         git("archive", "--format=zip", "-o", str(archive), base, "--", *SHARED)
@@ -258,7 +264,7 @@ def publish(agents, message):
             sync.ROOT = Path(tmp)
             sync.DEFAULTS = sync.ROOT / SHARED[0]
             sync.PERSONAL = sync.ROOT / "personal/skills"
-            verify(agents)
+            verify([a for a in agents if a not in preinstalled])
         finally:
             sync.ROOT, sync.DEFAULTS, sync.PERSONAL = original
     paths = {p: old for a in agents for p, old, _ in sync.target_files(a)}
@@ -267,7 +273,7 @@ def publish(agents, message):
     git("commit", "-m", message, "--", *SHARED)
     clean()
     commit = git("rev-parse", "HEAD")
-    transaction(agents, base, commit, paths, publishing=True)
+    transaction(agents, base, commit, paths, publishing=True, preinstalled=preinstalled)
     git("push", "origin", f"{commit}:refs/heads/main", timeout=60)
     return f"Published {commit[:10]} and verified {', '.join(agents)}."
 

@@ -31,6 +31,23 @@ revision, shortening, experiment organization and reviewer replies, use
 contrary evidence. Use `cross-check` for requested second-model reviews
 and reviewer calls from workflows such as ARIS.
 
+For AI topic selection and exploration, use `research-ideas` and, for runs,
+`research-loop`. Require an established benchmark, strong comparable baselines
+and a path to first place on a named primary metric under a fair protocol.
+Seek a non-obvious A+B with a clear failure, explanation and simple fix.
+Minimize time per iteration and distinguish pilot evidence from a verified win.
+
+For the full AI study, require two or more established benchmarks, aim for
+4–5 strong baselines and use at least two model sizes or, for training-free
+LLM work, two providers. First simplify by testing removals and direct
+alternatives without sacrificing performance. Remove each remaining method
+component individually, including heuristics and benchmark-specific rules.
+Require a loss on its prespecified metric and preserve contrary results.
+Then express the core idea in one sentence and put complex implementation
+details in the appendix.
+For submission, use `research-writing` to verify the page-one overview,
+exact main-text fill and clean final PDF.
+
 For LaTeX figures or tables, PaperDraw can generate alternatives for
 the author to choose from. For setup, use the PaperDraw guide in
 `research-figures` to connect this machine's Codex and Claude Code.

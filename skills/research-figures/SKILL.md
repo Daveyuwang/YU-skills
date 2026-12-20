@@ -34,6 +34,12 @@ before lab style unless strict ZLab style is requested.
 
 ## Shared design preferences
 
+- For a whole paper, place an overview figure at the start of the
+  Introduction on page one. A reader should understand the problem, the
+  key change and its effect from the figure and caption. Check the actual
+  first page, caption and opening callout together after compilation.
+  Flag any binding template conflict. A later method diagram serves a
+  separate purpose.
 - Give the contribution visual priority. Use spacing, alignment and
   hierarchy to distinguish the method from supporting examples.
 - Keep labels short. Leave explanations to the caption. Omit internal

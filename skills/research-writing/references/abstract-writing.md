@@ -29,7 +29,7 @@ contribution that realizes it → resulting advantage → representative
 experimental evidence.
 
 **Direct contribution structure:** task → technical challenge and its cause →
-one or two sentences on the contribution → its advantage → representative
+one sentence on the core idea → its advantage → representative
 experimental evidence. Use this when a separate insight sentence would be
 artificial or less clear.
 

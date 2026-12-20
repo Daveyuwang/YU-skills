@@ -75,6 +75,11 @@ python3 sync.py --publish "Clarify figure review criteria"
 The command checks the remote tip and installed profiles, validates the
 sources, bumps both patch versions for changed plugin skills when needed,
 commits, installs locally, verifies and pushes. It never force-pushes.
+Each client's managed instructions, personal skills and enabled plugin
+must match either the published revision or the complete candidate.
+If testing the candidate locally before publishing, bump both manifests
+first and install from this checkout. Mixed revisions or other local
+changes stop publication. Rollback preserves preinstalled candidates.
 If installation fails, the edits return to the index for correction.
 If the push fails, the verified commit stays local. Inspect `git status`
 and `git log --oneline origin/main..HEAD`, reconcile remote changes and

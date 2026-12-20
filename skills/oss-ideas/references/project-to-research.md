@@ -20,11 +20,13 @@ These cost little during development and much to reconstruct later:
 
 ## Find the research contribution
 
-Ask what building the project revealed that others do not know. A
-contribution can be a new problem framing, a benchmark or measurement that
-exposes something unmeasured, a mechanism with evidence for why it works, or
-an analysis of a failure mode. State it as a claim that an experiment can
-support or refute.
+Ask what building the project revealed about a failure or a missing
+capability. For an AI paper topic, turn that observation into a non-obvious
+A+B method with a credible path to first place on a named primary metric
+of an established benchmark. Identify the strongest comparable classic
+and recent methods under a fair resource budget. Test the smallest proposed
+fix against the obvious combination first. A useful diagnostic or new
+measurement can stand on its own in a technical report.
 
 Use `research-ideas` for the novelty assessment and experiment plan when
 installed. Otherwise check the closest papers and tools for the same

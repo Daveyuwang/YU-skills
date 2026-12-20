@@ -4,6 +4,29 @@ Make the method understandable as a connected solution. The guiding idea is
 **先给全貌，再讲细节**: give readers the overall picture before the details.
 Adapt the guidance to the field, the material, and the requested scope.
 
+## Simplify first, then organize
+
+1. **Simplify the design.** Which step would make a reader ask why it
+   exists, why the direct solution would fail, or whether it was tailored
+   to a benchmark? Check removal and replacement results, including a
+   shared rule across datasets. Keep simplifying while the original scores
+   and constraints hold. Use `research-loop` for authorized experiments.
+   When editing alone, preserve the evaluated design and identify any
+   missing tests separately.
+2. **Find the one-sentence idea.** From the simplest supported design,
+   name the obstacle, the observation that makes a solution natural and
+   the key operation. Write one short sentence in the task's own terms.
+   Avoid a list of modules or a chain of clauses. Can a reader infer why
+   the obvious alternative falls short? If the sentence fits several
+   competing methods, make the decisive difference concrete.
+3. **Organize around that idea.** Let the opening figure show it, the
+   method explain it and the main comparison test it. Keep the essential
+   algorithm, assumptions, consequential special cases, costs and contrary
+   evidence visible. Put remaining complex machinery, derivations and
+   full implementation settings in a referenced appendix when permitted.
+   If an appendix is unavailable, follow the venue's supplement policy
+   and preserve what the main text needs for evaluation.
+
 ## Common problems
 
 - The line of thought is unclear: paragraphs or sentences do not connect.
@@ -44,13 +67,10 @@ number or imply that a finished figure already exists.
 
 ## Overview
 
-A useful progression is: briefly state the setting and objective, including
-inputs and outputs when relevant; summarize the core contribution; refer to a
-suitable existing pipeline figure if available; then walk through the major
-components and their corresponding subsections. The setting and contribution
-can often each be explained in one or two sentences. Show how the components
-connect rather than merely listing headings. Adapt the length and order to the
-material, and use only actual figure and section numbers.
+Briefly state the setting and objective, including inputs and outputs when
+relevant. Give the central idea in one sentence. Refer to the pipeline
+figure and walk through the major components, showing how they connect.
+Adapt the order to the material and use actual figure and section numbers.
 
 ## Explain each important module
 
@@ -75,10 +95,9 @@ so preserves accuracy and necessary reproducibility.
 
 ## Implementation details
 
-Hyperparameters (number of layers, feature dimensions and similar) and
-implementation steps (coordinate transforms, normalization and similar) do
-not belong in the module's design. Mention them briefly at the end of the
-section, or in a separate implementation-details section.
+State any setting that defines the mechanism or changes how to interpret
+the comparison. Refer readers to the appendix for the full configuration,
+routine transforms, engineering decisions and reproduction details.
 
 ## The method figure
 

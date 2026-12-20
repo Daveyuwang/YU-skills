@@ -5,7 +5,7 @@ description: >-
   paper framing, titles, abstracts, introductions, related work, methods,
   experiments and ablation plans, results, reviewer replies, conclusions and
   limitations, and for revising a whole paper before submission with a
-  self-review, including 论文写作、摘要、引言、相关工作、方法、实验、结论、
+  self-review, layout and PDF checks, including 论文写作、摘要、引言、相关工作、方法、实验、结论、
   局限、论文润色、改论文、缩写论文、投稿前自查、检查论文、实验组织 and 论文表格.
 ---
 
@@ -16,6 +16,13 @@ in the requested language. For review only, locate the consequential gaps
 and suggest concrete fixes. Limit conclusions to the supplied material.
 
 ## What the reader should understand
+
+For a method paper, [simplify first, then organize](references/method-writing.md#simplify-first-then-organize).
+State the core insight in one natural sentence that connects a concrete
+problem to the operation that resolves it. Build the opening figure and
+main argument around that sentence. Put residual implementation complexity
+in a referenced appendix when allowed. In writing-only work, flag untested
+simplifications as proposals and describe the method actually evaluated.
 
 Center the strongest supported contribution. Connect the problem and gaps
 in prior work to the proposed solution, why it works and the evidence for
@@ -31,6 +38,13 @@ replies, address each concern with evidence and identify actual changes
 separately from proposed work.
 
 ## Check the deliverable
+
+For a full AI method paper, apply [YU's experimental requirements](references/experiments-writing.md#full-study-requirements)
+and [submission checks](references/submission.md). Reserve a figure at the
+opening of the Introduction on page one. Fill the main-text allowance
+exactly through the last usable line. Before submission, remove hashes,
+filenames and paths from the body and strip PDF metadata from the final
+copy. Verify the rendered file. Report conflicts with binding venue rules.
 
 Trace material claims to the relevant sources, derivations or results.
 Verify numbers, comparisons, conditions and citations against available
@@ -65,7 +79,7 @@ illustrate choices that worked in their original setting.
 | Flow, connectives, or logic consistency of a draft | [flow-review](references/flow-review.md) |
 | Repetition between or inside sections | [redundancy-review](references/redundancy-review.md) |
 | Whether claims are supported | [claim-evidence](references/claim-evidence.md) |
-| Revise or self-review a whole paper (改论文、投稿前自查) | [manuscript-revision](references/manuscript-revision.md) |
+| Revise or self-review a whole paper (改论文、投稿前自查) | [manuscript-revision](references/manuscript-revision.md), [submission checks](references/submission.md) |
 
 For an active literature review or evidence-grounded manuscript workflow with
 a locked protocol, search log, verified evidence table, contradiction log, and

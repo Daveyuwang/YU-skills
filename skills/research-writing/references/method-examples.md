@@ -26,7 +26,7 @@ motivation, no prior work.
 name the input and the output. If the draft opens with notation or a
 motivation paragraph, move the setting sentence to the front.
 
-## 2. Overview: the core contribution in one or two sentences
+## 2. Overview: the core contribution in one sentence
 
 [Neural Scene Flow Fields](https://arxiv.org/abs/2011.13084) (attributed by
 content; the notes do not name it):
@@ -52,9 +52,8 @@ content; the notes do not name it):
 "Inspired by"). What the paper adds is stated against that basis ("to which
 we add", "Our innovation is in"). The two are kept apart, so the reader knows
 which parts are new.
-**Apply it.** Check that the overview has one sentence for the basis and one
-for the addition. If the draft describes the whole pipeline as if all of it
-were new, credit the reused part and name the new part.
+**Apply it.** State the core idea in one sentence. Credit the reused
+part separately when readers need that context to recognize the advance.
 
 ## 3. Overview: the figure and the subsection roadmap
 

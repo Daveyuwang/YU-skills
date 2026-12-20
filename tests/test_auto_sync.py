@@ -105,6 +105,48 @@ class TwoDevices(unittest.TestCase):
         self.git(root, "config", "user.email", "test@example.invalid")
         self.git(root, "config", "commit.gpgsign", "false")
 
+    def test_publish_after_local_preview_preserves_conflicts_and_rollback(self):
+        root = self.a / "YU skills"
+        base = self.git(root, "rev-parse", "HEAD")
+        defaults = root / "docs/personal-defaults.md"
+        profile = self.a / ".codex/AGENTS.md"
+        before = profile.read_bytes()
+        with defaults.open("a", encoding="utf-8") as f:
+            f.write("\nPreview defaults.\n")
+        with (root / "skills/zoom-out/SKILL.md").open("a", encoding="utf-8") as f:
+            f.write("\nPreview skill.\n")
+        for path in auto_sync.MANIFESTS:
+            manifest = root / path
+            data = json.loads(manifest.read_text(encoding="utf-8"))
+            data["version"] = "99.0.0"
+            manifest.write_text(json.dumps(data), encoding="utf-8")
+        self.invoke(self.a, "--agent", "codex")
+        preview = profile.read_bytes()
+        self.assertIn(b"Preview defaults", preview)
+        # The new plugin with the old instructions matches neither complete revision.
+        profile.write_bytes(before)
+        self.assertIn("plugin differs", self.invoke(self.a, "--publish", "Mixed", expected=1))
+        profile.write_bytes(preview)
+        failure = """
+verify = auto_sync.verify
+def simulate(agents):
+    verify(agents)
+    if b'Preview defaults' in (sync.home_for('claude') / 'CLAUDE.md').read_bytes():
+        raise ValueError('late preview failure')
+auto_sync.verify = simulate
+"""
+        self.assertIn("Rolled back", self.invoke(self.a, "--publish", "Preview", inject=failure, expected=1))
+        self.assertEqual(self.git(root, "rev-parse", "HEAD"), base)
+        self.assertEqual(self.git(self.remote, "rev-parse", "main"), base)
+        self.assertEqual(profile.read_bytes(), preview)
+        self.assertNotIn(b"Preview defaults", (self.a / ".claude/CLAUDE.md").read_bytes())
+        self.invoke(self.a, "--agent", "codex", "--check")
+        self.invoke(self.a, "--agent", "both")
+        self.invoke(self.a, "--publish", "Publish both previews")
+        self.invoke(self.b, "--update")
+        self.invoke(self.b, "--agent", "both", "--check")
+        self.assertIn(b"Preview defaults", (self.b / ".codex/AGENTS.md").read_bytes())
+
     def test_two_way_startup_conflict_offline_and_rollback(self):
         a, b = self.a / "YU skills", self.b / "YU skills"
         defaults = Path("docs/personal-defaults.md")

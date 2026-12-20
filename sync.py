@@ -155,7 +155,8 @@ def plugin(agent, check, *, local=False):
             return json.loads(p.stdout)
 
     def installed():
-        data = run("list", "--json")
+        # Avoid waiting for unrelated remote marketplaces on a populated profile.
+        data = run("list", "--json", "--marketplace", "yu-workflows") if codex else run("list", "--json")
         items = data["installed"] if codex else data
         return next((x for x in items if x.get("pluginId", x.get("id")) == PLUGIN
                      and x.get("scope", "user") == "user"), None)

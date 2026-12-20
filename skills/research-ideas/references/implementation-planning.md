@@ -7,7 +7,46 @@ When project code and results are available, inspect the relevant parts before
 proposing work. Identify what is already implemented or measured and build on
 it instead of presenting completed work as a new proposal.
 
+## Minimize time to a decision
+
+For an AI method, carry forward the benchmark, eligible leader and score to
+beat. If any are missing, resolve the specific gap before recommending
+investment. Map the proposed A+B to a failure, a cause and the smallest
+change predicted to fix it. Use [combining methods](combining-methods.md)
+when developing that change.
+
+- Start with saved outputs or a small-model diagnostic. Estimate how much
+  the primary metric could improve if the suspected failure disappeared.
+  For example, with 100 equally weighted decisions, correcting two without
+  new errors buys at most two accuracy points. A three-point deficit needs
+  a broader mechanism.
+- Isolate the bottleneck. Hold other modules fixed, cache their outputs
+  when valid and test each change against the same inputs. Check that a
+  reduced setting preserves the relevant baseline behavior. A module win
+  still needs an end-to-end test.
+- Estimate wall time through scoring and the smallest informative paired
+  comparison. Set the budget, minimum useful effect and stop rule before
+  results. Honor any project time cap including controls and retries.
+  Specify how a surviving design reaches the original evaluation protocol
+  on untouched data.
+
 ## Build a testable plan
+
+Separate the fast screen from YU's full experimental requirements.
+Identify at least two distinct benchmarks, preferably 4–5 strong external
+baselines, and at least two parameter scales. For training-free LLM work,
+replace the size requirement with backbones from at least two providers.
+Two splits of the same benchmark still count as one benchmark.
+Name the score to beat for each intended first-place claim.
+
+For each step that needs special justification, list what happens if it
+is removed, the most obvious simpler replacement and the metric expected
+to worsen. Challenge benchmark-specific exceptions with a shared rule.
+Plan to adopt simplifications that preserve performance, recheck the
+combined changes against the original and ablate each remaining method
+component individually, including heuristics and benchmark-specific rules.
+Keep all outcomes. Once the design is simple, give its core motivation and
+operation in one sentence. Put remaining technical detail in the appendix.
 
 1. Translate the central claim into the implementation and evidence it needs.
    Identify the core mechanism, important design choices, assumptions, and

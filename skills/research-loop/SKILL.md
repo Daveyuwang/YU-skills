@@ -1,9 +1,9 @@
 ---
 name: research-loop
 description: >-
-  Run a benchmark-driven AI research project from a topic or paper. Reproduce
-  current strong methods, search and refine designs, and test what the best
-  candidate contributes. Use for "SOTA first, then search", 建科研基线、跑方法搜索
+  Run AI research loops targeting first place on established benchmarks.
+  Reproduce strong baselines, rapidly test A+B designs and confirm results.
+  Use for "SOTA first, then search", fast validation, 建科研基线、跑方法搜索
   and 从实验找创新点.
 ---
 
@@ -16,11 +16,24 @@ up new experiments.
 
 ## Define progress
 
-Identify the benchmark, metric direction, strongest relevant comparator,
-useful gain or acceptable tradeoff and available budget. Choose a tractable
-question when the topic is broad. Reuse credible run history. When a run
-fails, preserve the failure record, diagnose and retry within budget. Keep
-valid negative results and the original comparison criteria.
+For topic selection and method search, require an established, widely
+accepted benchmark and mature baselines. Aim for first place on one or
+more named primary metrics under a fair protocol. Start the main table
+with the eligible leader, score to beat and comparison conditions. If these
+are missing, resolve them or move to a better supported topic. Preserve
+the scope of a reproduction, diagnosis or other single-stage request.
+
+Build the core innovation from a non-obvious A+B. Find a failure in the
+target task, explain it, then test the simplest change that addresses it.
+Use the fastest informative iteration. A diagnostic can eliminate a
+candidate. It cannot establish benchmark leadership.
+
+Plan the [full study](references/start.md#full-study-coverage) at selection.
+Require at least two distinct benchmarks. Use two or more model sizes,
+or for training-free LLM work, backbones from at least two providers.
+Aim for 4–5 representative external baselines. Screen cheaply first.
+Before calling the study complete, [ablate each remaining method component](references/novelty.md#component-removal)
+individually, including heuristics and benchmark-specific rules.
 
 ## Build the comparison
 
@@ -32,16 +45,27 @@ strongest comparable method identified.
 ## Search against the table
 
 Follow [Discover and refine designs](references/discovery.md) to measure
-variation, test distinct mechanisms, refine survivors, and repeat the strongest
-comparisons at a meaningful scale. Deliver the run history and the evidence
-for advancing or retiring each finalist.
+variation, test combinations, refine survivors and repeat the strongest
+comparisons at the target scale. Recommend investment only with a credible
+route past the leader, paired evidence on the task metric and a clear cost
+to confirm it. Keep a pilot pass, an investment decision and a verified
+first-place result distinct. Return fewer candidates if necessary.
+
+## Simplify, then explain
+
+Before final confirmation, [simplify the method](references/novelty.md#simplify-before-framing-the-paper).
+Test deletions, obvious alternatives and shared rules in place of benchmark
+exceptions. Keep simplifying while performance holds. After checking the
+final design, explain its central idea in one sentence and move remaining
+implementation detail to the appendix.
 
 ## Test the contribution
 
 Follow [Test a contribution from runs](references/novelty.md) to turn a
 measured difference into a prediction and run the comparison that could
-refute it. Finish when the evidence answers the question or the budget
-runs out. For ideas, a literature-based novelty assessment or a plan alone,
+refute it. Report the rank, margin and scope that the evidence supports,
+including unsuccessful searches when the budget runs out. For ideas,
+a literature-based novelty assessment or a plan alone,
 use `research-ideas` when installed. Leave proposed runs clearly marked.
 
 Adapted from YU's notes on SOTA-first research and the supplied

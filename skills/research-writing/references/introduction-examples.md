@@ -223,9 +223,9 @@ reader would think of is ruled out with a reason.
 sentence, phrased as a contrast ("instead of learning them separately").
 The steps with their inputs and outputs ("Specifically, …"). Each advantage
 with the reason it arises.
-**Apply it.** Check that the key idea fits in one or two sentences a reader
-can follow without the method section, and that each claimed advantage says
-why it follows from the design.
+**Apply it.** State the key idea in one sentence a reader can follow
+without the method section. Explain why each claimed advantage follows
+from the design.
 
 ### Two contributions
 

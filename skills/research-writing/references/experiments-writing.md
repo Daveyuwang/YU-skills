@@ -22,9 +22,23 @@ Consider three complementary questions:
    the method's capabilities and practical value, and how far can the method
    be pushed?
 
-Select the questions and experiments that fit the actual work; not every
-paper needs all three forms. Distinguish experiments that have been completed
-from proposed ones, and do not invent data, results, or claims.
+For YU's AI method papers, include comparisons and component ablations.
+Add applications when they test a relevant claim. Distinguish completed
+experiments from plans and flag missing evidence.
+
+## Full study requirements
+
+- Use at least **two distinct established benchmarks**. Two splits or
+  prompt variants of one task count as one benchmark.
+- Aim for **4–5 representative prior methods**, including classic baselines
+  and the latest comparable leaders. Keep ablations separate.
+- Use **at least two model sizes** with different parameter counts. For
+  training-free LLM methods, replace the size requirement with backbones
+  from **at least two providers**. Compare each model with peers under a
+  matched protocol.
+- Lead with the declared primary metric, direction, strongest comparable
+  result and margin. Name the exact scope of any first-place result.
+  Report losses and ties. A pilot or post hoc metric cannot establish SOTA.
 
 ## Comparisons
 
@@ -47,9 +61,14 @@ each module. Readers care most about how the core contributions affect
 performance, and they wonder whether the design choices really help. The
 ablations usually answer both, in two parts.
 
-- Test the core contributions and important components against the complete
-  method. A central table, optionally paired with qualitative comparisons, can
-  show their effects together.
+- Remove each remaining method component individually from the full method.
+  Include heuristics, auxiliary steps and benchmark-specific rules even
+  when they are absent from the contribution list. Report the full score,
+  ablated score, change and uncertainty on the prespecified metric. Each
+  removal should hurt. A tie, improvement or inconclusive result leaves the
+  component unsupported. Preserve that result, check interactions and
+  simplify or redesign. Re-evaluate the revised method on fresh data. Never
+  discard unfavorable ablations or invent a decrease.
 - Follow with focused analyses of important module choices when useful: for
   example, a component's alternative designs, hyperparameter sensitivity, or
   sensitivity to input quality. Smaller tables or figures can make these

@@ -21,8 +21,7 @@ instead of inventing a mechanism, observation, result, or comparative benefit.
 
 - Introduce the approach and its purpose, using its name if one exists.
   Connect it explicitly to the challenge.
-- Explain the key idea in one or two clear sentences when feasible
-  (**一两句话里介绍清楚我们的key idea**). Give enough context for the reader
+- Explain the key idea in one natural sentence. Give enough context for the reader
   to understand the concept without jumping into unexplained terminology.
 - Describe what the essential steps do and how they connect, even when the
   pipeline is simple. Make the relevant inputs, operations, and outputs clear
@@ -35,9 +34,11 @@ instead of inventing a mechanism, observation, result, or comparative benefit.
   section.
 - Separate a design rationale or anticipated advantage from a demonstrated
   experimental result. State comparisons and conditions only as supported.
-- If an appropriate teaser exists, refer to its actual figure number and use
-  it to illuminate the basic idea. When none is available, propose one if it
-  would help and fits the task; do not invent a figure or cross-reference.
+- Open the Introduction on page one with a figure explaining the problem,
+  the key change and what the method delivers. Use a concrete example or
+  matched comparison. Introduce the figure in the opening text and verify
+  the callout and placement in the compiled PDF. If the asset is missing
+  from a text-only task, provide a specific figure brief and flag the gap.
 
 ## Choose a presentation pattern
 
