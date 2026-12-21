@@ -6,7 +6,7 @@
   </picture>
 </h1>
 
-**17 skills for research, writing and software development.** Give your agent
+**18 skills for research, writing and software development.** Give your agent
 a goal, a deliverable and a way to check the result.
 
 [Install](#installation) · [Sync](#sync-between-computers) · [Skills](#skills) · [PaperDraw](#paperdraw) · [Agent setup](#setup-for-coding-agents)
@@ -100,6 +100,7 @@ A typical Figure 1 uses four long conversations.
 | Task | Skill |
 | --- | --- |
 | Choose a question, check novelty or plan an experiment | [Research ideas](skills/research-ideas/SKILL.md) |
+| Generate and rank low-compute LLM efficiency ideas | [Efficiency Pareto](skills/efficiency-pareto/SKILL.md) |
 | Run baselines and test competing designs | [Research loop](skills/research-loop/SKILL.md) |
 | Track a literature search, evidence and contradictions | [Research literature](skills/research-literature/SKILL.md) |
 | Audit a paper’s claims against the experiments | [Research integrity](skills/research-integrity/SKILL.md) |

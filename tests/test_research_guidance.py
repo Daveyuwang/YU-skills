@@ -14,6 +14,7 @@ class ResearchGuidance(unittest.TestCase):
     def test_ablation_scope_across_independent_installs(self):
         for path in (
             "docs/personal-defaults.md",
+            "skills/efficiency-pareto/SKILL.md",
             "skills/research-ideas/SKILL.md",
             "skills/research-ideas/references/implementation-planning.md",
             "skills/research-loop/SKILL.md",
@@ -30,6 +31,7 @@ class ResearchGuidance(unittest.TestCase):
 
     def test_full_study_coverage(self):
         for path in (
+            "skills/efficiency-pareto/SKILL.md",
             "skills/research-ideas/SKILL.md",
             "skills/research-loop/references/start.md",
             "skills/research-integrity/references/experimental-evidence.md",
