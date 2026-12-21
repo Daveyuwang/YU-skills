@@ -159,11 +159,12 @@ controls across candidates. Run on common examples and seeds. Reuse timing
 only for identical workloads and environments.
 
 - **Pilot.** Compare A₀, R, R+B and A₀+B when applicable. Test the strongest
-  direct alternative early. Use the project's 15 or 30 minute cap, otherwise
-  30 minutes per comparison including controls, failures and retries. Log
-  setup separately. Stop failed versions and preserve results. Mark missing
-  evidence at the cap incomplete. Only a pass earns fresh examples and a
-  full sweep. A pilot cannot establish first place.
+  direct alternative early. Use the project's 15- or 30-minute cap per
+  comparison. If no cap is set, use 30 minutes. Count controls, failures
+  and retries toward the cap. Log setup separately. Stop failed versions
+  and preserve results. Mark missing evidence at the cap incomplete. Only
+  a pass earns fresh examples and a full sweep. A pilot cannot establish
+  first place.
 - **Confirmation.** Reproduce a published point. Sweep A₀ and applicable
   A₀+B over at least three budget settings each. Include the dense reference,
   R, B alone where meaningful, and the strongest eligible external methods.
@@ -182,10 +183,10 @@ only for identical workloads and environments.
 
 Test simpler alternatives. Remove each remaining method component individually,
 including heuristics and benchmark-specific rules. Keep only components
-whose removal hurts the prespecified objective. Explain where A₀ saves too
-much, why the fix works and when it fails. Show the
-cost-quality curve on page one. Credit A₀ and B. Include theory when it
-makes a testable prediction, and move implementation details to the appendix.
+whose removal hurts the prespecified objective. Explain where A₀ saves
+too much, why the fix works and when it fails. Show the cost-quality curve
+on page one. Credit A₀ and B. Include theory when it makes a testable
+prediction, and move implementation details to the appendix.
 
 Adapted from a 快科研 recipe supplied by YU on 2026-12-21. This skill adds
 shared-stack comparisons, explicit cost accounting and component ablations
