@@ -124,9 +124,10 @@ or unknown. Never invent a speedup to fill a row.
 
 **Example with hypothetical latency in ms.** A₀ goes from 100 to 95 with B.
 R goes from 110 to 88 with the same B. At a 95 ms cap, R+B qualifies for
-the quality comparison even if FLOPs rise. At 98 ms it would miss the cap
-despite beating the original 100 ms. Neither timing alone proves a quality
-win. Compare against the best score attainable under the cap.
+the quality comparison even if FLOPs rise. Had R+B taken 98 ms, it would
+miss that cap despite beating the original 100 ms. Neither timing alone
+proves a quality win. Compare against the best score attainable under
+the cap.
 
 ## Return the search result
 
