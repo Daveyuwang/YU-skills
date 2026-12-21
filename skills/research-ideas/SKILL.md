@@ -46,6 +46,10 @@ comparison and budget the full study separately.
 
 ## Choose the task
 
+- **Explore LLM efficiency.** For a batch of ideas or a specific cost-quality
+  tradeoff, use `efficiency-pareto` when installed. Screen combinations
+  against the tuned baseline before spending compute. Apply the novelty
+  and full-study checks here to the survivors.
 - **Discover or develop ideas.** Use [combining methods](references/combining-methods.md)
   for every proposed core innovation. Look for a non-obvious A+B in the
   target task. Explain how the problem was found, why it occurs, which
